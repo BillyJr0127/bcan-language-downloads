@@ -1,0 +1,46 @@
+{
+  "game_id": "tenchi-wo-kurau-jp",
+  "platform": "fc",
+  "title": "吞食天地",
+  "status": "available-for-testing",
+  "engine_revision": 215,
+  "rom": "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912",
+  "roms": [
+    "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912"
+  ],
+  "version": "2029257de9266594",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 1675,
+  "segments": 3424,
+  "tag": "pack-tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594/tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594.zip",
+  "bytes": 416495,
+  "sha256": "344840002f9c0ef8e95c9504b15b5f9b4dee9afb6c9357a93c9adc58ecc378f4",
+  "files": [
+    {
+      "name": "tenchi-wo-kurau-jp.jp.txt",
+      "bytes": 97676,
+      "sha256": "74302dc5b8d522a5ece38f039fa331de57b9bcafc950e86f651989435be30f3c"
+    },
+    {
+      "name": "tenchi-wo-kurau-jp.system.bcan",
+      "bytes": 2751827,
+      "sha256": "8d8801b71fc6bcaafccccec2cab568c3901a913fd2e35da57efd5fbfdd1ed7e8"
+    },
+    {
+      "name": "tenchi-wo-kurau-jp.tw.txt",
+      "bytes": 57005,
+      "sha256": "d5c7f36730ea76319ec54c4b3068010a18b4312338c1b707140c7cdbf6237d58"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912",
+      "header": "4e45531a100012080000700700000001"
+    }
+  ]
+}

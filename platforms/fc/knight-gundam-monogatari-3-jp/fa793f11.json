@@ -1,0 +1,46 @@
+{
+  "game_id": "knight-gundam-monogatari-3-jp",
+  "platform": "fc",
+  "title": "SD 鋼彈外傳：騎士鋼彈物語 3 傳說的騎士團",
+  "status": "available-for-testing",
+  "engine_revision": 214,
+  "rom": "fa793f1153719a8950a3be187f9a6fad7ccaa2c59ee923d08d93c50b3fb221d7",
+  "roms": [
+    "fa793f1153719a8950a3be187f9a6fad7ccaa2c59ee923d08d93c50b3fb221d7"
+  ],
+  "version": "bf5bf2a999e00d2f",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3555,
+  "segments": 3555,
+  "tag": "pack-knight-gundam-monogatari-3-jp-fa793f11-bf5bf2a999e00d2f",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-3-jp-fa793f11-bf5bf2a999e00d2f/knight-gundam-monogatari-3-jp-fa793f11-bf5bf2a999e00d2f.zip",
+  "bytes": 766740,
+  "sha256": "27b364185f909fdf04bbf2cd68b48262abbe13f9a6dd33a41b29f0fa03025bb1",
+  "files": [
+    {
+      "name": "knight-gundam-monogatari-3-jp.jp.txt",
+      "bytes": 169381,
+      "sha256": "4af8f728558277e6fd52bb4e5958d85c5a19fd904d02b303442155f019eaf8c4"
+    },
+    {
+      "name": "knight-gundam-monogatari-3-jp.system.bcan",
+      "bytes": 5306451,
+      "sha256": "43b049cc28a66e34bb16d87f91308870f94e915c77d61623208e6524bfb919f6"
+    },
+    {
+      "name": "knight-gundam-monogatari-3-jp.tw.txt",
+      "bytes": 97858,
+      "sha256": "937981afa9619bc4b9ebd2967fb941f5db1afc0ff48f11d3c9080195c3914021"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "fa793f1153719a8950a3be187f9a6fad7ccaa2c59ee923d08d93c50b3fb221d7",
+      "header": "4e45531a102002185000200000000001"
+    }
+  ]
+}

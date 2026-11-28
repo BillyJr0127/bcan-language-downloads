@@ -1,0 +1,40 @@
+{
+  "game_id": "ganbare-goemon-gaiden-2-jp",
+  "platform": "fc",
+  "title": "大盜五右衛門外傳二代",
+  "status": "available-for-testing",
+  "engine_revision": 177,
+  "rom": "332811fbb9793e1babb289971e5459916410381a6a2c2e1e6598cc7dadcde1a5",
+  "roms": [
+    "332811fbb9793e1babb289971e5459916410381a6a2c2e1e6598cc7dadcde1a5"
+  ],
+  "version": "b237331e5ff56277",
+  "languages": [
+    "tw"
+  ],
+  "records": 1916,
+  "segments": 3673,
+  "tag": "pack-ganbare-goemon-gaiden-2-jp-332811fb-b237331e5ff56277",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-gaiden-2-jp-332811fb-b237331e5ff56277/ganbare-goemon-gaiden-2-jp-332811fb-b237331e5ff56277.zip",
+  "bytes": 519719,
+  "sha256": "3ddcc596c4d2bbada8f39b798a89e46b63e93d9d5c031f5042d412b5d35d2e4a",
+  "files": [
+    {
+      "name": "ganbare-goemon-gaiden-2-jp.system.bcan",
+      "bytes": 3678089,
+      "sha256": "7ab9872920ce6b481472cf49ac7c40236e46795e814864a60d6eeb62f9c457b2"
+    },
+    {
+      "name": "ganbare-goemon-gaiden-2-jp.tw.txt",
+      "bytes": 78281,
+      "sha256": "080d1e4496431a7cdf51970e8b73881417fbc12005c2aa05f053b3f1abd9b449"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "332811fbb9793e1babb289971e5459916410381a6a2c2e1e6598cc7dadcde1a5",
+      "header": "4e45531a102052182000700000000001"
+    }
+  ]
+}

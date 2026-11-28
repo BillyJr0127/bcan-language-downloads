@@ -1,0 +1,46 @@
+{
+  "game_id": "final-fantasy-ii-jp",
+  "platform": "fc",
+  "title": "Final Fantasy II（太空戰士二代）",
+  "status": "available-for-testing",
+  "engine_revision": 235,
+  "rom": "f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb",
+  "roms": [
+    "f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb"
+  ],
+  "version": "28a9e603fdcf7abd",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3024,
+  "segments": 2979,
+  "tag": "pack-final-fantasy-ii-jp-f9a5ab86-28a9e603fdcf7abd",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-ii-jp-f9a5ab86-28a9e603fdcf7abd/final-fantasy-ii-jp-f9a5ab86-28a9e603fdcf7abd.zip",
+  "bytes": 581970,
+  "sha256": "5109bbf8f8fd677e801c3d63bab8190995b566b36e2ce6a1cfa81ab40668f2d0",
+  "files": [
+    {
+      "name": "final-fantasy-ii-jp.jp.txt",
+      "bytes": 99280,
+      "sha256": "09205e8615708971bafc2f2c0bd383a6a0bfaa2f6cfccfaf88e34ea695edd793"
+    },
+    {
+      "name": "final-fantasy-ii-jp.system.bcan",
+      "bytes": 4455619,
+      "sha256": "2dce9f03682e7bcc2dcff9fdc0c7fc8f2c113d6a51e55039062c61ab52020530"
+    },
+    {
+      "name": "final-fantasy-ii-jp.tw.txt",
+      "bytes": 60286,
+      "sha256": "c08d7869517024a31b5e34768d6fd4003d63d54b5d271a293b9fb7e5b8b02d76"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb",
+      "header": "4e45531a100012080000700700000001"
+    }
+  ]
+}

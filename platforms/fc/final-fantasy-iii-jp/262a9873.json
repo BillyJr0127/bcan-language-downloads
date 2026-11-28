@@ -1,0 +1,46 @@
+{
+  "game_id": "final-fantasy-iii-jp",
+  "platform": "fc",
+  "title": "Final Fantasy III（太空戰士三代）",
+  "status": "available-for-testing",
+  "engine_revision": 235,
+  "rom": "262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2",
+  "roms": [
+    "262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2"
+  ],
+  "version": "3f24d21dde247bc2",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3926,
+  "segments": 3885,
+  "tag": "pack-final-fantasy-iii-jp-262a9873-3f24d21dde247bc2",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iii-jp-262a9873-3f24d21dde247bc2/final-fantasy-iii-jp-262a9873-3f24d21dde247bc2.zip",
+  "bytes": 789856,
+  "sha256": "87a74063cc2292088f106b5e1bef97b7883fc9b1c0a5744077a7595ed09edee8",
+  "files": [
+    {
+      "name": "final-fantasy-iii-jp.jp.txt",
+      "bytes": 147190,
+      "sha256": "70458e5300fbb84b97942c57ce728bd95b74f320dc96345bca4026bb4cde707d"
+    },
+    {
+      "name": "final-fantasy-iii-jp.system.bcan",
+      "bytes": 5816503,
+      "sha256": "3a88d97cecf3d341bb26d7497d62b1f7db3057ca6915bcd4db126af4402ed3cc"
+    },
+    {
+      "name": "final-fantasy-iii-jp.tw.txt",
+      "bytes": 93613,
+      "sha256": "2085d93a9567170eccdd9b3cfefd8d0d47835377dd8d0e743b5ab6092385ff05"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2",
+      "header": "4e45531a200042080000700700000001"
+    }
+  ]
+}

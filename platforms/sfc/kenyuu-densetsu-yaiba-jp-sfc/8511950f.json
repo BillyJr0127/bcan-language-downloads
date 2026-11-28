@@ -1,0 +1,52 @@
+{
+  "game_id": "kenyuu-densetsu-yaiba-jp-sfc",
+  "platform": "sfc",
+  "title": "劍勇傳說 YAIBA",
+  "status": "available-for-testing",
+  "engine_revision": 235,
+  "rom": "8511950f35be6bc2afd4a8dc2cf7fcbb73a98f42391cb07b7d062a91eff4ba51",
+  "roms": [
+    "8511950f35be6bc2afd4a8dc2cf7fcbb73a98f42391cb07b7d062a91eff4ba51"
+  ],
+  "version": "7a14139a27de9e7a",
+  "languages": [
+    "jp",
+    "tw",
+    "us",
+    "vi"
+  ],
+  "records": 1100,
+  "segments": 1996,
+  "tag": "pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a/kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a.zip",
+  "bytes": 382256,
+  "sha256": "c6d6f6936290e86cada9394951a9538635f4c218a737dd55bfe7598433e97f66",
+  "files": [
+    {
+      "name": "kenyuu-densetsu-yaiba-jp-sfc.jp.txt",
+      "bytes": 76477,
+      "sha256": "49fbdbe0d1065d082d80650f187d5799f9fc844739dbee916510bacdfca4a545"
+    },
+    {
+      "name": "kenyuu-densetsu-yaiba-jp-sfc.system.bcan",
+      "bytes": 2203850,
+      "sha256": "0cf657642ae09767683038edadffe1a50098a3e72370c10a5a268343f54f1d9d"
+    },
+    {
+      "name": "kenyuu-densetsu-yaiba-jp-sfc.tw.txt",
+      "bytes": 39601,
+      "sha256": "e8bcc38cb4615b12614d5f058e592fa71d3202ff1db1ba8d793db1c03e7ed8df"
+    },
+    {
+      "name": "kenyuu-densetsu-yaiba-jp-sfc.us.txt",
+      "bytes": 46543,
+      "sha256": "0cb7bb1c2cc361b946524889734d4a288e7db53a3a3e04b0ad57aebf7e53c40e"
+    },
+    {
+      "name": "kenyuu-densetsu-yaiba-jp-sfc.vi.txt",
+      "bytes": 58738,
+      "sha256": "3b80332e3ec7b2766db95a3430e76bf1f0c28f96d4e62b14bb4530fe71f92950"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}

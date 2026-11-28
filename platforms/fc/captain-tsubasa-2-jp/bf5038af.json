@@ -1,0 +1,46 @@
+{
+  "game_id": "captain-tsubasa-2-jp",
+  "platform": "fc",
+  "title": "足球小將 II：超級射手",
+  "status": "available-for-testing",
+  "engine_revision": 226,
+  "rom": "bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746",
+  "roms": [
+    "bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746"
+  ],
+  "version": "4facedc94ee6b264",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 2858,
+  "segments": 2858,
+  "tag": "pack-captain-tsubasa-2-jp-bf5038af-4facedc94ee6b264",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-captain-tsubasa-2-jp-bf5038af-4facedc94ee6b264/captain-tsubasa-2-jp-bf5038af-4facedc94ee6b264.zip",
+  "bytes": 473114,
+  "sha256": "d45662ad97043c197bf97e92902fc52f9706a67837a56172d8c0fb5f597808ab",
+  "files": [
+    {
+      "name": "captain-tsubasa-2-jp.jp.txt",
+      "bytes": 74813,
+      "sha256": "10b78787af3fa32864592ecbba48d461848c3bbbc68902872f4e5cad3d49d2f9"
+    },
+    {
+      "name": "captain-tsubasa-2-jp.system.bcan",
+      "bytes": 4041057,
+      "sha256": "b5c3bfd256d5781e12e14768c93937900274a1e2f431b8993d67c371f9e6b03e"
+    },
+    {
+      "name": "captain-tsubasa-2-jp.tw.txt",
+      "bytes": 47816,
+      "sha256": "44369afba1bed8b3d53605a575dd725910b48d76dcd9de2215a95d4191b421a6"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746",
+      "header": "4e45531a101040080000000000000001"
+    }
+  ]
+}

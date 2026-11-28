@@ -16,6 +16,52 @@
   },
   "packages": [
     {
+      "game_id": "dragon-ball-z-kyoushuu-saiya-jin-jp",
+      "platform": "fc",
+      "title": "七龍珠 Z：強襲賽亞人",
+      "status": "available-for-testing",
+      "engine_revision": 230,
+      "rom": "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce",
+      "roms": [
+        "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce"
+      ],
+      "version": "d5ed10e4cc58e651",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 2057,
+      "segments": 2257,
+      "tag": "pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651/dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651.zip",
+      "bytes": 387998,
+      "sha256": "04fa2e8081fd9bbb33368c94794255964bb4a93420102f72d351a63d2e3f1113",
+      "files": [
+        {
+          "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.jp.txt",
+          "bytes": 106231,
+          "sha256": "4dbd9376d896a62be5633d0ce63050c926d2e322fa2b6b3f665a0dcf66f77053"
+        },
+        {
+          "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.system.bcan",
+          "bytes": 3284221,
+          "sha256": "86a1bf545d5c3ef1a543e848bc5ccadd3d147da7d8cea52bb8b0c3532ef5aeaf"
+        },
+        {
+          "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.tw.txt",
+          "bytes": 66140,
+          "sha256": "f567f1a6a068f5e215a95d354a47b38bd1dbaca88a907cb5df6dc6693a139c78"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce",
+          "header": "4e45531a1020f2980000100000000001"
+        }
+      ]
+    },
+    {
       "game_id": "bahamut-lagoon-jp-sfc",
       "platform": "sfc",
       "title": "神龍奇兵（Bahamut Lagoon）",
@@ -82,6 +128,52 @@
         }
       ],
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
+      "game_id": "hokuto-no-ken-3-jp",
+      "platform": "fc",
+      "title": "北斗之拳 III",
+      "status": "available-for-testing",
+      "engine_revision": 205,
+      "rom": "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0",
+      "roms": [
+        "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0"
+      ],
+      "version": "a026bc3a57691a55",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 2850,
+      "segments": 2850,
+      "tag": "pack-hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55/hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55.zip",
+      "bytes": 487821,
+      "sha256": "5d44c26ec756725a71cdcd140d237449f384f3f42783a16d402fac4714833163",
+      "files": [
+        {
+          "name": "hokuto-no-ken-3-jp.jp.txt",
+          "bytes": 89985,
+          "sha256": "810acfb7733a4e20f89744e26e8414f55f5d03d32029b8bd8d7f01260a39cbd8"
+        },
+        {
+          "name": "hokuto-no-ken-3-jp.system.bcan",
+          "bytes": 4132805,
+          "sha256": "2e5178e11fa509471ba1dd5f56a268cffb0c5e651b5ed13af2e6185bced2bfc3"
+        },
+        {
+          "name": "hokuto-no-ken-3-jp.tw.txt",
+          "bytes": 57890,
+          "sha256": "e7998d566ff109807b70498521f3d747e53103e6cc746181dde1e25030922fa6"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0",
+          "header": "4e45531a100012080000700700000001"
+        }
+      ]
     },
     {
       "game_id": "seima-densetsu-3x3-eyes-jp-mcd",
@@ -284,37 +376,95 @@
       ]
     },
     {
+      "game_id": "final-fantasy-iii-jp",
+      "platform": "fc",
+      "title": "Final Fantasy III（太空戰士三代）",
+      "status": "available-for-testing",
+      "engine_revision": 235,
+      "rom": "262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2",
+      "roms": [
+        "262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2"
+      ],
+      "version": "3f24d21dde247bc2",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3926,
+      "segments": 3885,
+      "tag": "pack-final-fantasy-iii-jp-262a9873-3f24d21dde247bc2",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iii-jp-262a9873-3f24d21dde247bc2/final-fantasy-iii-jp-262a9873-3f24d21dde247bc2.zip",
+      "bytes": 789856,
+      "sha256": "87a74063cc2292088f106b5e1bef97b7883fc9b1c0a5744077a7595ed09edee8",
+      "files": [
+        {
+          "name": "final-fantasy-iii-jp.jp.txt",
+          "bytes": 147190,
+          "sha256": "70458e5300fbb84b97942c57ce728bd95b74f320dc96345bca4026bb4cde707d"
+        },
+        {
+          "name": "final-fantasy-iii-jp.system.bcan",
+          "bytes": 5816503,
+          "sha256": "3a88d97cecf3d341bb26d7497d62b1f7db3057ca6915bcd4db126af4402ed3cc"
+        },
+        {
+          "name": "final-fantasy-iii-jp.tw.txt",
+          "bytes": 93613,
+          "sha256": "2085d93a9567170eccdd9b3cfefd8d0d47835377dd8d0e743b5ab6092385ff05"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2",
+          "header": "4e45531a200042080000700700000001"
+        }
+      ]
+    },
+    {
       "game_id": "tenchi-wo-kurau-2-jp",
       "platform": "fc",
       "title": "吞食天地二：諸葛孔明傳",
       "status": "available-for-testing",
+      "engine_revision": 219,
       "rom": "2bc5970f8e2b6ddd0172e900b78d5234ed1919954cf00434a86ca18166a6f4bf",
       "roms": [
         "2bc5970f8e2b6ddd0172e900b78d5234ed1919954cf00434a86ca18166a6f4bf",
         "595f80febfc53a7a3698b5f5a98f565d800fd7bb87fbb5e62cf5bc16c628f968",
         "cf698e3f62a9fae73defd900f7c84e8f983117f4c82461d54b5510357d74269a"
       ],
-      "version": "d7e26c69fe89b5f5",
-      "engine_revision": 130,
+      "version": "5c8d8d94a061c20a",
       "languages": [
+        "jp",
+        "th",
         "tw"
       ],
-      "records": 2121,
-      "segments": 6394,
-      "tag": "pack-tenchi-wo-kurau-2-jp-2bc5970f-d7e26c69fe89b5f5",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-2-jp-2bc5970f-d7e26c69fe89b5f5/tenchi-wo-kurau-2-jp-2bc5970f-d7e26c69fe89b5f5.zip",
-      "bytes": 2208343,
-      "sha256": "4926c2626da39e39709295104d5d53bd30e1e71f912c0b73bd8a8e6d0f5678b2",
+      "records": 2200,
+      "segments": 6473,
+      "tag": "pack-tenchi-wo-kurau-2-jp-2bc5970f-5c8d8d94a061c20a",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-2-jp-2bc5970f-5c8d8d94a061c20a/tenchi-wo-kurau-2-jp-2bc5970f-5c8d8d94a061c20a.zip",
+      "bytes": 2541532,
+      "sha256": "c6515d5e7e3e0c5b25d34c36fe4b6f10e549f3ec07c6518505a7e23622c893dc",
       "files": [
         {
+          "name": "tenchi-wo-kurau-2-jp.jp.txt",
+          "bytes": 205479,
+          "sha256": "0bcc81a95c167314f03180bfcf7291476d0c0098032c31f0b6faba78b9b1926c"
+        },
+        {
           "name": "tenchi-wo-kurau-2-jp.system.bcan",
-          "bytes": 15913372,
-          "sha256": "e33bfa3aa992c98dcdca15e4d6f96e64c2d66a22513761b045818703fd08f009"
+          "bytes": 17177111,
+          "sha256": "2c779cc58940fcf21a8383c57ad0234cdeebc8eab732383a5574b5a63970aa18"
+        },
+        {
+          "name": "tenchi-wo-kurau-2-jp.th.txt",
+          "bytes": 350395,
+          "sha256": "376cbed5aa6980d611fdd2303569e795b7de344ecb91e85fdc876b0163838e26"
         },
         {
           "name": "tenchi-wo-kurau-2-jp.tw.txt",
-          "bytes": 118349,
-          "sha256": "b6b13931cbc4955d3420f24af4f9772ac25bc0f8e7df5bc260e005590512deb1"
+          "bytes": 119620,
+          "sha256": "7ea104197ae0867bc4c04f02f919a0d7cfb8c29cb537c51e83cd53cc719720d2"
         }
       ],
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
@@ -368,37 +518,141 @@
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
+      "game_id": "ganbare-goemon-gaiden-2-jp",
+      "platform": "fc",
+      "title": "大盜五右衛門外傳二代",
+      "status": "available-for-testing",
+      "engine_revision": 177,
+      "rom": "332811fbb9793e1babb289971e5459916410381a6a2c2e1e6598cc7dadcde1a5",
+      "roms": [
+        "332811fbb9793e1babb289971e5459916410381a6a2c2e1e6598cc7dadcde1a5"
+      ],
+      "version": "b237331e5ff56277",
+      "languages": [
+        "tw"
+      ],
+      "records": 1916,
+      "segments": 3673,
+      "tag": "pack-ganbare-goemon-gaiden-2-jp-332811fb-b237331e5ff56277",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-gaiden-2-jp-332811fb-b237331e5ff56277/ganbare-goemon-gaiden-2-jp-332811fb-b237331e5ff56277.zip",
+      "bytes": 519719,
+      "sha256": "3ddcc596c4d2bbada8f39b798a89e46b63e93d9d5c031f5042d412b5d35d2e4a",
+      "files": [
+        {
+          "name": "ganbare-goemon-gaiden-2-jp.system.bcan",
+          "bytes": 3678089,
+          "sha256": "7ab9872920ce6b481472cf49ac7c40236e46795e814864a60d6eeb62f9c457b2"
+        },
+        {
+          "name": "ganbare-goemon-gaiden-2-jp.tw.txt",
+          "bytes": 78281,
+          "sha256": "080d1e4496431a7cdf51970e8b73881417fbc12005c2aa05f053b3f1abd9b449"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "332811fbb9793e1babb289971e5459916410381a6a2c2e1e6598cc7dadcde1a5",
+          "header": "4e45531a102052182000700000000001"
+        }
+      ]
+    },
+    {
+      "game_id": "captain-tsubasa-jp",
+      "platform": "fc",
+      "title": "足球小將",
+      "status": "available-for-testing",
+      "engine_revision": 221,
+      "rom": "36ad23826026b8f5fd21914b3dce8df5574a6c37b4f0bb74f1899af93b63d37b",
+      "roms": [
+        "36ad23826026b8f5fd21914b3dce8df5574a6c37b4f0bb74f1899af93b63d37b"
+      ],
+      "version": "3fc135d1223df963",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 1367,
+      "segments": 1363,
+      "tag": "pack-captain-tsubasa-jp-36ad2382-3fc135d1223df963",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-captain-tsubasa-jp-36ad2382-3fc135d1223df963/captain-tsubasa-jp-36ad2382-3fc135d1223df963.zip",
+      "bytes": 264471,
+      "sha256": "54072fff724cc9dcf587711dde367428ef6ade865ee5d72a5e56cb08fec0a217",
+      "files": [
+        {
+          "name": "captain-tsubasa-jp.jp.txt",
+          "bytes": 35815,
+          "sha256": "f2b66e93282c4edccb75fa8ec96bb2e76f37ba60902e6579d2af67c121956100"
+        },
+        {
+          "name": "captain-tsubasa-jp.system.bcan",
+          "bytes": 2051369,
+          "sha256": "0d80046d03a16144d3957a85912593922b4b761d7ded02462c739f398031ee6a"
+        },
+        {
+          "name": "captain-tsubasa-jp.tw.txt",
+          "bytes": 23039,
+          "sha256": "ac916941071e9f9936bcfbcd63449653b5512031585da2e212663edf7005fafd"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "36ad23826026b8f5fd21914b3dce8df5574a6c37b4f0bb74f1899af93b63d37b",
+          "header": "4e45531a081010080000000000000001"
+        }
+      ]
+    },
+    {
       "game_id": "dragon-ball-3-gokuu-den-jp",
       "platform": "fc",
       "title": "七龍珠三代：悟空傳",
       "status": "available-for-testing",
+      "engine_revision": 235,
       "rom": "3b5929ecf790e39bf6dc435e3add5aa6bdbdd3bfec5ce41cffb798bcea1f9da3",
       "roms": [
         "3b5929ecf790e39bf6dc435e3add5aa6bdbdd3bfec5ce41cffb798bcea1f9da3",
         "697c14da1378dcc231b836706c075fddd409ef2a7c25828b0062a21832a66be3",
         "b7f865e4f7e80064982979f16afc659d9607519b8b858482f3d02475fb986c2b"
       ],
-      "version": "29221c250914bff9",
-      "engine_revision": 130,
+      "version": "1969745b4b18cbe6",
       "languages": [
-        "tw"
+        "jp",
+        "tw",
+        "us",
+        "vi"
       ],
       "records": 1508,
       "segments": 2098,
-      "tag": "pack-dragon-ball-3-gokuu-den-jp-3b5929ec-29221c250914bff9",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-3-gokuu-den-jp-3b5929ec-29221c250914bff9/dragon-ball-3-gokuu-den-jp-3b5929ec-29221c250914bff9.zip",
-      "bytes": 1206152,
-      "sha256": "9960ac3bec9959df9b2283c3d15b6c7d6f6ffecfb3febc73cc1306f37892c9d1",
+      "tag": "pack-dragon-ball-3-gokuu-den-jp-3b5929ec-1969745b4b18cbe6",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-3-gokuu-den-jp-3b5929ec-1969745b4b18cbe6/dragon-ball-3-gokuu-den-jp-3b5929ec-1969745b4b18cbe6.zip",
+      "bytes": 1288933,
+      "sha256": "da4621d132a90435a933b852413ce357a261ee104d4aaaadea10956134202589",
       "files": [
         {
+          "name": "dragon-ball-3-gokuu-den-jp.jp.txt",
+          "bytes": 96844,
+          "sha256": "b2a5da5d739f4f5b632b4e17ad758df9a088b69d1da922952a5138078b8dba9e"
+        },
+        {
           "name": "dragon-ball-3-gokuu-den-jp.system.bcan",
-          "bytes": 9720636,
-          "sha256": "5adabcec52b856fc61eeb9fd831cfc31805e0550b8ea95b3eb735a51aa898fee"
+          "bytes": 9909933,
+          "sha256": "91be0b5a72dc63ee08ae8b47d6eb51cbde9eec2f5aa61d2fbda8ab24f9b9e42d"
         },
         {
           "name": "dragon-ball-3-gokuu-den-jp.tw.txt",
           "bytes": 59781,
           "sha256": "1a1162458aca1c3db480fd2137e52466f0d300b520afec8ec9aa4f9b22186561"
+        },
+        {
+          "name": "dragon-ball-3-gokuu-den-jp.us.txt",
+          "bytes": 59887,
+          "sha256": "5503b6f909b4ec56e43a6e7cfe142531d54f03ad2696ddd0b2963ed3f0d34239"
+        },
+        {
+          "name": "dragon-ball-3-gokuu-den-jp.vi.txt",
+          "bytes": 74892,
+          "sha256": "a86894bbb90d538235bb8649e58976eb2e8b372d85c1025a2d507cc2382fd88c"
         }
       ],
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
@@ -572,6 +826,52 @@
       ]
     },
     {
+      "game_id": "tenchi-wo-kurau-jp",
+      "platform": "fc",
+      "title": "吞食天地",
+      "status": "available-for-testing",
+      "engine_revision": 215,
+      "rom": "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912",
+      "roms": [
+        "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912"
+      ],
+      "version": "2029257de9266594",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 1675,
+      "segments": 3424,
+      "tag": "pack-tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594/tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594.zip",
+      "bytes": 416495,
+      "sha256": "344840002f9c0ef8e95c9504b15b5f9b4dee9afb6c9357a93c9adc58ecc378f4",
+      "files": [
+        {
+          "name": "tenchi-wo-kurau-jp.jp.txt",
+          "bytes": 97676,
+          "sha256": "74302dc5b8d522a5ece38f039fa331de57b9bcafc950e86f651989435be30f3c"
+        },
+        {
+          "name": "tenchi-wo-kurau-jp.system.bcan",
+          "bytes": 2751827,
+          "sha256": "8d8801b71fc6bcaafccccec2cab568c3901a913fd2e35da57efd5fbfdd1ed7e8"
+        },
+        {
+          "name": "tenchi-wo-kurau-jp.tw.txt",
+          "bytes": 57005,
+          "sha256": "d5c7f36730ea76319ec54c4b3068010a18b4312338c1b707140c7cdbf6237d58"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912",
+          "header": "4e45531a100012080000700700000001"
+        }
+      ]
+    },
+    {
       "game_id": "lunar-eternal-blue-jp-mcd",
       "platform": "mcd",
       "title": "銀河之星二代（Lunar: Eternal Blue）",
@@ -605,6 +905,52 @@
         }
       ],
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
+      "game_id": "hokuto-no-ken-4-jp",
+      "platform": "fc",
+      "title": "北斗之拳 IV",
+      "status": "available-for-testing",
+      "engine_revision": 206,
+      "rom": "6237aafed56a8f137a79deaf2c0e0caf9094bd82c61165c6fda0a4ab6b161a7d",
+      "roms": [
+        "6237aafed56a8f137a79deaf2c0e0caf9094bd82c61165c6fda0a4ab6b161a7d"
+      ],
+      "version": "5127a32d35aa0d39",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 2999,
+      "segments": 2994,
+      "tag": "pack-hokuto-no-ken-4-jp-6237aafe-5127a32d35aa0d39",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-hokuto-no-ken-4-jp-6237aafe-5127a32d35aa0d39/hokuto-no-ken-4-jp-6237aafe-5127a32d35aa0d39.zip",
+      "bytes": 587685,
+      "sha256": "f2b168904903e057ad8b639e1bdbd1265033776c47a393464e92d3803d38115a",
+      "files": [
+        {
+          "name": "hokuto-no-ken-4-jp.jp.txt",
+          "bytes": 117126,
+          "sha256": "a296f6ae92eb37589210938b70fcdc1698fa48bddf0c99044ad702cbac0ce5d2"
+        },
+        {
+          "name": "hokuto-no-ken-4-jp.system.bcan",
+          "bytes": 4408322,
+          "sha256": "a5eacd67328deeafb0068bc80907650d1839e560e285c0652f42461569a21a51"
+        },
+        {
+          "name": "hokuto-no-ken-4-jp.tw.txt",
+          "bytes": 72960,
+          "sha256": "83b6c8e73509d6fdfd5f8fc0a586ec3247ddee80e7c355a735e6083ce9eab7e4"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "6237aafed56a8f137a79deaf2c0e0caf9094bd82c61165c6fda0a4ab6b161a7d",
+          "header": "4e45531a100012080000700700000001"
+        }
+      ]
     },
     {
       "game_id": "gg-madou-monogatari-a",
@@ -802,6 +1148,138 @@
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
+      "game_id": "knight-gundam-monogatari-jp",
+      "platform": "fc",
+      "title": "SD 鋼彈外傳：騎士鋼彈物語",
+      "status": "available-for-testing",
+      "engine_revision": 207,
+      "rom": "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355",
+      "roms": [
+        "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355"
+      ],
+      "version": "89c9d717a58f0ac2",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3035,
+      "segments": 3035,
+      "tag": "pack-knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2/knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2.zip",
+      "bytes": 572488,
+      "sha256": "53f310e4caf979a20553270d98b4ae00bd5daeaa6f1ecf59917601ecdc380090",
+      "files": [
+        {
+          "name": "knight-gundam-monogatari-jp.jp.txt",
+          "bytes": 102360,
+          "sha256": "147c3455f9123be9e8116885a5e1374283a2912e28dd5abfab42914f5616dddd"
+        },
+        {
+          "name": "knight-gundam-monogatari-jp.system.bcan",
+          "bytes": 4365230,
+          "sha256": "769bf16015a62207c5edd270578b3b9960beddd1b4d935508ed3267b1281fe15"
+        },
+        {
+          "name": "knight-gundam-monogatari-jp.tw.txt",
+          "bytes": 64950,
+          "sha256": "c723ec5b71a01b5185a0b7b5f9b0951c68efbc90388c79dcbe04f1909e94908e"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355",
+          "header": "4e45531a1010f2980000100000000001"
+        }
+      ]
+    },
+    {
+      "game_id": "kaijuu-monogatari-jp",
+      "platform": "fc",
+      "title": "貝獸物語",
+      "status": "available-for-testing",
+      "engine_revision": 235,
+      "rom": "7a0fc4cc58b1502f331ad77a7fac71d8b70c214d636ec5489e14935f5f435ab8",
+      "roms": [
+        "7a0fc4cc58b1502f331ad77a7fac71d8b70c214d636ec5489e14935f5f435ab8"
+      ],
+      "version": "b3ceb574ce3a01a0",
+      "languages": [
+        "tw"
+      ],
+      "records": 2494,
+      "segments": 3617,
+      "tag": "pack-kaijuu-monogatari-jp-7a0fc4cc-b3ceb574ce3a01a0",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kaijuu-monogatari-jp-7a0fc4cc-b3ceb574ce3a01a0/kaijuu-monogatari-jp-7a0fc4cc-b3ceb574ce3a01a0.zip",
+      "bytes": 572964,
+      "sha256": "8d66674140cb452e201b4f2d0e5af3619230b5a292c33c13fcd6ea50f1375940",
+      "files": [
+        {
+          "name": "kaijuu-monogatari-jp.system.bcan",
+          "bytes": 4183946,
+          "sha256": "236ed9160ddc4fca47ac46a2e1171c21ab231ac4d293591c7e97cb80be7f6601"
+        },
+        {
+          "name": "kaijuu-monogatari-jp.tw.txt",
+          "bytes": 75375,
+          "sha256": "15a337e008d0bd1ce8d234720d7414149ab7d4f489b845bc6f10a797083c4ef0"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "7a0fc4cc58b1502f331ad77a7fac71d8b70c214d636ec5489e14935f5f435ab8",
+          "header": "4e45531a081032182000000000000001"
+        }
+      ]
+    },
+    {
+      "game_id": "knight-gundam-monogatari-2-jp",
+      "platform": "fc",
+      "title": "SD 鋼彈外傳：騎士鋼彈物語 2 光之騎士",
+      "status": "available-for-testing",
+      "engine_revision": 214,
+      "rom": "7b01e9f433e47f82fdc1aca41c9e3e192ba2c28366d165010fdde6c5a739674b",
+      "roms": [
+        "7b01e9f433e47f82fdc1aca41c9e3e192ba2c28366d165010fdde6c5a739674b"
+      ],
+      "version": "bfe184b307edb5e2",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3916,
+      "segments": 3916,
+      "tag": "pack-knight-gundam-monogatari-2-jp-7b01e9f4-bfe184b307edb5e2",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-2-jp-7b01e9f4-bfe184b307edb5e2/knight-gundam-monogatari-2-jp-7b01e9f4-bfe184b307edb5e2.zip",
+      "bytes": 791043,
+      "sha256": "068278f1ff315dcde0ac9af6e3b1483040bd349d082cc5ecfb4bda3e675250dd",
+      "files": [
+        {
+          "name": "knight-gundam-monogatari-2-jp.jp.txt",
+          "bytes": 166701,
+          "sha256": "a45cb59e1136778ba6048dd2afab0566a9c6ca7ef80f4f5930da24fa40794f30"
+        },
+        {
+          "name": "knight-gundam-monogatari-2-jp.system.bcan",
+          "bytes": 5841599,
+          "sha256": "8d2860df6d8163bec5e91ad6abb48b2435df1321e841cbc1d02f2953bd4dac72"
+        },
+        {
+          "name": "knight-gundam-monogatari-2-jp.tw.txt",
+          "bytes": 100533,
+          "sha256": "0075286de24d1e69cf22a85589f41beab192bc7e3750a582d71493be8d6113cc"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "7b01e9f433e47f82fdc1aca41c9e3e192ba2c28366d165010fdde6c5a739674b",
+          "header": "4e45531a102002185000200000000001"
+        }
+      ]
+    },
+    {
       "game_id": "shining-force-cd-jp-mcd",
       "platform": "mcd",
       "title": "光明與黑暗 CD（Shining Force CD）",
@@ -899,6 +1377,58 @@
           "name": "lunar-silver-star-jp-mcd.tw.txt",
           "bytes": 481127,
           "sha256": "b427d0470173d8a56b78276c8067005068a17369855b697c316d5e9459c908d3"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
+      "game_id": "kenyuu-densetsu-yaiba-jp-sfc",
+      "platform": "sfc",
+      "title": "劍勇傳說 YAIBA",
+      "status": "available-for-testing",
+      "engine_revision": 235,
+      "rom": "8511950f35be6bc2afd4a8dc2cf7fcbb73a98f42391cb07b7d062a91eff4ba51",
+      "roms": [
+        "8511950f35be6bc2afd4a8dc2cf7fcbb73a98f42391cb07b7d062a91eff4ba51"
+      ],
+      "version": "7a14139a27de9e7a",
+      "languages": [
+        "jp",
+        "tw",
+        "us",
+        "vi"
+      ],
+      "records": 1100,
+      "segments": 1996,
+      "tag": "pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a/kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a.zip",
+      "bytes": 382256,
+      "sha256": "c6d6f6936290e86cada9394951a9538635f4c218a737dd55bfe7598433e97f66",
+      "files": [
+        {
+          "name": "kenyuu-densetsu-yaiba-jp-sfc.jp.txt",
+          "bytes": 76477,
+          "sha256": "49fbdbe0d1065d082d80650f187d5799f9fc844739dbee916510bacdfca4a545"
+        },
+        {
+          "name": "kenyuu-densetsu-yaiba-jp-sfc.system.bcan",
+          "bytes": 2203850,
+          "sha256": "0cf657642ae09767683038edadffe1a50098a3e72370c10a5a268343f54f1d9d"
+        },
+        {
+          "name": "kenyuu-densetsu-yaiba-jp-sfc.tw.txt",
+          "bytes": 39601,
+          "sha256": "e8bcc38cb4615b12614d5f058e592fa71d3202ff1db1ba8d793db1c03e7ed8df"
+        },
+        {
+          "name": "kenyuu-densetsu-yaiba-jp-sfc.us.txt",
+          "bytes": 46543,
+          "sha256": "0cb7bb1c2cc361b946524889734d4a288e7db53a3a3e04b0ad57aebf7e53c40e"
+        },
+        {
+          "name": "kenyuu-densetsu-yaiba-jp-sfc.vi.txt",
+          "bytes": 58738,
+          "sha256": "3b80332e3ec7b2766db95a3430e76bf1f0c28f96d4e62b14bb4530fe71f92950"
         }
       ],
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
@@ -1317,6 +1847,52 @@
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
+      "game_id": "captain-tsubasa-2-jp",
+      "platform": "fc",
+      "title": "足球小將 II：超級射手",
+      "status": "available-for-testing",
+      "engine_revision": 226,
+      "rom": "bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746",
+      "roms": [
+        "bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746"
+      ],
+      "version": "4facedc94ee6b264",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 2858,
+      "segments": 2858,
+      "tag": "pack-captain-tsubasa-2-jp-bf5038af-4facedc94ee6b264",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-captain-tsubasa-2-jp-bf5038af-4facedc94ee6b264/captain-tsubasa-2-jp-bf5038af-4facedc94ee6b264.zip",
+      "bytes": 473114,
+      "sha256": "d45662ad97043c197bf97e92902fc52f9706a67837a56172d8c0fb5f597808ab",
+      "files": [
+        {
+          "name": "captain-tsubasa-2-jp.jp.txt",
+          "bytes": 74813,
+          "sha256": "10b78787af3fa32864592ecbba48d461848c3bbbc68902872f4e5cad3d49d2f9"
+        },
+        {
+          "name": "captain-tsubasa-2-jp.system.bcan",
+          "bytes": 4041057,
+          "sha256": "b5c3bfd256d5781e12e14768c93937900274a1e2f431b8993d67c371f9e6b03e"
+        },
+        {
+          "name": "captain-tsubasa-2-jp.tw.txt",
+          "bytes": 47816,
+          "sha256": "44369afba1bed8b3d53605a575dd725910b48d76dcd9de2215a95d4191b421a6"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746",
+          "header": "4e45531a101040080000000000000001"
+        }
+      ]
+    },
+    {
       "game_id": "hanjuku-hero-jp",
       "platform": "fc",
       "title": "半熟英雄",
@@ -1352,6 +1928,46 @@
         {
           "rom": "c2e0caa791f5285490aa81673aeabd4300ad4f7377ccec7238dc801caa63b12b",
           "header": "4e45531a080012080000700700000001"
+        }
+      ]
+    },
+    {
+      "game_id": "megami-tensei-1-jp",
+      "platform": "fc",
+      "title": "數位惡魔物語 女神轉生",
+      "status": "available-for-testing",
+      "engine_revision": 162,
+      "rom": "d4b66d1130f8f3a6eeb1e6a17854dc1e5975f6ce52a6e84adee6438b9d813e41",
+      "roms": [
+        "d4b66d1130f8f3a6eeb1e6a17854dc1e5975f6ce52a6e84adee6438b9d813e41"
+      ],
+      "version": "63aaea39fcf6c3a7",
+      "languages": [
+        "tw"
+      ],
+      "records": 775,
+      "segments": 2073,
+      "tag": "pack-megami-tensei-1-jp-d4b66d11-63aaea39fcf6c3a7",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-megami-tensei-1-jp-d4b66d11-63aaea39fcf6c3a7/megami-tensei-1-jp-d4b66d11-63aaea39fcf6c3a7.zip",
+      "bytes": 234330,
+      "sha256": "2b6d0ec0b9c160ebb991620046a57445195a71a5f5a0f6dc8a8900033842cc56",
+      "files": [
+        {
+          "name": "megami-tensei-1-jp.system.bcan",
+          "bytes": 1821875,
+          "sha256": "a6fa00873ee6271cd1b0050cbf7bb06d5d2f83a7e5fe22aedf1a33f42294a284"
+        },
+        {
+          "name": "megami-tensei-1-jp.tw.txt",
+          "bytes": 20760,
+          "sha256": "b242b31443d259e025e9772f6ac48dd5219daced6cf3b9120626af9443b05313"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "d4b66d1130f8f3a6eeb1e6a17854dc1e5975f6ce52a6e84adee6438b9d813e41",
+          "header": "4e45531a0810c1480000000000000001"
         }
       ]
     },
@@ -1458,6 +2074,52 @@
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
+      "game_id": "final-fantasy-jp",
+      "platform": "fc",
+      "title": "Final Fantasy（太空戰士）",
+      "status": "available-for-testing",
+      "engine_revision": 235,
+      "rom": "e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf",
+      "roms": [
+        "e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf"
+      ],
+      "version": "4dff3dd2cce2fab7",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 1642,
+      "segments": 1609,
+      "tag": "pack-final-fantasy-jp-e65972d9-4dff3dd2cce2fab7",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-jp-e65972d9-4dff3dd2cce2fab7/final-fantasy-jp-e65972d9-4dff3dd2cce2fab7.zip",
+      "bytes": 354856,
+      "sha256": "e200b86845a7a5b54624786a53c0e4fb02047e8767989cb9bc22826c20f1f88f",
+      "files": [
+        {
+          "name": "final-fantasy-jp.jp.txt",
+          "bytes": 60660,
+          "sha256": "a555ee19758f61b0b467581bdd5b121eeb23cd791e1468939a77ed0d156d61da"
+        },
+        {
+          "name": "final-fantasy-jp.system.bcan",
+          "bytes": 2704855,
+          "sha256": "db45059dfeaa32978006908033a39c7538c2830d76c34ad62640783c3cd2a41a"
+        },
+        {
+          "name": "final-fantasy-jp.tw.txt",
+          "bytes": 36073,
+          "sha256": "811d1c6d5b23f2c9e610cc95386a8512e1cc9721cc6a5580fcc52164ea75e023"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf",
+          "header": "4e45531a100012080000700700000001"
+        }
+      ]
+    },
+    {
       "game_id": "ganbare-goemon-karakuri-douchuu",
       "platform": "fc",
       "title": "大盜五右衛門",
@@ -1500,6 +2162,144 @@
         {
           "rom": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320",
           "header": "4e45531a0810b1400000000000000000"
+        }
+      ]
+    },
+    {
+      "game_id": "dragon-ball-z-ii-gekishin-freeza-jp",
+      "platform": "fc",
+      "title": "七龍珠 Z II：激神弗利札",
+      "status": "available-for-testing",
+      "engine_revision": 235,
+      "rom": "f0569ec8cb1eb8140aa2465e5ce1319f41b8c81c98ff56556e8f543f31942713",
+      "roms": [
+        "f0569ec8cb1eb8140aa2465e5ce1319f41b8c81c98ff56556e8f543f31942713"
+      ],
+      "version": "89c838a79f025508",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3357,
+      "segments": 3628,
+      "tag": "pack-dragon-ball-z-ii-gekishin-freeza-jp-f0569ec8-89c838a79f025508",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-ii-gekishin-freeza-jp-f0569ec8-89c838a79f025508/dragon-ball-z-ii-gekishin-freeza-jp-f0569ec8-89c838a79f025508.zip",
+      "bytes": 630926,
+      "sha256": "a04f609a45dc01dd9cb4f23350b9f0ecd86c31f0a616b9bbcf374763ea114d42",
+      "files": [
+        {
+          "name": "dragon-ball-z-ii-gekishin-freeza-jp.jp.txt",
+          "bytes": 171418,
+          "sha256": "6f3fa4caed25477131239a0eede1e4fa42ed3cfb461f1bf37d69cf9b4e459681"
+        },
+        {
+          "name": "dragon-ball-z-ii-gekishin-freeza-jp.system.bcan",
+          "bytes": 5276690,
+          "sha256": "1fad717573d8552d38d360f1db379685264098f4f608fc0eee0c411836f081e1"
+        },
+        {
+          "name": "dragon-ball-z-ii-gekishin-freeza-jp.tw.txt",
+          "bytes": 97084,
+          "sha256": "13c5446929689e89c182216efcb49043ab75abf31e63561ae82cbce7f19cbd99"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "f0569ec8cb1eb8140aa2465e5ce1319f41b8c81c98ff56556e8f543f31942713",
+          "header": "4e45531a102002185000200000000001"
+        }
+      ]
+    },
+    {
+      "game_id": "final-fantasy-ii-jp",
+      "platform": "fc",
+      "title": "Final Fantasy II（太空戰士二代）",
+      "status": "available-for-testing",
+      "engine_revision": 235,
+      "rom": "f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb",
+      "roms": [
+        "f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb"
+      ],
+      "version": "28a9e603fdcf7abd",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3024,
+      "segments": 2979,
+      "tag": "pack-final-fantasy-ii-jp-f9a5ab86-28a9e603fdcf7abd",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-ii-jp-f9a5ab86-28a9e603fdcf7abd/final-fantasy-ii-jp-f9a5ab86-28a9e603fdcf7abd.zip",
+      "bytes": 581970,
+      "sha256": "5109bbf8f8fd677e801c3d63bab8190995b566b36e2ce6a1cfa81ab40668f2d0",
+      "files": [
+        {
+          "name": "final-fantasy-ii-jp.jp.txt",
+          "bytes": 99280,
+          "sha256": "09205e8615708971bafc2f2c0bd383a6a0bfaa2f6cfccfaf88e34ea695edd793"
+        },
+        {
+          "name": "final-fantasy-ii-jp.system.bcan",
+          "bytes": 4455619,
+          "sha256": "2dce9f03682e7bcc2dcff9fdc0c7fc8f2c113d6a51e55039062c61ab52020530"
+        },
+        {
+          "name": "final-fantasy-ii-jp.tw.txt",
+          "bytes": 60286,
+          "sha256": "c08d7869517024a31b5e34768d6fd4003d63d54b5d271a293b9fb7e5b8b02d76"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb",
+          "header": "4e45531a100012080000700700000001"
+        }
+      ]
+    },
+    {
+      "game_id": "knight-gundam-monogatari-3-jp",
+      "platform": "fc",
+      "title": "SD 鋼彈外傳：騎士鋼彈物語 3 傳說的騎士團",
+      "status": "available-for-testing",
+      "engine_revision": 214,
+      "rom": "fa793f1153719a8950a3be187f9a6fad7ccaa2c59ee923d08d93c50b3fb221d7",
+      "roms": [
+        "fa793f1153719a8950a3be187f9a6fad7ccaa2c59ee923d08d93c50b3fb221d7"
+      ],
+      "version": "bf5bf2a999e00d2f",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3555,
+      "segments": 3555,
+      "tag": "pack-knight-gundam-monogatari-3-jp-fa793f11-bf5bf2a999e00d2f",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-3-jp-fa793f11-bf5bf2a999e00d2f/knight-gundam-monogatari-3-jp-fa793f11-bf5bf2a999e00d2f.zip",
+      "bytes": 766740,
+      "sha256": "27b364185f909fdf04bbf2cd68b48262abbe13f9a6dd33a41b29f0fa03025bb1",
+      "files": [
+        {
+          "name": "knight-gundam-monogatari-3-jp.jp.txt",
+          "bytes": 169381,
+          "sha256": "4af8f728558277e6fd52bb4e5958d85c5a19fd904d02b303442155f019eaf8c4"
+        },
+        {
+          "name": "knight-gundam-monogatari-3-jp.system.bcan",
+          "bytes": 5306451,
+          "sha256": "43b049cc28a66e34bb16d87f91308870f94e915c77d61623208e6524bfb919f6"
+        },
+        {
+          "name": "knight-gundam-monogatari-3-jp.tw.txt",
+          "bytes": 97858,
+          "sha256": "937981afa9619bc4b9ebd2967fb941f5db1afc0ff48f11d3c9080195c3914021"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+      "famicom": [
+        {
+          "rom": "fa793f1153719a8950a3be187f9a6fad7ccaa2c59ee923d08d93c50b3fb221d7",
+          "header": "4e45531a102002185000200000000001"
         }
       ]
     },

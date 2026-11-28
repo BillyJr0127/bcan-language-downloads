@@ -1,0 +1,46 @@
+{
+  "game_id": "dragon-ball-z-ii-gekishin-freeza-jp",
+  "platform": "fc",
+  "title": "七龍珠 Z II：激神弗利札",
+  "status": "available-for-testing",
+  "engine_revision": 235,
+  "rom": "f0569ec8cb1eb8140aa2465e5ce1319f41b8c81c98ff56556e8f543f31942713",
+  "roms": [
+    "f0569ec8cb1eb8140aa2465e5ce1319f41b8c81c98ff56556e8f543f31942713"
+  ],
+  "version": "89c838a79f025508",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3357,
+  "segments": 3628,
+  "tag": "pack-dragon-ball-z-ii-gekishin-freeza-jp-f0569ec8-89c838a79f025508",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-ii-gekishin-freeza-jp-f0569ec8-89c838a79f025508/dragon-ball-z-ii-gekishin-freeza-jp-f0569ec8-89c838a79f025508.zip",
+  "bytes": 630926,
+  "sha256": "a04f609a45dc01dd9cb4f23350b9f0ecd86c31f0a616b9bbcf374763ea114d42",
+  "files": [
+    {
+      "name": "dragon-ball-z-ii-gekishin-freeza-jp.jp.txt",
+      "bytes": 171418,
+      "sha256": "6f3fa4caed25477131239a0eede1e4fa42ed3cfb461f1bf37d69cf9b4e459681"
+    },
+    {
+      "name": "dragon-ball-z-ii-gekishin-freeza-jp.system.bcan",
+      "bytes": 5276690,
+      "sha256": "1fad717573d8552d38d360f1db379685264098f4f608fc0eee0c411836f081e1"
+    },
+    {
+      "name": "dragon-ball-z-ii-gekishin-freeza-jp.tw.txt",
+      "bytes": 97084,
+      "sha256": "13c5446929689e89c182216efcb49043ab75abf31e63561ae82cbce7f19cbd99"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "f0569ec8cb1eb8140aa2465e5ce1319f41b8c81c98ff56556e8f543f31942713",
+      "header": "4e45531a102002185000200000000001"
+    }
+  ]
+}

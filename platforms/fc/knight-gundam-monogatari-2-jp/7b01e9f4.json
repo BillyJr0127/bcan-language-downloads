@@ -1,0 +1,46 @@
+{
+  "game_id": "knight-gundam-monogatari-2-jp",
+  "platform": "fc",
+  "title": "SD 鋼彈外傳：騎士鋼彈物語 2 光之騎士",
+  "status": "available-for-testing",
+  "engine_revision": 214,
+  "rom": "7b01e9f433e47f82fdc1aca41c9e3e192ba2c28366d165010fdde6c5a739674b",
+  "roms": [
+    "7b01e9f433e47f82fdc1aca41c9e3e192ba2c28366d165010fdde6c5a739674b"
+  ],
+  "version": "bfe184b307edb5e2",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3916,
+  "segments": 3916,
+  "tag": "pack-knight-gundam-monogatari-2-jp-7b01e9f4-bfe184b307edb5e2",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-2-jp-7b01e9f4-bfe184b307edb5e2/knight-gundam-monogatari-2-jp-7b01e9f4-bfe184b307edb5e2.zip",
+  "bytes": 791043,
+  "sha256": "068278f1ff315dcde0ac9af6e3b1483040bd349d082cc5ecfb4bda3e675250dd",
+  "files": [
+    {
+      "name": "knight-gundam-monogatari-2-jp.jp.txt",
+      "bytes": 166701,
+      "sha256": "a45cb59e1136778ba6048dd2afab0566a9c6ca7ef80f4f5930da24fa40794f30"
+    },
+    {
+      "name": "knight-gundam-monogatari-2-jp.system.bcan",
+      "bytes": 5841599,
+      "sha256": "8d2860df6d8163bec5e91ad6abb48b2435df1321e841cbc1d02f2953bd4dac72"
+    },
+    {
+      "name": "knight-gundam-monogatari-2-jp.tw.txt",
+      "bytes": 100533,
+      "sha256": "0075286de24d1e69cf22a85589f41beab192bc7e3750a582d71493be8d6113cc"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "7b01e9f433e47f82fdc1aca41c9e3e192ba2c28366d165010fdde6c5a739674b",
+      "header": "4e45531a102002185000200000000001"
+    }
+  ]
+}

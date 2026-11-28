@@ -1,0 +1,40 @@
+{
+  "game_id": "kaijuu-monogatari-jp",
+  "platform": "fc",
+  "title": "貝獸物語",
+  "status": "available-for-testing",
+  "engine_revision": 235,
+  "rom": "7a0fc4cc58b1502f331ad77a7fac71d8b70c214d636ec5489e14935f5f435ab8",
+  "roms": [
+    "7a0fc4cc58b1502f331ad77a7fac71d8b70c214d636ec5489e14935f5f435ab8"
+  ],
+  "version": "b3ceb574ce3a01a0",
+  "languages": [
+    "tw"
+  ],
+  "records": 2494,
+  "segments": 3617,
+  "tag": "pack-kaijuu-monogatari-jp-7a0fc4cc-b3ceb574ce3a01a0",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kaijuu-monogatari-jp-7a0fc4cc-b3ceb574ce3a01a0/kaijuu-monogatari-jp-7a0fc4cc-b3ceb574ce3a01a0.zip",
+  "bytes": 572964,
+  "sha256": "8d66674140cb452e201b4f2d0e5af3619230b5a292c33c13fcd6ea50f1375940",
+  "files": [
+    {
+      "name": "kaijuu-monogatari-jp.system.bcan",
+      "bytes": 4183946,
+      "sha256": "236ed9160ddc4fca47ac46a2e1171c21ab231ac4d293591c7e97cb80be7f6601"
+    },
+    {
+      "name": "kaijuu-monogatari-jp.tw.txt",
+      "bytes": 75375,
+      "sha256": "15a337e008d0bd1ce8d234720d7414149ab7d4f489b845bc6f10a797083c4ef0"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "7a0fc4cc58b1502f331ad77a7fac71d8b70c214d636ec5489e14935f5f435ab8",
+      "header": "4e45531a081032182000000000000001"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "game_id": "hokuto-no-ken-3-jp",
+  "platform": "fc",
+  "title": "北斗之拳 III",
+  "status": "available-for-testing",
+  "engine_revision": 205,
+  "rom": "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0",
+  "roms": [
+    "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0"
+  ],
+  "version": "a026bc3a57691a55",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 2850,
+  "segments": 2850,
+  "tag": "pack-hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55/hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55.zip",
+  "bytes": 487821,
+  "sha256": "5d44c26ec756725a71cdcd140d237449f384f3f42783a16d402fac4714833163",
+  "files": [
+    {
+      "name": "hokuto-no-ken-3-jp.jp.txt",
+      "bytes": 89985,
+      "sha256": "810acfb7733a4e20f89744e26e8414f55f5d03d32029b8bd8d7f01260a39cbd8"
+    },
+    {
+      "name": "hokuto-no-ken-3-jp.system.bcan",
+      "bytes": 4132805,
+      "sha256": "2e5178e11fa509471ba1dd5f56a268cffb0c5e651b5ed13af2e6185bced2bfc3"
+    },
+    {
+      "name": "hokuto-no-ken-3-jp.tw.txt",
+      "bytes": 57890,
+      "sha256": "e7998d566ff109807b70498521f3d747e53103e6cc746181dde1e25030922fa6"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0",
+      "header": "4e45531a100012080000700700000001"
+    }
+  ]
+}

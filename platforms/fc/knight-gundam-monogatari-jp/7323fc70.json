@@ -1,0 +1,46 @@
+{
+  "game_id": "knight-gundam-monogatari-jp",
+  "platform": "fc",
+  "title": "SD 鋼彈外傳：騎士鋼彈物語",
+  "status": "available-for-testing",
+  "engine_revision": 207,
+  "rom": "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355",
+  "roms": [
+    "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355"
+  ],
+  "version": "89c9d717a58f0ac2",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3035,
+  "segments": 3035,
+  "tag": "pack-knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2/knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2.zip",
+  "bytes": 572488,
+  "sha256": "53f310e4caf979a20553270d98b4ae00bd5daeaa6f1ecf59917601ecdc380090",
+  "files": [
+    {
+      "name": "knight-gundam-monogatari-jp.jp.txt",
+      "bytes": 102360,
+      "sha256": "147c3455f9123be9e8116885a5e1374283a2912e28dd5abfab42914f5616dddd"
+    },
+    {
+      "name": "knight-gundam-monogatari-jp.system.bcan",
+      "bytes": 4365230,
+      "sha256": "769bf16015a62207c5edd270578b3b9960beddd1b4d935508ed3267b1281fe15"
+    },
+    {
+      "name": "knight-gundam-monogatari-jp.tw.txt",
+      "bytes": 64950,
+      "sha256": "c723ec5b71a01b5185a0b7b5f9b0951c68efbc90388c79dcbe04f1909e94908e"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355",
+      "header": "4e45531a1010f2980000100000000001"
+    }
+  ]
+}

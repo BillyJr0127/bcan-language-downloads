@@ -1,0 +1,46 @@
+{
+  "game_id": "dragon-ball-z-kyoushuu-saiya-jin-jp",
+  "platform": "fc",
+  "title": "七龍珠 Z：強襲賽亞人",
+  "status": "available-for-testing",
+  "engine_revision": 230,
+  "rom": "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce",
+  "roms": [
+    "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce"
+  ],
+  "version": "d5ed10e4cc58e651",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 2057,
+  "segments": 2257,
+  "tag": "pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651/dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651.zip",
+  "bytes": 387998,
+  "sha256": "04fa2e8081fd9bbb33368c94794255964bb4a93420102f72d351a63d2e3f1113",
+  "files": [
+    {
+      "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.jp.txt",
+      "bytes": 106231,
+      "sha256": "4dbd9376d896a62be5633d0ce63050c926d2e322fa2b6b3f665a0dcf66f77053"
+    },
+    {
+      "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.system.bcan",
+      "bytes": 3284221,
+      "sha256": "86a1bf545d5c3ef1a543e848bc5ccadd3d147da7d8cea52bb8b0c3532ef5aeaf"
+    },
+    {
+      "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.tw.txt",
+      "bytes": 66140,
+      "sha256": "f567f1a6a068f5e215a95d354a47b38bd1dbaca88a907cb5df6dc6693a139c78"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "famicom": [
+    {
+      "rom": "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce",
+      "header": "4e45531a1020f2980000100000000001"
+    }
+  ]
+}
