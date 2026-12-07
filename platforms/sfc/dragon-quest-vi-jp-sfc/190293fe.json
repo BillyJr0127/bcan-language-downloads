@@ -1,0 +1,40 @@
+{
+  "game_id": "dragon-quest-vi-jp-sfc",
+  "platform": "sfc",
+  "title": "勇者鬥惡龍 VI",
+  "status": "available-for-testing",
+  "engine_revision": 236,
+  "rom": "190293fe85ad57a71e97f0de15e147609faa5c612449a3f4818a0cadd51ca67b",
+  "roms": [
+    "190293fe85ad57a71e97f0de15e147609faa5c612449a3f4818a0cadd51ca67b"
+  ],
+  "version": "e99ba35b7b5c148b",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 10045,
+  "segments": 29673,
+  "tag": "pack-dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b/dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b.zip",
+  "bytes": 3561077,
+  "sha256": "52071caa64afa1250f7bab083d206cafdd81c267470559544ab1981cefe823a6",
+  "files": [
+    {
+      "name": "dragon-quest-vi-jp-sfc.jp.txt",
+      "bytes": 1013996,
+      "sha256": "5243dbc189824d531d005a1202d0b08c58d1ecfd654909ab5873065782425090"
+    },
+    {
+      "name": "dragon-quest-vi-jp-sfc.system.bcan",
+      "bytes": 17255905,
+      "sha256": "a642d79529058d2cfdceb024270b6e2b78fb4af5de447c517edb564bcc782d51"
+    },
+    {
+      "name": "dragon-quest-vi-jp-sfc.tw.txt",
+      "bytes": 646289,
+      "sha256": "3ed862d59fdcd44cf749d257f9b39b8d9ec4607227ccc5876af024a6c5f82c3e"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}

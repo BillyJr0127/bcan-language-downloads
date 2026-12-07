@@ -1,0 +1,40 @@
+{
+  "game_id": "star-ocean-jp-sfc",
+  "platform": "sfc",
+  "title": "星海遊俠",
+  "status": "available-for-testing",
+  "engine_revision": 236,
+  "rom": "efae37be832d0ea1490784d57bef00761a8bf0b5bcef9c23f558e063441c3876",
+  "roms": [
+    "efae37be832d0ea1490784d57bef00761a8bf0b5bcef9c23f558e063441c3876"
+  ],
+  "version": "fab4dcacb741f57b",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 7019,
+  "segments": 12320,
+  "tag": "pack-star-ocean-jp-sfc-efae37be-fab4dcacb741f57b",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-ocean-jp-sfc-efae37be-fab4dcacb741f57b/star-ocean-jp-sfc-efae37be-fab4dcacb741f57b.zip",
+  "bytes": 1841568,
+  "sha256": "ef27e65cc70ae4f8e6b82f025247e5aadd3e9026aea2e0006619c7a1f8d33a33",
+  "files": [
+    {
+      "name": "star-ocean-jp-sfc.jp.txt",
+      "bytes": 419490,
+      "sha256": "ae96e2c7413ccb51419b01efca91dedeefb0c80706392acbfa4fd3ec1e80e5a6"
+    },
+    {
+      "name": "star-ocean-jp-sfc.system.bcan",
+      "bytes": 12962719,
+      "sha256": "7a6db7383be00776cff9b071916ebff6245458b205510a06402ae5c328f468fe"
+    },
+    {
+      "name": "star-ocean-jp-sfc.tw.txt",
+      "bytes": 329621,
+      "sha256": "795d10268c5c8a9b2f83f97938d7fa4f2f78c6ce0de37feaacbbfa9b3fed57ac"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}

@@ -1,9 +1,14 @@
-# Bcan 中文包下載
+# Bcan 主程式與中文包下載
 
-共用程式保留在 Bcan。此處只發布各遊戲系統檔與語言文字，不含 ROM、BIOS、字型檔、玩家存檔或私人維護資料。
+[下載 Bcan 0.1.2g（Windows x64）](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/v0.1.2g/Bcan-0.1.2g.zip)
 
-各遊戲獨立下載與更新；同款遊戲的不同 ROM 版本歸在一起。完整相容資訊見 catalog.json。
-「可測試」不代表全遊戲通關驗收；仍以每款維護紀錄與玩家回報為準。
+解壓後執行 Bcan.exe，開啟自己持有的遊戲，從「翻譯」選單下載對應的語言包並選用台灣繁體中文。升級前請保留原本的設定和存檔。
+
+0.1.2g 新增七款超任遊戲的繁中與日文支援，包括《勇者鬥惡龍 VI》、《Final Fantasy IV》、《Final Fantasy VI》、《星海遊俠》、《時空幻境》、《星戰火狐 2》和《SD 鋼彈 GX》。使用這七款語言包前請先更新主程式。
+
+每款遊戲的語言包獨立更新，版本對照見 [catalog.json](catalog.json)。下載內容不含 ROM、BIOS、字型檔或玩家存檔。
+
+各款遊戲開放試玩，尚未逐場驗完全部劇情。
 
 ## 任天堂紅白機
 
@@ -54,15 +59,22 @@
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
 | 神龍奇兵（Bahamut Lagoon） | tw | [093ad75b](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-efa371a801269368/bahamut-lagoon-jp-sfc-093ad75b-efa371a801269368.zip) | 1.3 MiB |
+| SD 鋼彈 GX | jp, tw | [0cfea1ce](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef/sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef.zip) | 0.21 MiB |
+| 勇者鬥惡龍 VI | jp, tw | [190293fe](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b/dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b.zip) | 3.4 MiB |
 | 七龍珠 Z：超級賽亞人傳說 | tw | [43ac4b87](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-b520210ab7229d5f/dbz-super-saiya-densetsu-jp-sfc-43ac4b87-b520210ab7229d5f.zip) | 0.41 MiB |
 | 大盜五右衛門四代（超任） | tw | [6f0c79c2](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-4-jp-sfc-6f0c79c2-a0a953dcca508971/ganbare-goemon-4-jp-sfc-6f0c79c2-a0a953dcca508971.zip) | 0.23 MiB |
 | 大盜五右衛門：雪姬救出繪卷（超任） | tw | [704480af](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-yuki-hime-jp-sfc-704480af-917d2190e0e7ea5a/ganbare-goemon-yuki-hime-jp-sfc-704480af-917d2190e0e7ea5a.zip) | 0.17 MiB |
+| Final Fantasy VI（太空戰士六代） | jp, tw | [71873335](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873/final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873.zip) | 1.57 MiB |
+| Final Fantasy IV（太空戰士四代） | jp, tw | [74aa3a26](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd/final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd.zip) | 0.96 MiB |
+| 時空幻境 | jp, tw | [77b2d545](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0/tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0.zip) | 1.47 MiB |
 | 神龍奇兵 | tw | [7c8da2f7](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-7c8da2f7-bb8e0788a6f98fbf/bahamut-lagoon-jp-sfc-7c8da2f7-bb8e0788a6f98fbf.zip) | 1.3 MiB |
+| 星戰火狐 2 | jp, tw | [835b6a45](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567/star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567.zip) | 0.3 MiB |
 | 劍勇傳說 YAIBA | jp, tw, us, vi | [8511950f](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a/kenyuu-densetsu-yaiba-jp-sfc-8511950f-7a14139a27de9e7a.zip) | 0.36 MiB |
 | 七龍珠 Z：超級賽亞人傳說 | tw | [962aa7a0](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-962aa7a0-3b9214f25279fd01/dbz-super-saiya-densetsu-jp-sfc-962aa7a0-3b9214f25279fd01.zip) | 0.4 MiB |
 | 勇者鬥惡龍 V | hk, tw | [9f9e7b57](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-28d0b7accff25b76/dragon-quest-v-jp-sfc-9f9e7b57-28d0b7accff25b76.zip) | 2.27 MiB |
 | 大盜五右衛門三代（超任） | tw | [beb7ee59](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-3-jp-sfc-beb7ee59-820a5c905eb16651/ganbare-goemon-3-jp-sfc-beb7ee59-820a5c905eb16651.zip) | 0.41 MiB |
 | 大盜五右衛門二代（超任） | tw | [e4bd9812](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-2-jp-sfc-e4bd9812-126309a03fcbfbf6/ganbare-goemon-2-jp-sfc-e4bd9812-126309a03fcbfbf6.zip) | 0.29 MiB |
+| 星海遊俠 | jp, tw | [efae37be](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-ocean-jp-sfc-efae37be-fab4dcacb741f57b/star-ocean-jp-sfc-efae37be-fab4dcacb741f57b.zip) | 1.76 MiB |
 
 ## Game Boy Color
 

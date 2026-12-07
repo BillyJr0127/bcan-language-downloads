@@ -1,0 +1,40 @@
+{
+  "game_id": "tales-of-phantasia-jp-sfc",
+  "platform": "sfc",
+  "title": "時空幻境",
+  "status": "available-for-testing",
+  "engine_revision": 236,
+  "rom": "77b2d5450ce3c87185f913c2584673530c13dfbe8cc433b1e9fe5e9a653bf7d5",
+  "roms": [
+    "77b2d5450ce3c87185f913c2584673530c13dfbe8cc433b1e9fe5e9a653bf7d5"
+  ],
+  "version": "35e178f5d0ff6da0",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 4818,
+  "segments": 10163,
+  "tag": "pack-tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0/tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0.zip",
+  "bytes": 1546063,
+  "sha256": "6e6989992747b6b4324a4cbb6b3f95946a073a8027603cb33e368d67a13a3366",
+  "files": [
+    {
+      "name": "tales-of-phantasia-jp-sfc.jp.txt",
+      "bytes": 416554,
+      "sha256": "6997aeb6e1710fa32caffd734b37ff775b2913a59f82235d224df4b5f177bef8"
+    },
+    {
+      "name": "tales-of-phantasia-jp-sfc.system.bcan",
+      "bytes": 8918915,
+      "sha256": "b6e89cb88a356daa9e268d4dad234bdd46b6886dc6c779ca6464099bcb93d2bd"
+    },
+    {
+      "name": "tales-of-phantasia-jp-sfc.tw.txt",
+      "bytes": 307311,
+      "sha256": "c14e61166c3f1d679c0d9d7313b7b67e2eec89c6698376b346853f141d2802da"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}

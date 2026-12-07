@@ -1,0 +1,40 @@
+{
+  "game_id": "star-fox-2-jp-sfc",
+  "platform": "sfc",
+  "title": "星戰火狐 2",
+  "status": "available-for-testing",
+  "engine_revision": 236,
+  "rom": "835b6a45b55086d199ecadeb1ee32f9ae77a986251dfb4343bbf1e33d1221550",
+  "roms": [
+    "835b6a45b55086d199ecadeb1ee32f9ae77a986251dfb4343bbf1e33d1221550"
+  ],
+  "version": "3f6c5bd98cc4b567",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 474,
+  "segments": 476,
+  "tag": "pack-star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567/star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567.zip",
+  "bytes": 317604,
+  "sha256": "0d6d073ac8b78ca26fc93931aedef9dc81cd0b668ed84008ec8803bcf84d1944",
+  "files": [
+    {
+      "name": "star-fox-2-jp-sfc.jp.txt",
+      "bytes": 19242,
+      "sha256": "cdee1fbdc743973a8c8ad98a43a799f0ff89ac259e3410d73864eadb080d4380"
+    },
+    {
+      "name": "star-fox-2-jp-sfc.system.bcan",
+      "bytes": 3284418,
+      "sha256": "d6d3f0a4f1744c7450b85156330f4af5af5bf2ed2ada2d5f18977f68666a4088"
+    },
+    {
+      "name": "star-fox-2-jp-sfc.tw.txt",
+      "bytes": 12698,
+      "sha256": "7016dad3d804ee119b78d7f9867d58a81c0a83330b0deb83e5635effc1aeebf6"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}

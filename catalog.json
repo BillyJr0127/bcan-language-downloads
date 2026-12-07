@@ -130,6 +130,46 @@
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
+      "game_id": "sd-gundam-gx-jp-sfc",
+      "platform": "sfc",
+      "title": "SD 鋼彈 GX",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "0cfea1ceee12d8276fedaf08f64e9413dccbd71ab83ae404b10276b893d46f6d",
+      "roms": [
+        "0cfea1ceee12d8276fedaf08f64e9413dccbd71ab83ae404b10276b893d46f6d"
+      ],
+      "version": "96d7fb313f1d79ef",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 678,
+      "segments": 608,
+      "tag": "pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef/sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef.zip",
+      "bytes": 225048,
+      "sha256": "784bcb0c9d363a0420a983b777ab564b3b650d36788df740acae25da1407e968",
+      "files": [
+        {
+          "name": "sd-gundam-gx-jp-sfc.jp.txt",
+          "bytes": 7772,
+          "sha256": "85035b6e02980d89cf977842ccd86374f8a0a691da281a46f83464fa373344f9"
+        },
+        {
+          "name": "sd-gundam-gx-jp-sfc.system.bcan",
+          "bytes": 2379739,
+          "sha256": "00253bf170efb0c8e32aca6ec410a47a7d462ee1d820fa973556655a66e191c4"
+        },
+        {
+          "name": "sd-gundam-gx-jp-sfc.tw.txt",
+          "bytes": 11678,
+          "sha256": "82d3b7defec6683df2b71fcab51fbf0470446679713448c6add1da8a617f74da"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
       "game_id": "hokuto-no-ken-3-jp",
       "platform": "fc",
       "title": "北斗之拳 III",
@@ -248,6 +288,46 @@
           "header": "4e45531a200002100000000000000000"
         }
       ]
+    },
+    {
+      "game_id": "dragon-quest-vi-jp-sfc",
+      "platform": "sfc",
+      "title": "勇者鬥惡龍 VI",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "190293fe85ad57a71e97f0de15e147609faa5c612449a3f4818a0cadd51ca67b",
+      "roms": [
+        "190293fe85ad57a71e97f0de15e147609faa5c612449a3f4818a0cadd51ca67b"
+      ],
+      "version": "e99ba35b7b5c148b",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 10045,
+      "segments": 29673,
+      "tag": "pack-dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b/dragon-quest-vi-jp-sfc-190293fe-e99ba35b7b5c148b.zip",
+      "bytes": 3561077,
+      "sha256": "52071caa64afa1250f7bab083d206cafdd81c267470559544ab1981cefe823a6",
+      "files": [
+        {
+          "name": "dragon-quest-vi-jp-sfc.jp.txt",
+          "bytes": 1013996,
+          "sha256": "5243dbc189824d531d005a1202d0b08c58d1ecfd654909ab5873065782425090"
+        },
+        {
+          "name": "dragon-quest-vi-jp-sfc.system.bcan",
+          "bytes": 17255905,
+          "sha256": "a642d79529058d2cfdceb024270b6e2b78fb4af5de447c517edb564bcc782d51"
+        },
+        {
+          "name": "dragon-quest-vi-jp-sfc.tw.txt",
+          "bytes": 646289,
+          "sha256": "3ed862d59fdcd44cf749d257f9b39b8d9ec4607227ccc5876af024a6c5f82c3e"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
       "game_id": "gg-jashin-no-kakusei",
@@ -1148,6 +1228,46 @@
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
+      "game_id": "final-fantasy-vi-jp-sfc",
+      "platform": "sfc",
+      "title": "Final Fantasy VI（太空戰士六代）",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "7187333502021addc80ce27d5b0b4316dcac9318871e1c3ed5ed474b10177b65",
+      "roms": [
+        "7187333502021addc80ce27d5b0b4316dcac9318871e1c3ed5ed474b10177b65"
+      ],
+      "version": "556a8f177ed35873",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 6282,
+      "segments": 12224,
+      "tag": "pack-final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873/final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873.zip",
+      "bytes": 1648521,
+      "sha256": "b8f842f3451849feced6822f5425570a5e7641e37ec4aecb67b506d106723702",
+      "files": [
+        {
+          "name": "final-fantasy-vi-jp-sfc.jp.txt",
+          "bytes": 361137,
+          "sha256": "ad9543eb53675ee39f698505a3547305682c7dc13e49017943453c4de2147715"
+        },
+        {
+          "name": "final-fantasy-vi-jp-sfc.system.bcan",
+          "bytes": 10467299,
+          "sha256": "d43a9cf897fe9b704f7952ae716c32365333b6d2cee7147ac47794d5f98e3d52"
+        },
+        {
+          "name": "final-fantasy-vi-jp-sfc.tw.txt",
+          "bytes": 271168,
+          "sha256": "75c19d43dfb4d85e5e6ac55c652ad2306cb4393a80ef4672445f2ec4298be16e"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
       "game_id": "knight-gundam-monogatari-jp",
       "platform": "fc",
       "title": "SD 鋼彈外傳：騎士鋼彈物語",
@@ -1192,6 +1312,86 @@
           "header": "4e45531a1010f2980000100000000001"
         }
       ]
+    },
+    {
+      "game_id": "final-fantasy-iv-jp-sfc",
+      "platform": "sfc",
+      "title": "Final Fantasy IV（太空戰士四代）",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "74aa3a26b66f34819fbbdcdb2475cf9161cc2590fb1ec89fb24940ef10e44332",
+      "roms": [
+        "74aa3a26b66f34819fbbdcdb2475cf9161cc2590fb1ec89fb24940ef10e44332"
+      ],
+      "version": "b7b9f6238d4a14fd",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 3614,
+      "segments": 7342,
+      "tag": "pack-final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd/final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd.zip",
+      "bytes": 1003242,
+      "sha256": "bf309067f50bd6e47d5f97103749c30f53470a03e516a50cfe6f219d853f91a5",
+      "files": [
+        {
+          "name": "final-fantasy-iv-jp-sfc.jp.txt",
+          "bytes": 246669,
+          "sha256": "e2497af1e70d11e7b431249d05ae6deff3638969a9d61a7bdee7d7fb1322752c"
+        },
+        {
+          "name": "final-fantasy-iv-jp-sfc.system.bcan",
+          "bytes": 6876403,
+          "sha256": "fbae8d2fe21ad77e1137039d1c9effc7dd3b2261cfa18c7930469fdb8101f2c3"
+        },
+        {
+          "name": "final-fantasy-iv-jp-sfc.tw.txt",
+          "bytes": 174674,
+          "sha256": "589e63139ad854a7a19cbcdf099895d28f42783c09d6c59376c6cf4026649e78"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
+      "game_id": "tales-of-phantasia-jp-sfc",
+      "platform": "sfc",
+      "title": "時空幻境",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "77b2d5450ce3c87185f913c2584673530c13dfbe8cc433b1e9fe5e9a653bf7d5",
+      "roms": [
+        "77b2d5450ce3c87185f913c2584673530c13dfbe8cc433b1e9fe5e9a653bf7d5"
+      ],
+      "version": "35e178f5d0ff6da0",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 4818,
+      "segments": 10163,
+      "tag": "pack-tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0/tales-of-phantasia-jp-sfc-77b2d545-35e178f5d0ff6da0.zip",
+      "bytes": 1546063,
+      "sha256": "6e6989992747b6b4324a4cbb6b3f95946a073a8027603cb33e368d67a13a3366",
+      "files": [
+        {
+          "name": "tales-of-phantasia-jp-sfc.jp.txt",
+          "bytes": 416554,
+          "sha256": "6997aeb6e1710fa32caffd734b37ff775b2913a59f82235d224df4b5f177bef8"
+        },
+        {
+          "name": "tales-of-phantasia-jp-sfc.system.bcan",
+          "bytes": 8918915,
+          "sha256": "b6e89cb88a356daa9e268d4dad234bdd46b6886dc6c779ca6464099bcb93d2bd"
+        },
+        {
+          "name": "tales-of-phantasia-jp-sfc.tw.txt",
+          "bytes": 307311,
+          "sha256": "c14e61166c3f1d679c0d9d7313b7b67e2eec89c6698376b346853f141d2802da"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
       "game_id": "kaijuu-monogatari-jp",
@@ -1377,6 +1577,46 @@
           "name": "lunar-silver-star-jp-mcd.tw.txt",
           "bytes": 481127,
           "sha256": "b427d0470173d8a56b78276c8067005068a17369855b697c316d5e9459c908d3"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+    },
+    {
+      "game_id": "star-fox-2-jp-sfc",
+      "platform": "sfc",
+      "title": "星戰火狐 2",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "835b6a45b55086d199ecadeb1ee32f9ae77a986251dfb4343bbf1e33d1221550",
+      "roms": [
+        "835b6a45b55086d199ecadeb1ee32f9ae77a986251dfb4343bbf1e33d1221550"
+      ],
+      "version": "3f6c5bd98cc4b567",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 474,
+      "segments": 476,
+      "tag": "pack-star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567/star-fox-2-jp-sfc-835b6a45-3f6c5bd98cc4b567.zip",
+      "bytes": 317604,
+      "sha256": "0d6d073ac8b78ca26fc93931aedef9dc81cd0b668ed84008ec8803bcf84d1944",
+      "files": [
+        {
+          "name": "star-fox-2-jp-sfc.jp.txt",
+          "bytes": 19242,
+          "sha256": "cdee1fbdc743973a8c8ad98a43a799f0ff89ac259e3410d73864eadb080d4380"
+        },
+        {
+          "name": "star-fox-2-jp-sfc.system.bcan",
+          "bytes": 3284418,
+          "sha256": "d6d3f0a4f1744c7450b85156330f4af5af5bf2ed2ada2d5f18977f68666a4088"
+        },
+        {
+          "name": "star-fox-2-jp-sfc.tw.txt",
+          "bytes": 12698,
+          "sha256": "7016dad3d804ee119b78d7f9867d58a81c0a83330b0deb83e5635effc1aeebf6"
         }
       ],
       "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
@@ -2164,6 +2404,46 @@
           "header": "4e45531a0810b1400000000000000000"
         }
       ]
+    },
+    {
+      "game_id": "star-ocean-jp-sfc",
+      "platform": "sfc",
+      "title": "星海遊俠",
+      "status": "available-for-testing",
+      "engine_revision": 236,
+      "rom": "efae37be832d0ea1490784d57bef00761a8bf0b5bcef9c23f558e063441c3876",
+      "roms": [
+        "efae37be832d0ea1490784d57bef00761a8bf0b5bcef9c23f558e063441c3876"
+      ],
+      "version": "fab4dcacb741f57b",
+      "languages": [
+        "jp",
+        "tw"
+      ],
+      "records": 7019,
+      "segments": 12320,
+      "tag": "pack-star-ocean-jp-sfc-efae37be-fab4dcacb741f57b",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-ocean-jp-sfc-efae37be-fab4dcacb741f57b/star-ocean-jp-sfc-efae37be-fab4dcacb741f57b.zip",
+      "bytes": 1841568,
+      "sha256": "ef27e65cc70ae4f8e6b82f025247e5aadd3e9026aea2e0006619c7a1f8d33a33",
+      "files": [
+        {
+          "name": "star-ocean-jp-sfc.jp.txt",
+          "bytes": 419490,
+          "sha256": "ae96e2c7413ccb51419b01efca91dedeefb0c80706392acbfa4fd3ec1e80e5a6"
+        },
+        {
+          "name": "star-ocean-jp-sfc.system.bcan",
+          "bytes": 12962719,
+          "sha256": "7a6db7383be00776cff9b071916ebff6245458b205510a06402ae5c328f468fe"
+        },
+        {
+          "name": "star-ocean-jp-sfc.tw.txt",
+          "bytes": 329621,
+          "sha256": "795d10268c5c8a9b2f83f97938d7fa4f2f78c6ce0de37feaacbbfa9b3fed57ac"
+        }
+      ],
+      "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
     },
     {
       "game_id": "dragon-ball-z-ii-gekishin-freeza-jp",

@@ -1,0 +1,40 @@
+{
+  "game_id": "sd-gundam-gx-jp-sfc",
+  "platform": "sfc",
+  "title": "SD 鋼彈 GX",
+  "status": "available-for-testing",
+  "engine_revision": 236,
+  "rom": "0cfea1ceee12d8276fedaf08f64e9413dccbd71ab83ae404b10276b893d46f6d",
+  "roms": [
+    "0cfea1ceee12d8276fedaf08f64e9413dccbd71ab83ae404b10276b893d46f6d"
+  ],
+  "version": "96d7fb313f1d79ef",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 678,
+  "segments": 608,
+  "tag": "pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef/sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef.zip",
+  "bytes": 225048,
+  "sha256": "784bcb0c9d363a0420a983b777ab564b3b650d36788df740acae25da1407e968",
+  "files": [
+    {
+      "name": "sd-gundam-gx-jp-sfc.jp.txt",
+      "bytes": 7772,
+      "sha256": "85035b6e02980d89cf977842ccd86374f8a0a691da281a46f83464fa373344f9"
+    },
+    {
+      "name": "sd-gundam-gx-jp-sfc.system.bcan",
+      "bytes": 2379739,
+      "sha256": "00253bf170efb0c8e32aca6ec410a47a7d462ee1d820fa973556655a66e191c4"
+    },
+    {
+      "name": "sd-gundam-gx-jp-sfc.tw.txt",
+      "bytes": 11678,
+      "sha256": "82d3b7defec6683df2b71fcab51fbf0470446679713448c6add1da8a617f74da"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}

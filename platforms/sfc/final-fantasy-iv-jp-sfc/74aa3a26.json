@@ -1,0 +1,40 @@
+{
+  "game_id": "final-fantasy-iv-jp-sfc",
+  "platform": "sfc",
+  "title": "Final Fantasy IV（太空戰士四代）",
+  "status": "available-for-testing",
+  "engine_revision": 236,
+  "rom": "74aa3a26b66f34819fbbdcdb2475cf9161cc2590fb1ec89fb24940ef10e44332",
+  "roms": [
+    "74aa3a26b66f34819fbbdcdb2475cf9161cc2590fb1ec89fb24940ef10e44332"
+  ],
+  "version": "b7b9f6238d4a14fd",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3614,
+  "segments": 7342,
+  "tag": "pack-final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd/final-fantasy-iv-jp-sfc-74aa3a26-b7b9f6238d4a14fd.zip",
+  "bytes": 1003242,
+  "sha256": "bf309067f50bd6e47d5f97103749c30f53470a03e516a50cfe6f219d853f91a5",
+  "files": [
+    {
+      "name": "final-fantasy-iv-jp-sfc.jp.txt",
+      "bytes": 246669,
+      "sha256": "e2497af1e70d11e7b431249d05ae6deff3638969a9d61a7bdee7d7fb1322752c"
+    },
+    {
+      "name": "final-fantasy-iv-jp-sfc.system.bcan",
+      "bytes": 6876403,
+      "sha256": "fbae8d2fe21ad77e1137039d1c9effc7dd3b2261cfa18c7930469fdb8101f2c3"
+    },
+    {
+      "name": "final-fantasy-iv-jp-sfc.tw.txt",
+      "bytes": 174674,
+      "sha256": "589e63139ad854a7a19cbcdf099895d28f42783c09d6c59376c6cf4026649e78"
+    }
+  ],
+  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+}
