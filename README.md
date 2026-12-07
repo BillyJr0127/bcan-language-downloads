@@ -1,6 +1,8 @@
 # Bcan 主程式與中文包下載
 
-[下載 Bcan 0.1.2g（Windows x64）](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/v0.1.2g/Bcan-0.1.2g.zip)
+[下載 Bcan 0.1.2h（Windows x64）](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/v0.1.2h/Bcan-0.1.2h.zip)
+
+0.1.2h 修正超任《時空幻境》開袋子、開寶箱時的中文訊息，以及出字途中即時存檔的文字還原。已裝 0.1.2g 語言包的玩家只需更新主程式。
 
 解壓後執行 Bcan.exe，開啟自己持有的遊戲，從「翻譯」選單下載對應的語言包並選用台灣繁體中文。升級前請保留原本的設定和存檔。
 
