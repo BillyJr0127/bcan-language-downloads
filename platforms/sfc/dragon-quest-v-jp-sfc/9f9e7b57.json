@@ -3,38 +3,44 @@
   "platform": "sfc",
   "title": "勇者鬥惡龍 V",
   "status": "available-for-testing",
-  "engine_revision": 133,
+  "engine_revision": 237,
   "rom": "9f9e7b578137a515589d832885dc7d8211feec6888e83550886ff09ada8f448b",
   "roms": [
     "9f9e7b578137a515589d832885dc7d8211feec6888e83550886ff09ada8f448b"
   ],
-  "version": "28d0b7accff25b76",
+  "version": "d692bc67646009c7",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 4651,
-  "segments": 14691,
-  "tag": "pack-dragon-quest-v-jp-sfc-9f9e7b57-28d0b7accff25b76",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-28d0b7accff25b76/dragon-quest-v-jp-sfc-9f9e7b57-28d0b7accff25b76.zip",
-  "bytes": 2384411,
-  "sha256": "2370472448999180f739d38d0bc891d77eb6ad796c02bcb37a53876bac5780e5",
+  "segments": 8436,
+  "tag": "pack-dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7/dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7.zip",
+  "bytes": 2630101,
+  "sha256": "0b48ebe11de7830a7d83e763eac004b10bf8fd4d25eb5d2a649214fffed92338",
   "files": [
     {
       "name": "dragon-quest-v-jp-sfc.hk.txt",
-      "bytes": 323828,
-      "sha256": "a06aec9a6452ab3f971666279bed308ad3fa11b833ce0dd2c7e130512a470c7d"
+      "bytes": 317570,
+      "sha256": "a4355950df6053f760cd89298f019fe80e557c284eedd5656fd09d65aa581718"
+    },
+    {
+      "name": "dragon-quest-v-jp-sfc.jp.txt",
+      "bytes": 468308,
+      "sha256": "a17220c4dc6c0fae95e8061db07ea4a9a89b7fa9ea5ebd3d8f6eee99c0846af9"
     },
     {
       "name": "dragon-quest-v-jp-sfc.system.bcan",
-      "bytes": 15490955,
-      "sha256": "ed92b59ad3d4b1826dc331356532e56c2c0e653dc39fb5e29a437187a39da33c"
+      "bytes": 15929043,
+      "sha256": "288ec1bd9d3ca15832601927a35b1a2626c4f05cfd60639148dd595e12b23a87"
     },
     {
       "name": "dragon-quest-v-jp-sfc.tw.txt",
-      "bytes": 330445,
-      "sha256": "8f49a4bbc7fea9e6b0251589c9fb6855a709bf92bf575736d042277eb95137d1"
+      "bytes": 324184,
+      "sha256": "671863e5b5478f4c111629ab1705938aa9f9a86e5970b1767d862b844b2d4adb"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

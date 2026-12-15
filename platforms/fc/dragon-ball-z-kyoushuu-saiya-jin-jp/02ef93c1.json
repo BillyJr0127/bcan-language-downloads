@@ -3,22 +3,22 @@
   "platform": "fc",
   "title": "七龍珠 Z：強襲賽亞人",
   "status": "available-for-testing",
-  "engine_revision": 230,
+  "engine_revision": 237,
   "rom": "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce",
   "roms": [
     "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce"
   ],
-  "version": "d5ed10e4cc58e651",
+  "version": "b1bd0d432c5827fd",
   "languages": [
     "jp",
     "tw"
   ],
   "records": 2057,
-  "segments": 2257,
-  "tag": "pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651/dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-d5ed10e4cc58e651.zip",
-  "bytes": 387998,
-  "sha256": "04fa2e8081fd9bbb33368c94794255964bb4a93420102f72d351a63d2e3f1113",
+  "segments": 805,
+  "tag": "pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-b1bd0d432c5827fd",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-b1bd0d432c5827fd/dragon-ball-z-kyoushuu-saiya-jin-jp-02ef93c1-b1bd0d432c5827fd.zip",
+  "bytes": 381414,
+  "sha256": "09b031ec65b600ef297e404e20d640d4aab5bfdc8313030c63b0d5cf91ffdbf4",
   "files": [
     {
       "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.jp.txt",
@@ -27,16 +27,16 @@
     },
     {
       "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.system.bcan",
-      "bytes": 3284221,
-      "sha256": "86a1bf545d5c3ef1a543e848bc5ccadd3d147da7d8cea52bb8b0c3532ef5aeaf"
+      "bytes": 3285467,
+      "sha256": "8abc072fa3bd87a17cd424e4e2c27d6d700c9080ca380a462168c916f3b19a82"
     },
     {
       "name": "dragon-ball-z-kyoushuu-saiya-jin-jp.tw.txt",
-      "bytes": 66140,
-      "sha256": "f567f1a6a068f5e215a95d354a47b38bd1dbaca88a907cb5df6dc6693a139c78"
+      "bytes": 33952,
+      "sha256": "673bdac5a2a9993dbeb6789ada2de75784676b1cd2fd39b0007d0b909012eee7"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "02ef93c157c226101bf0790639845bdfa8173df894e095e687f396bbddf583ce",

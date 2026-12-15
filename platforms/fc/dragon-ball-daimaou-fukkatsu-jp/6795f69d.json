@@ -3,40 +3,46 @@
   "platform": "fc",
   "title": "七龍珠 大魔王復活",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb",
   "roms": [
     "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb"
   ],
-  "version": "42420c300401e60c",
-  "engine_revision": 130,
+  "version": "e6e3123a29e9bb02",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 891,
-  "segments": 1286,
-  "tag": "pack-dragon-ball-daimaou-fukkatsu-jp-6795f69d-42420c300401e60c",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-daimaou-fukkatsu-jp-6795f69d-42420c300401e60c/dragon-ball-daimaou-fukkatsu-jp-6795f69d-42420c300401e60c.zip",
-  "bytes": 244087,
-  "sha256": "ed47375eadc4aed9a415db10423655a07a9882fd84f879d78cf97653c0770499",
+  "segments": 996,
+  "tag": "pack-dragon-ball-daimaou-fukkatsu-jp-6795f69d-e6e3123a29e9bb02",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-daimaou-fukkatsu-jp-6795f69d-e6e3123a29e9bb02/dragon-ball-daimaou-fukkatsu-jp-6795f69d-e6e3123a29e9bb02.zip",
+  "bytes": 261756,
+  "sha256": "ae87911d60789a9f893c035092599de36bb23b06a9a896c94c15b824178d91c6",
   "files": [
     {
       "name": "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb.hk.txt",
-      "bytes": 33457,
-      "sha256": "2f25d9ddd5f2fceefb4f3688e25b6bce0d8d1475dbd79b708e7a0f239afdaefd"
+      "bytes": 34781,
+      "sha256": "b89aa80ecd74d7972fb354baa2bba7781f1539d4cbeca88f7c4df92bbd83378f"
+    },
+    {
+      "name": "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb.jp.txt",
+      "bytes": 52080,
+      "sha256": "648e276a1f211befa01c56aef5099017e50a589d5f2f01d767a5c036a078d6a1"
     },
     {
       "name": "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb.system.bcan",
-      "bytes": 1786752,
-      "sha256": "9b713519767661e168fab679da9a8299b5852a676bb28aa68dd995078f1d48b0"
+      "bytes": 1801106,
+      "sha256": "4d764ed786603032d89b5bf173069b6c4d3f5fca5fea2281791e6d27459ac109"
     },
     {
       "name": "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb.tw.txt",
-      "bytes": 32757,
-      "sha256": "a8120757bea25cf8aae873cc0a01b70fdfaddde3244c359752b484a0035bd1f8"
+      "bytes": 35367,
+      "sha256": "3ae229e6d8457a3e3cd2fd509111cfc9201c139b05edc097daea40a1da6dee11"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "6795f69d0aaa1228f0a32bc0fd2012511e89e5998f2980200ccdad7a9143b3fb",

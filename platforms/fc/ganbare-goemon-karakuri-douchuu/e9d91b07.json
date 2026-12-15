@@ -3,40 +3,46 @@
   "platform": "fc",
   "title": "大盜五右衛門",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320",
   "roms": [
     "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320"
   ],
-  "version": "7648b92b5a5947ed",
-  "engine_revision": 130,
+  "version": "bc2c4a769ef99efa",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 117,
-  "segments": 171,
-  "tag": "pack-ganbare-goemon-karakuri-douchuu-e9d91b07-7648b92b5a5947ed",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-karakuri-douchuu-e9d91b07-7648b92b5a5947ed/ganbare-goemon-karakuri-douchuu-e9d91b07-7648b92b5a5947ed.zip",
-  "bytes": 38712,
-  "sha256": "92fd2e9303256c25cca7adef576f67892649427637b3bb17da042f3373811480",
+  "segments": 110,
+  "tag": "pack-ganbare-goemon-karakuri-douchuu-e9d91b07-bc2c4a769ef99efa",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-karakuri-douchuu-e9d91b07-bc2c4a769ef99efa/ganbare-goemon-karakuri-douchuu-e9d91b07-bc2c4a769ef99efa.zip",
+  "bytes": 41689,
+  "sha256": "f00c827d92c8016210e6c09085bb15c864c06dbcd9cab2f9bdc762a652134128",
   "files": [
     {
       "name": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320.hk.txt",
-      "bytes": 3955,
-      "sha256": "660e92e1e81f1a8b5fcfbd823a4c87c872335918229e46750ccd7c1bfbddd5f7"
+      "bytes": 3899,
+      "sha256": "14b6b64dcbebbd9e8f6d7ef7603f94d932b6b21e001094813ce76f1b7cd8a6fd"
+    },
+    {
+      "name": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320.jp.txt",
+      "bytes": 6198,
+      "sha256": "e126e474714536877c60debd01bae4e8a84f306e8f552cd0ec3598785fb2ecbb"
     },
     {
       "name": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320.system.bcan",
-      "bytes": 265160,
-      "sha256": "109dabbf18b5238cf6bb75b091819fe00dbe920021e0bd6c17eea5ebca18ca52"
+      "bytes": 268492,
+      "sha256": "cd17ed81a335526939a738af3f38f23d8c98d412f8f1a831a7390f6a609d6593"
     },
     {
       "name": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320.tw.txt",
-      "bytes": 4030,
-      "sha256": "8c6d9d723d5b63b40b6ba8c1a82d8ee272fb3524ffd4114ad9eda2312b264ca2"
+      "bytes": 3975,
+      "sha256": "31e4bf90b6f0ec1a35231fba87affd7b19c6ffd135f723222b9f67f819e3e33b"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "e9d91b075a930ed84c2fccbf9bcde78e2c7018c6b10499e21d012dca8b020320",

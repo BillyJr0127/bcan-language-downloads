@@ -3,41 +3,47 @@
   "platform": "fc",
   "title": "勇者鬥惡龍 IV",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf",
   "roms": [
     "185bd72a6629f36c18bc9e43766855db7d5221a52d25472644962c13db7f0c87",
     "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf"
   ],
-  "version": "248fcde03cd914fd",
-  "engine_revision": 130,
+  "version": "65e19c2d8cf8b528",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 3359,
-  "segments": 9457,
-  "tag": "pack-dragon-quest-iv-jp-be1d76e3-248fcde03cd914fd",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-iv-jp-be1d76e3-248fcde03cd914fd/dragon-quest-iv-jp-be1d76e3-248fcde03cd914fd.zip",
-  "bytes": 2825008,
-  "sha256": "c4185494a80926179b02cc149fc0f9de723f114e44579b0bfaf572d638b7c358",
+  "segments": 5534,
+  "tag": "pack-dragon-quest-iv-jp-be1d76e3-65e19c2d8cf8b528",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-iv-jp-be1d76e3-65e19c2d8cf8b528/dragon-quest-iv-jp-be1d76e3-65e19c2d8cf8b528.zip",
+  "bytes": 2919278,
+  "sha256": "434a6ac3a051e8a9532cd32571cfb8ebb6e622d66752758732f9b1fd5921f3da",
   "files": [
     {
       "name": "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf.hk.txt",
-      "bytes": 207965,
-      "sha256": "0cacb7ff83214b17a379e4aade1006c68cce1583819ce012f50c124f22a01b92"
+      "bytes": 198578,
+      "sha256": "1eb419c40c16261c191cb188255dba8e54d229d1b4038ba1767ee38b36953d3a"
+    },
+    {
+      "name": "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf.jp.txt",
+      "bytes": 312066,
+      "sha256": "f6cdce006b5b27981d8319b252743a64d6284a57ce349fa0d72124300c635712"
     },
     {
       "name": "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf.system.bcan",
-      "bytes": 19583547,
-      "sha256": "32e0b66a26325eaae2056ba1ad56b482991f7259e82b9b6bd684a9ac3ab21fcd"
+      "bytes": 19755108,
+      "sha256": "a5d3470e2914c8141b3e0ff47d15b4158efe3f460efd3e1b71599579f6866a77"
     },
     {
       "name": "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf.tw.txt",
-      "bytes": 201634,
-      "sha256": "0548626365e1bd4adc2117bcb694667f5cd6829dac2bb90643bc50b18d337d9d"
+      "bytes": 201692,
+      "sha256": "f1d8c7611a7e30464f0515d915353fff7002ac4587c35bd3e1aaafaace8b86fa"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "be1d76e38698b24e86162d27d1099edac0507596fa1c93f279d911110cddcedf",

@@ -2,34 +2,40 @@
   "game_id": "ganbare-goemon-gaiden-jp",
   "platform": "fc",
   "title": "大盜五右衛門外傳：消失的黃金煙斗",
-  "engine_revision": 147,
+  "engine_revision": 237,
   "rom": "faf9bcd7dc774a630afe15ac193c0f6567aee39ab46d71324c175a611ccb68ea",
   "roms": [
     "faf9bcd7dc774a630afe15ac193c0f6567aee39ab46d71324c175a611ccb68ea"
   ],
-  "version": "fc1e272d2e640c2a",
+  "version": "041b4f3a673eec47",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 1626,
-  "segments": 2822,
-  "tag": "pack-ganbare-goemon-gaiden-jp-faf9bcd7-fc1e272d2e640c2a",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-gaiden-jp-faf9bcd7-fc1e272d2e640c2a/ganbare-goemon-gaiden-jp-faf9bcd7-fc1e272d2e640c2a.zip",
-  "bytes": 453865,
-  "sha256": "cc683747fa1312cbf884e10733c236142d02e03fdedd300bf1824ed8a51e0d84",
+  "segments": 1907,
+  "tag": "pack-ganbare-goemon-gaiden-jp-faf9bcd7-041b4f3a673eec47",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-gaiden-jp-faf9bcd7-041b4f3a673eec47/ganbare-goemon-gaiden-jp-faf9bcd7-041b4f3a673eec47.zip",
+  "bytes": 483729,
+  "sha256": "e246eb747fd275752c1cf6f47e5b1dc3517f31f8e80983c319ab3021677b700a",
   "files": [
     {
+      "name": "ganbare-goemon-gaiden-jp.jp.txt",
+      "bytes": 87162,
+      "sha256": "b94381ba32e02134367a6caf58236888161550077e778155ac07927df0b6a468"
+    },
+    {
       "name": "ganbare-goemon-gaiden-jp.system.bcan",
-      "bytes": 3351939,
-      "sha256": "2a1b58789b85772f35666c76f96b30806908dca316daf2885dbbfa428899389e"
+      "bytes": 3374632,
+      "sha256": "e2834d94a8e157b5ea85a8d664b1791c01c13fc6b4adbdb95d2437a3e7d208a3"
     },
     {
       "name": "ganbare-goemon-gaiden-jp.tw.txt",
-      "bytes": 54446,
-      "sha256": "a8cb08f70ee24eafcfb6ce60296a456f94f5890a7e61665aa403612c4a37c4bc"
+      "bytes": 56182,
+      "sha256": "dcf65d4b3a3d1ad887b63e4a4cb71e9863ace5c464a6c33f190d788a3bf35c14"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "faf9bcd7dc774a630afe15ac193c0f6567aee39ab46d71324c175a611ccb68ea",

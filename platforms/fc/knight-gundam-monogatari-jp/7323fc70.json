@@ -3,40 +3,40 @@
   "platform": "fc",
   "title": "SD 鋼彈外傳：騎士鋼彈物語",
   "status": "available-for-testing",
-  "engine_revision": 207,
+  "engine_revision": 237,
   "rom": "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355",
   "roms": [
     "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355"
   ],
-  "version": "89c9d717a58f0ac2",
+  "version": "23c35150c254948e",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 3035,
-  "segments": 3035,
-  "tag": "pack-knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2/knight-gundam-monogatari-jp-7323fc70-89c9d717a58f0ac2.zip",
-  "bytes": 572488,
-  "sha256": "53f310e4caf979a20553270d98b4ae00bd5daeaa6f1ecf59917601ecdc380090",
+  "records": 3663,
+  "segments": 2188,
+  "tag": "pack-knight-gundam-monogatari-jp-7323fc70-23c35150c254948e",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-knight-gundam-monogatari-jp-7323fc70-23c35150c254948e/knight-gundam-monogatari-jp-7323fc70-23c35150c254948e.zip",
+  "bytes": 772205,
+  "sha256": "e4a82e626a39f9af5444bec7cbc073aa120e0738b4212b6c8dae0034e7f0906e",
   "files": [
     {
       "name": "knight-gundam-monogatari-jp.jp.txt",
-      "bytes": 102360,
-      "sha256": "147c3455f9123be9e8116885a5e1374283a2912e28dd5abfab42914f5616dddd"
+      "bytes": 161404,
+      "sha256": "ae7a28eb82d251f130037959a1330cac6c7259c50190030058279d2d1b0d8fc1"
     },
     {
       "name": "knight-gundam-monogatari-jp.system.bcan",
-      "bytes": 4365230,
-      "sha256": "769bf16015a62207c5edd270578b3b9960beddd1b4d935508ed3267b1281fe15"
+      "bytes": 5384992,
+      "sha256": "804baaf09260b6f65f1834bbf8c26ff676f822edcad367c4bd4032e3df120f6c"
     },
     {
       "name": "knight-gundam-monogatari-jp.tw.txt",
-      "bytes": 64950,
-      "sha256": "c723ec5b71a01b5185a0b7b5f9b0951c68efbc90388c79dcbe04f1909e94908e"
+      "bytes": 63539,
+      "sha256": "ea394de0fdf99a0b521ef37bf0a01c9ee9a7e6359311b959f900ed49b3dca2b5"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "7323fc708fb1b51754d6af110a5622a8c68a174dc9ebe0a70ea58815fb23d355",

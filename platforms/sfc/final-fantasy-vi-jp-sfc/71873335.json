@@ -3,22 +3,22 @@
   "platform": "sfc",
   "title": "Final Fantasy VI（太空戰士六代）",
   "status": "available-for-testing",
-  "engine_revision": 236,
+  "engine_revision": 237,
   "rom": "7187333502021addc80ce27d5b0b4316dcac9318871e1c3ed5ed474b10177b65",
   "roms": [
     "7187333502021addc80ce27d5b0b4316dcac9318871e1c3ed5ed474b10177b65"
   ],
-  "version": "556a8f177ed35873",
+  "version": "3dab6f49c999c90a",
   "languages": [
     "jp",
     "tw"
   ],
   "records": 6282,
-  "segments": 12224,
-  "tag": "pack-final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873/final-fantasy-vi-jp-sfc-71873335-556a8f177ed35873.zip",
-  "bytes": 1648521,
-  "sha256": "b8f842f3451849feced6822f5425570a5e7641e37ec4aecb67b506d106723702",
+  "segments": 8605,
+  "tag": "pack-final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a/final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a.zip",
+  "bytes": 1636255,
+  "sha256": "3b9cdfbd1509130ff99c6c36bce36359db0661b929db388fd468679a3ce6912f",
   "files": [
     {
       "name": "final-fantasy-vi-jp-sfc.jp.txt",
@@ -27,14 +27,14 @@
     },
     {
       "name": "final-fantasy-vi-jp-sfc.system.bcan",
-      "bytes": 10467299,
-      "sha256": "d43a9cf897fe9b704f7952ae716c32365333b6d2cee7147ac47794d5f98e3d52"
+      "bytes": 10470901,
+      "sha256": "f1fd6067bf6e818f4d79fe88c1f402c64a86c56a0e382524ce505dd8a69a0175"
     },
     {
       "name": "final-fantasy-vi-jp-sfc.tw.txt",
-      "bytes": 271168,
-      "sha256": "75c19d43dfb4d85e5e6ac55c652ad2306cb4393a80ef4672445f2ec4298be16e"
+      "bytes": 267186,
+      "sha256": "a180673d5afb6a6ea4f5b7d9853237f162b4771bd7484bf9a5fd64cfce9064f7"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

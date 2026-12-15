@@ -3,32 +3,38 @@
   "platform": "mcd",
   "title": "光明與黑暗 CD（Shining Force CD）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "7b7c86d59b21f350f7f6ec1b65968c577c5daf0411c616e965843c4bb315d5f0",
   "roms": [
     "7b7c86d59b21f350f7f6ec1b65968c577c5daf0411c616e965843c4bb315d5f0"
   ],
-  "version": "2ca2c5d54be2ea4f",
-  "engine_revision": 130,
+  "version": "e5918b592abae96d",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 2434,
-  "segments": 5211,
-  "tag": "pack-shining-force-cd-jp-mcd-7b7c86d5-2ca2c5d54be2ea4f",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-shining-force-cd-jp-mcd-7b7c86d5-2ca2c5d54be2ea4f/shining-force-cd-jp-mcd-7b7c86d5-2ca2c5d54be2ea4f.zip",
-  "bytes": 789739,
-  "sha256": "83c878b2ecd3935228503e1ffa1bfa1e4f15e945b07f5e268f64290e0aed6b56",
+  "segments": 3367,
+  "tag": "pack-shining-force-cd-jp-mcd-7b7c86d5-e5918b592abae96d",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-shining-force-cd-jp-mcd-7b7c86d5-e5918b592abae96d/shining-force-cd-jp-mcd-7b7c86d5-e5918b592abae96d.zip",
+  "bytes": 844666,
+  "sha256": "ace3997930e924de59d9ff7a48e9d18654f4e3ec3f4db63c8cc415654451cfa7",
   "files": [
     {
+      "name": "shining-force-cd-jp-mcd.jp.txt",
+      "bytes": 160556,
+      "sha256": "d36d254fc43b88cf128688f30991dbde41fd44405586248c0ec696a3824dc119"
+    },
+    {
       "name": "shining-force-cd-jp-mcd.system.bcan",
-      "bytes": 5629344,
-      "sha256": "d8098ad9c9a52f7292f3801e9947887ba1794c094ca53c10721c1eb931322445"
+      "bytes": 5707799,
+      "sha256": "6a7e0a4b0b5eb173c94354e2515960d31a6b4aa34a47788e49ec9eb96e5ab7a5"
     },
     {
       "name": "shining-force-cd-jp-mcd.tw.txt",
-      "bytes": 109865,
-      "sha256": "ced7d91483b5f775ca9b8bc042f79c5734fa4a147007ec1b4a98ca10466bd125"
+      "bytes": 108567,
+      "sha256": "c0250715e97bdb77e3a44258394487039fb6b287724743846e429cdb43bee1d9"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

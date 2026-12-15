@@ -3,22 +3,22 @@
   "platform": "fc",
   "title": "吞食天地",
   "status": "available-for-testing",
-  "engine_revision": 215,
+  "engine_revision": 237,
   "rom": "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912",
   "roms": [
     "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912"
   ],
-  "version": "2029257de9266594",
+  "version": "60c281cb8b56d19f",
   "languages": [
     "jp",
     "tw"
   ],
   "records": 1675,
-  "segments": 3424,
-  "tag": "pack-tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594/tenchi-wo-kurau-jp-5ef6a6dc-2029257de9266594.zip",
-  "bytes": 416495,
-  "sha256": "344840002f9c0ef8e95c9504b15b5f9b4dee9afb6c9357a93c9adc58ecc378f4",
+  "segments": 2098,
+  "tag": "pack-tenchi-wo-kurau-jp-5ef6a6dc-60c281cb8b56d19f",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-jp-5ef6a6dc-60c281cb8b56d19f/tenchi-wo-kurau-jp-5ef6a6dc-60c281cb8b56d19f.zip",
+  "bytes": 415642,
+  "sha256": "0b3dfdb98772d16fe4f5e29702bf219cdefdf9190ddefe231d2dbe23c5b01bf2",
   "files": [
     {
       "name": "tenchi-wo-kurau-jp.jp.txt",
@@ -27,16 +27,16 @@
     },
     {
       "name": "tenchi-wo-kurau-jp.system.bcan",
-      "bytes": 2751827,
-      "sha256": "8d8801b71fc6bcaafccccec2cab568c3901a913fd2e35da57efd5fbfdd1ed7e8"
+      "bytes": 2754383,
+      "sha256": "642adbb1dd733b42bce992df83b598b41f2f2b18c72e7f96ab046a2d585174a4"
     },
     {
       "name": "tenchi-wo-kurau-jp.tw.txt",
-      "bytes": 57005,
-      "sha256": "d5c7f36730ea76319ec54c4b3068010a18b4312338c1b707140c7cdbf6237d58"
+      "bytes": 55767,
+      "sha256": "9bb02e819d330b1bfb555ec38a95305f3b1789dde156df2230aeed4d11914048"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912",

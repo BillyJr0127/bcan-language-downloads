@@ -3,32 +3,38 @@
   "platform": "gbc",
   "title": "勇者鬥惡龍怪獸仙境：泰瑞仙境",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b",
   "roms": [
     "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b"
   ],
-  "version": "35e8984e5189cf10",
-  "engine_revision": 130,
+  "version": "cb20b2892955b224",
   "languages": [
+    "jp",
     "tw"
   ],
-  "records": 6831,
-  "segments": 6810,
-  "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-35e8984e5189cf10",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-35e8984e5189cf10/dragon-quest-monsters-terry-jp-gbc-2f2081e6-35e8984e5189cf10.zip",
-  "bytes": 1324375,
-  "sha256": "e46e1e4a66c84f49257604bf00f8d8831f8389195ba43d23dffb1ec504ba86c6",
+  "records": 9463,
+  "segments": 4003,
+  "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224/dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224.zip",
+  "bytes": 2070299,
+  "sha256": "1dcde4eaeddea5a3a089b408c26939b15c5dcc048034b309723bd82a60eb7dc6",
   "files": [
     {
+      "name": "dragon-quest-monsters-terry-jp-gbc.jp.txt",
+      "bytes": 478005,
+      "sha256": "45a0658b04d1f6a60a59851721011ab63db55f0da610eb1c585e832291b7d64a"
+    },
+    {
       "name": "dragon-quest-monsters-terry-jp-gbc.system.bcan",
-      "bytes": 12032597,
-      "sha256": "4f996a4c766c18de408c214aaaa315dba14491eb79f71473d0c55e21ff9df235"
+      "bytes": 16052242,
+      "sha256": "083454dcc1e80a594473bea4efacf438d0be4402f2a1a2cda624de3c51fe37b8"
     },
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.tw.txt",
-      "bytes": 169109,
-      "sha256": "2bd0a3508cd902b154d415ccb15658f4a9b62beaef22aadaca8d4533eefd276d"
+      "bytes": 153492,
+      "sha256": "c1ca21361efa8532daf3ea23cde76bdd9878d1547b28d153d66b82e6c1715bc0"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

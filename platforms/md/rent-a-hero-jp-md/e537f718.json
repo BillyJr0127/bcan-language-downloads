@@ -3,32 +3,38 @@
   "platform": "md",
   "title": "出租英雄（Rent a Hero）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "e537f718f8a36525dda57aae832c98c44aa63a2238be29aa71786063d8139dcb",
   "roms": [
     "e537f718f8a36525dda57aae832c98c44aa63a2238be29aa71786063d8139dcb"
   ],
-  "version": "298291226f416dc7",
-  "engine_revision": 130,
+  "version": "ea8e0973f2aa82b2",
   "languages": [
+    "jp",
     "tw"
   ],
-  "records": 2147,
-  "segments": 6610,
-  "tag": "pack-rent-a-hero-jp-md-e537f718-298291226f416dc7",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-rent-a-hero-jp-md-e537f718-298291226f416dc7/rent-a-hero-jp-md-e537f718-298291226f416dc7.zip",
-  "bytes": 1086646,
-  "sha256": "a9f242083b560f55064215b97711e0ae215e0fe672173514ba35d74e5e92228f",
+  "records": 2333,
+  "segments": 3838,
+  "tag": "pack-rent-a-hero-jp-md-e537f718-ea8e0973f2aa82b2",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-rent-a-hero-jp-md-e537f718-ea8e0973f2aa82b2/rent-a-hero-jp-md-e537f718-ea8e0973f2aa82b2.zip",
+  "bytes": 1377551,
+  "sha256": "866e35d450e07788e3ac7bbb1f838e4432939ac0f8955f22d918be076b0be8cd",
   "files": [
     {
+      "name": "rent-a-hero-jp-md.jp.txt",
+      "bytes": 344029,
+      "sha256": "664146f1b80b2ce60cf0f423c2653e2ed59e9d02849a07b51db7cd2181071db0"
+    },
+    {
       "name": "rent-a-hero-jp-md.system.bcan",
-      "bytes": 5363661,
-      "sha256": "75e86e0e9c1c4650467e11deb430d5f631cebf34991370be8a075669c7f30b39"
+      "bytes": 6376332,
+      "sha256": "9d7f99370cf75dab1970584cf575c42677cf343131f51d394cb80fdfa8143d9f"
     },
     {
       "name": "rent-a-hero-jp-md.tw.txt",
-      "bytes": 166125,
-      "sha256": "35da8d4c7fa28ec3e2387106ac75c378e4b80c6423f6ff6dcabc72e6aa4ec114"
+      "bytes": 184250,
+      "sha256": "18d78f9895bdcc6ea569bde94fd18b2a0a8bdf0e24277fc07a9a215834385934"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

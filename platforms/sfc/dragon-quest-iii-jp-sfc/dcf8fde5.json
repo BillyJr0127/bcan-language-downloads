@@ -1,0 +1,40 @@
+{
+  "game_id": "dragon-quest-iii-jp-sfc",
+  "platform": "sfc",
+  "title": "勇者鬥惡龍 III",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "dcf8fde55cec7095bc8b522820ffac65790a60054555f8665d54265d2ac36d8a",
+  "roms": [
+    "dcf8fde55cec7095bc8b522820ffac65790a60054555f8665d54265d2ac36d8a"
+  ],
+  "version": "5ac6c1671e98fff2",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 5677,
+  "segments": 8474,
+  "tag": "pack-dragon-quest-iii-jp-sfc-dcf8fde5-5ac6c1671e98fff2",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-iii-jp-sfc-dcf8fde5-5ac6c1671e98fff2/dragon-quest-iii-jp-sfc-dcf8fde5-5ac6c1671e98fff2.zip",
+  "bytes": 1840415,
+  "sha256": "4230afe9b376a12c97869950956719ffd97a54a6f2dfd4937e5618f4b8c48042",
+  "files": [
+    {
+      "name": "dragon-quest-iii-jp-sfc.jp.txt",
+      "bytes": 494557,
+      "sha256": "cf1fd0e06b30b0437539e5c826ed5e44d7b157ccb81324278840eca9e778fb4b"
+    },
+    {
+      "name": "dragon-quest-iii-jp-sfc.system.bcan",
+      "bytes": 9326960,
+      "sha256": "c0e57961b2b2ea9fbfdd97acb12c1e40d6915d8ea8f63205c9d957dd5efda697"
+    },
+    {
+      "name": "dragon-quest-iii-jp-sfc.tw.txt",
+      "bytes": 320527,
+      "sha256": "b9eb69407345d1e970f04ff720be7bfec3af1b28f9ec29d9365002e86db139f0"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}

@@ -3,32 +3,38 @@
   "platform": "sfc",
   "title": "大盜五右衛門二代（超任）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "e4bd981225f85628e9db118e6c6591beef6d31eee6389ea37674c455c39f9dfe",
   "roms": [
     "e4bd981225f85628e9db118e6c6591beef6d31eee6389ea37674c455c39f9dfe"
   ],
-  "version": "126309a03fcbfbf6",
-  "engine_revision": 130,
+  "version": "f500e52b437f4726",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 585,
-  "segments": 1332,
-  "tag": "pack-ganbare-goemon-2-jp-sfc-e4bd9812-126309a03fcbfbf6",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-2-jp-sfc-e4bd9812-126309a03fcbfbf6/ganbare-goemon-2-jp-sfc-e4bd9812-126309a03fcbfbf6.zip",
-  "bytes": 301991,
-  "sha256": "355fe3a4a857a1ef8f2aa0d12c86c9a7dd985464e0c3ae0991f62861be92ba04",
+  "segments": 1009,
+  "tag": "pack-ganbare-goemon-2-jp-sfc-e4bd9812-f500e52b437f4726",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-2-jp-sfc-e4bd9812-f500e52b437f4726/ganbare-goemon-2-jp-sfc-e4bd9812-f500e52b437f4726.zip",
+  "bytes": 312666,
+  "sha256": "0ae52f4715e7bcf15776c4f00d4377582329bd19e14fc476eb6f3707c562c205",
   "files": [
     {
+      "name": "ganbare-goemon-2-jp-sfc.jp.txt",
+      "bytes": 43255,
+      "sha256": "a1e136bb53ee16833dc95e6ebf818d407c0de6ae542a52eec616cc13d960d2c7"
+    },
+    {
       "name": "ganbare-goemon-2-jp-sfc.system.bcan",
-      "bytes": 1626095,
-      "sha256": "c52ae79aa47f06d36c0e5944753e2293092d585da50e6d9a6071604afb731270"
+      "bytes": 1620297,
+      "sha256": "bfeeb743982109a950dd83f002ab23c2864c8eb14e14f8fe045b04fcf3850b8b"
     },
     {
       "name": "ganbare-goemon-2-jp-sfc.tw.txt",
-      "bytes": 42332,
-      "sha256": "5be7d08bdd83f30d6bb415fb3ae32b283e55f13d5d3dc79a3407c654adc87979"
+      "bytes": 30309,
+      "sha256": "c9261f8ad4c954b6e245b32b029356b47eebd048bc226ede98f1ef55efbbb1fe"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

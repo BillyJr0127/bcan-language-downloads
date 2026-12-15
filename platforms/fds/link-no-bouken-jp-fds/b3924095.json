@@ -3,32 +3,38 @@
   "platform": "fds",
   "title": "林克的冒險／薩爾達傳說二代（FDS）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "b3924095240595703c288c36414804613577212cf3e2e8afb6ff1eda49219d2d",
   "roms": [
     "b3924095240595703c288c36414804613577212cf3e2e8afb6ff1eda49219d2d"
   ],
-  "version": "fcad13a10d4f54c9",
-  "engine_revision": 130,
+  "version": "af90f43e23bbd259",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 151,
-  "segments": 288,
-  "tag": "pack-link-no-bouken-jp-fds-b3924095-fcad13a10d4f54c9",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-link-no-bouken-jp-fds-b3924095-fcad13a10d4f54c9/link-no-bouken-jp-fds-b3924095-fcad13a10d4f54c9.zip",
-  "bytes": 45645,
-  "sha256": "6b1483512d8a3e38b3d02245ab770026f5e93b53736a759943e2c6c177b9d898",
+  "segments": 161,
+  "tag": "pack-link-no-bouken-jp-fds-b3924095-af90f43e23bbd259",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-link-no-bouken-jp-fds-b3924095-af90f43e23bbd259/link-no-bouken-jp-fds-b3924095-af90f43e23bbd259.zip",
+  "bytes": 51273,
+  "sha256": "5549845e8ca0d2c96a0fa4420882cccc8592b9b4a2439f6f418509c02c656b22",
   "files": [
     {
+      "name": "link-no-bouken-jp-fds.jp.txt",
+      "bytes": 6873,
+      "sha256": "f6d8b5c220a20191594d317ce525a556dee8d0ead0ca92320e691de56854beca"
+    },
+    {
       "name": "link-no-bouken-jp-fds.system.bcan",
-      "bytes": 300957,
-      "sha256": "6982cbbcba8e3d22298b3ae5241939c03502bad12dd10ac2c7472346834a0a71"
+      "bytes": 309249,
+      "sha256": "6eab5596f8e97de3b6e13a677b0e631b7b39df8de387342a17ec2c5a75ff3974"
     },
     {
       "name": "link-no-bouken-jp-fds.tw.txt",
-      "bytes": 5342,
-      "sha256": "61a2555948f9f0a230d8b2ccd13d554d4707ff6d56cf520fd92bbeee99a047ed"
+      "bytes": 5101,
+      "sha256": "355ac1b3bf63f061bda42dc76d1e3c96a8cd01c19d412440961e2aa47349daec"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

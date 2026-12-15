@@ -1,0 +1,40 @@
+{
+  "game_id": "chrono-trigger-jp-sfc",
+  "platform": "sfc",
+  "title": "超時空之鑰",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "0938ff33f5bab359e383bb5499f4fcc2a488fe49747026db355c2d3d5c7c2fdb",
+  "roms": [
+    "0938ff33f5bab359e383bb5499f4fcc2a488fe49747026db355c2d3d5c7c2fdb"
+  ],
+  "version": "6612a7c025a82220",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 5909,
+  "segments": 8120,
+  "tag": "pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220/chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220.zip",
+  "bytes": 1691211,
+  "sha256": "c2db84290fe0e2daadf15ac74feececde2ca1f61cd6bfd41ea09308cd0412bc2",
+  "files": [
+    {
+      "name": "chrono-trigger-jp-sfc.jp.txt",
+      "bytes": 415006,
+      "sha256": "50ff80cbdf8119999482436ac7729bdfeea6b678d30dcdb78863c643ddbcc804"
+    },
+    {
+      "name": "chrono-trigger-jp-sfc.system.bcan",
+      "bytes": 10140691,
+      "sha256": "c845d6d7e787cea091d333f7fcd1bffe0b165f9ef8955e6c41aa7b21e4493509"
+    },
+    {
+      "name": "chrono-trigger-jp-sfc.tw.txt",
+      "bytes": 285461,
+      "sha256": "b1abe5f821a15cfd8409f2d201ffacc73dbf93fc2cdbc9e71d47337936d34219"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}

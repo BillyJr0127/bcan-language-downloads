@@ -1,0 +1,40 @@
+{
+  "game_id": "seiken-densetsu-3-jp-sfc",
+  "platform": "sfc",
+  "title": "聖劍傳說 3",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "ae5055bb59aee22ba9e9ac0a3a7d2b03479baeef49c9cf0e06cf470588a6b677",
+  "roms": [
+    "ae5055bb59aee22ba9e9ac0a3a7d2b03479baeef49c9cf0e06cf470588a6b677"
+  ],
+  "version": "8faef151b2dd3cce",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 5773,
+  "segments": 7569,
+  "tag": "pack-seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce/seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce.zip",
+  "bytes": 2079686,
+  "sha256": "814b9e636436ce3a299eb9e5a5b0875f8ec4528f5065dc65f0219066e818703e",
+  "files": [
+    {
+      "name": "seiken-densetsu-3-jp-sfc.jp.txt",
+      "bytes": 505398,
+      "sha256": "7e44c39ad9bb8dd7a6f3f379a709c78d134080d3274a5a9d3f8c135d5f4196ec"
+    },
+    {
+      "name": "seiken-densetsu-3-jp-sfc.system.bcan",
+      "bytes": 10290273,
+      "sha256": "8a922b19e7d92641b26bd714cbacf65a33089f1a783fd51adc121cf1b0745b3a"
+    },
+    {
+      "name": "seiken-densetsu-3-jp-sfc.tw.txt",
+      "bytes": 334840,
+      "sha256": "1cb92b1a204fab21d8efb658bf75bc811abab4c3760da2d27f8404f23d226b08"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}

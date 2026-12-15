@@ -1,0 +1,46 @@
+{
+  "game_id": "gegege-no-kitarou-2-youkai-gundan-no-chousen-jp",
+  "platform": "fc",
+  "title": "鬼太郎二代",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "058f78b87f2f9cf61968f51547f4ccb344f59e5be9f17ce79fbea73b70ffb2a2",
+  "roms": [
+    "058f78b87f2f9cf61968f51547f4ccb344f59e5be9f17ce79fbea73b70ffb2a2"
+  ],
+  "version": "8a70703f4af27983",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 344,
+  "segments": 347,
+  "tag": "pack-gegege-no-kitarou-2-youkai-gundan-no-chousen-jp-058f78b8-8a70703f4af27983",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gegege-no-kitarou-2-youkai-gundan-no-chousen-jp-058f78b8-8a70703f4af27983/gegege-no-kitarou-2-youkai-gundan-no-chousen-jp-058f78b8-8a70703f4af27983.zip",
+  "bytes": 101542,
+  "sha256": "a13c26e736cbd88fb1e07725de13b99fa60eb90a94fff518f2ffbd5e3d05a7d8",
+  "files": [
+    {
+      "name": "gegege-no-kitarou-2-youkai-gundan-no-chousen-jp.jp.txt",
+      "bytes": 16715,
+      "sha256": "beac0ace6f9d23eac8bd435a7e802f4d662ab3fd7af401d07329d0370a7ff71d"
+    },
+    {
+      "name": "gegege-no-kitarou-2-youkai-gundan-no-chousen-jp.system.bcan",
+      "bytes": 677792,
+      "sha256": "c1ee00d5f1975f1958bdc9e8416b794cddcbc662fd21d1b611da701e8289099d"
+    },
+    {
+      "name": "gegege-no-kitarou-2-youkai-gundan-no-chousen-jp.tw.txt",
+      "bytes": 10064,
+      "sha256": "ac84b689d381b3de5c3a25f90b83c9b3c834b17d8278e4e0d1c56fa717935bc3"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
+  "famicom": [
+    {
+      "rom": "058f78b87f2f9cf61968f51547f4ccb344f59e5be9f17ce79fbea73b70ffb2a2",
+      "header": "4e45531a081080980000000000000001"
+    }
+  ]
+}

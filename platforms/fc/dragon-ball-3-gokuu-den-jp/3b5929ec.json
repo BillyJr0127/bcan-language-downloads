@@ -3,14 +3,14 @@
   "platform": "fc",
   "title": "七龍珠三代：悟空傳",
   "status": "available-for-testing",
-  "engine_revision": 235,
+  "engine_revision": 237,
   "rom": "3b5929ecf790e39bf6dc435e3add5aa6bdbdd3bfec5ce41cffb798bcea1f9da3",
   "roms": [
     "3b5929ecf790e39bf6dc435e3add5aa6bdbdd3bfec5ce41cffb798bcea1f9da3",
     "697c14da1378dcc231b836706c075fddd409ef2a7c25828b0062a21832a66be3",
     "b7f865e4f7e80064982979f16afc659d9607519b8b858482f3d02475fb986c2b"
   ],
-  "version": "1969745b4b18cbe6",
+  "version": "62eb735d522b5a58",
   "languages": [
     "jp",
     "tw",
@@ -18,11 +18,11 @@
     "vi"
   ],
   "records": 1508,
-  "segments": 2098,
-  "tag": "pack-dragon-ball-3-gokuu-den-jp-3b5929ec-1969745b4b18cbe6",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-3-gokuu-den-jp-3b5929ec-1969745b4b18cbe6/dragon-ball-3-gokuu-den-jp-3b5929ec-1969745b4b18cbe6.zip",
-  "bytes": 1288933,
-  "sha256": "da4621d132a90435a933b852413ce357a261ee104d4aaaadea10956134202589",
+  "segments": 1522,
+  "tag": "pack-dragon-ball-3-gokuu-den-jp-3b5929ec-62eb735d522b5a58",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-3-gokuu-den-jp-3b5929ec-62eb735d522b5a58/dragon-ball-3-gokuu-den-jp-3b5929ec-62eb735d522b5a58.zip",
+  "bytes": 1298762,
+  "sha256": "74a0856955bcb3c74135e1c4c1ee595b8795d0f7e3c4ec743c0ea78c326e9f7d",
   "files": [
     {
       "name": "dragon-ball-3-gokuu-den-jp.jp.txt",
@@ -31,13 +31,13 @@
     },
     {
       "name": "dragon-ball-3-gokuu-den-jp.system.bcan",
-      "bytes": 9909933,
-      "sha256": "91be0b5a72dc63ee08ae8b47d6eb51cbde9eec2f5aa61d2fbda8ab24f9b9e42d"
+      "bytes": 9950583,
+      "sha256": "806dea3657a02e098d660e6f721f5f92000f585ec849d5c35a2e0c35d33923ff"
     },
     {
       "name": "dragon-ball-3-gokuu-den-jp.tw.txt",
-      "bytes": 59781,
-      "sha256": "1a1162458aca1c3db480fd2137e52466f0d300b520afec8ec9aa4f9b22186561"
+      "bytes": 59160,
+      "sha256": "0523eab78855b2c311afdb01fbedd290344ee5b3a20e50074916ff9ab3fd4866"
     },
     {
       "name": "dragon-ball-3-gokuu-den-jp.us.txt",
@@ -50,7 +50,7 @@
       "sha256": "a86894bbb90d538235bb8649e58976eb2e8b372d85c1025a2d507cc2382fd88c"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "3b5929ecf790e39bf6dc435e3add5aa6bdbdd3bfec5ce41cffb798bcea1f9da3",

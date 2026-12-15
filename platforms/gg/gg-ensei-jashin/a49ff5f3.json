@@ -3,38 +3,44 @@
   "platform": "gg",
   "title": "GG 遠征・邪神之國",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "a49ff5f30c62dcc99f9cbd8be28627ee10d8c4133cf94d80af5e614b1db342b8",
   "roms": [
     "a49ff5f30c62dcc99f9cbd8be28627ee10d8c4133cf94d80af5e614b1db342b8"
   ],
-  "version": "08cc0e2c634d5c55",
-  "engine_revision": 130,
+  "version": "8988759411445ca0",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 1014,
-  "segments": 1864,
-  "tag": "pack-gg-ensei-jashin-a49ff5f3-08cc0e2c634d5c55",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gg-ensei-jashin-a49ff5f3-08cc0e2c634d5c55/gg-ensei-jashin-a49ff5f3-08cc0e2c634d5c55.zip",
-  "bytes": 425236,
-  "sha256": "65ed2a4e7004cd3b0854ce1e4465486eae0c3a5094a3f37605eed8152e13349e",
+  "segments": 1116,
+  "tag": "pack-gg-ensei-jashin-a49ff5f3-8988759411445ca0",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gg-ensei-jashin-a49ff5f3-8988759411445ca0/gg-ensei-jashin-a49ff5f3-8988759411445ca0.zip",
+  "bytes": 491234,
+  "sha256": "5c6fdb0424535b561d4b972ba4b9f396ab25fb32b17a5fd590619d51e276b1bf",
   "files": [
     {
       "name": "gg-ensei-jashin.hk.txt",
-      "bytes": 38302,
-      "sha256": "587dc49053666578201247d5244b91c16c315c03bdf40bd8ff7b7a7ae67a9dcd"
+      "bytes": 40923,
+      "sha256": "57cd7f4b50f76500f12b9fb286973185c3803d04d6c37dec867b87ca70983e4c"
+    },
+    {
+      "name": "gg-ensei-jashin.jp.txt",
+      "bytes": 63356,
+      "sha256": "21f187d81b374f974b96df12b6c621ce51c1f27f610ee099928f1d10d43ce838"
     },
     {
       "name": "gg-ensei-jashin.system.bcan",
-      "bytes": 2393343,
-      "sha256": "818beeda4783bd704f6f593ac07a2655bb95ab14974d33f7cdb7ddc51e6964f1"
+      "bytes": 2579864,
+      "sha256": "1af7a9fa2288910984a086ed6d8d80247e28a7cb8bf285ec07e4753441945587"
     },
     {
       "name": "gg-ensei-jashin.tw.txt",
-      "bytes": 38788,
-      "sha256": "5dcc5c8993f27bebcd401c2363e7f4818bab9a7715109e59339a9775e10b9f56"
+      "bytes": 41424,
+      "sha256": "99b97cbe3525db0c8ba7dde782a655c2f2e8e280c8e631b0e00ee7c66b1e130d"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

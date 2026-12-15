@@ -3,32 +3,38 @@
   "platform": "mcd",
   "title": "銀河之星（Lunar: The Silver Star）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "8158b40a63430e0152eb28b3ded5581c1cbec70b8ce40e2920a08936a4c65053",
   "roms": [
     "8158b40a63430e0152eb28b3ded5581c1cbec70b8ce40e2920a08936a4c65053"
   ],
-  "version": "23d60e5b5e8bc301",
-  "engine_revision": 130,
+  "version": "f477ff98f046c2df",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 5360,
-  "segments": 20317,
-  "tag": "pack-lunar-silver-star-jp-mcd-8158b40a-23d60e5b5e8bc301",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-lunar-silver-star-jp-mcd-8158b40a-23d60e5b5e8bc301/lunar-silver-star-jp-mcd-8158b40a-23d60e5b5e8bc301.zip",
-  "bytes": 2460565,
-  "sha256": "79ed34b5117bca302e7b8c1e5bebc78d78b2cfe5cdec7fa73b1f5c581833b846",
+  "segments": 8998,
+  "tag": "pack-lunar-silver-star-jp-mcd-8158b40a-f477ff98f046c2df",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-lunar-silver-star-jp-mcd-8158b40a-f477ff98f046c2df/lunar-silver-star-jp-mcd-8158b40a-f477ff98f046c2df.zip",
+  "bytes": 2649211,
+  "sha256": "ba377dc7c636c241076de9626e1d703f24232f8021ba36f32901768881f16a4a",
   "files": [
     {
+      "name": "lunar-silver-star-jp-mcd.jp.txt",
+      "bytes": 642655,
+      "sha256": "398195d7ad21e494561734794396b12e03b17e63f6279d1032bd69eb05d8b369"
+    },
+    {
       "name": "lunar-silver-star-jp-mcd.system.bcan",
-      "bytes": 12236552,
-      "sha256": "38009c7c24b5a1004453503ba72ae1bf2f1bdc28ff88b46c3aeb655964601b57"
+      "bytes": 12795676,
+      "sha256": "deb0757ccd6c57c2d092ace166c98bc77205abfa8bca2812a678927d83faa0b9"
     },
     {
       "name": "lunar-silver-star-jp-mcd.tw.txt",
-      "bytes": 481127,
-      "sha256": "b427d0470173d8a56b78276c8067005068a17369855b697c316d5e9459c908d3"
+      "bytes": 469808,
+      "sha256": "46ef41ed98d8d893503ea875fa5b6f538a2f3ce63428476e36003d06f571a3ce"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

@@ -1,0 +1,46 @@
+{
+  "game_id": "dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp",
+  "platform": "fc",
+  "title": "七龍珠 Z 外傳",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "a6216f54d95dd5536183def1f6de5d3aa0f9b7106f924cf0b28a9aaa74c3f6ad",
+  "roms": [
+    "a6216f54d95dd5536183def1f6de5d3aa0f9b7106f924cf0b28a9aaa74c3f6ad"
+  ],
+  "version": "00e7f5eefdc18520",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 873,
+  "segments": 1170,
+  "tag": "pack-dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp-a6216f54-00e7f5eefdc18520",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp-a6216f54-00e7f5eefdc18520/dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp-a6216f54-00e7f5eefdc18520.zip",
+  "bytes": 249138,
+  "sha256": "5e8241b42c40fd2bc609d87c9ba8242bedac9156cc1cc8b387baae631db64040",
+  "files": [
+    {
+      "name": "dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp.jp.txt",
+      "bytes": 64349,
+      "sha256": "e5d6b06f39d8ee756dd812fbfd452fe3132ed9369ab85e4c29bcfaed827882dd"
+    },
+    {
+      "name": "dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp.system.bcan",
+      "bytes": 1424210,
+      "sha256": "7d4c6a244f3d71b0d08b5914d2b91a217436cc1b0dd9017b8eabf01604e24c17"
+    },
+    {
+      "name": "dragon-ball-z-gaiden-saiya-jin-zetsumetsu-keikaku-jp.tw.txt",
+      "bytes": 39725,
+      "sha256": "34d0fc561207592f94f8df307701f016aa9931bc95cc7765c5a36c099f347b76"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
+  "famicom": [
+    {
+      "rom": "a6216f54d95dd5536183def1f6de5d3aa0f9b7106f924cf0b28a9aaa74c3f6ad",
+      "header": "4e45531a102002185000200000000001"
+    }
+  ]
+}

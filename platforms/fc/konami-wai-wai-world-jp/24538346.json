@@ -3,34 +3,40 @@
   "platform": "fc",
   "title": "科拿米世界（Konami Wai Wai World）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "245383464f16b0d674489863c77401b38b1a5a24bc0204c5cffd463d3d45760a",
   "roms": [
     "245383464f16b0d674489863c77401b38b1a5a24bc0204c5cffd463d3d45760a"
   ],
-  "version": "bd8e70ffb6b2258b",
-  "engine_revision": 130,
+  "version": "80a081817a34f717",
   "languages": [
+    "jp",
     "tw"
   ],
-  "records": 328,
-  "segments": 328,
-  "tag": "pack-konami-wai-wai-world-jp-24538346-bd8e70ffb6b2258b",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-konami-wai-wai-world-jp-24538346-bd8e70ffb6b2258b/konami-wai-wai-world-jp-24538346-bd8e70ffb6b2258b.zip",
-  "bytes": 78864,
-  "sha256": "0d672e40e984e2f0eb08748b170f5c7e5f37ccf47b0026396b649cfd143d28be",
+  "records": 435,
+  "segments": 219,
+  "tag": "pack-konami-wai-wai-world-jp-24538346-80a081817a34f717",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-konami-wai-wai-world-jp-24538346-80a081817a34f717/konami-wai-wai-world-jp-24538346-80a081817a34f717.zip",
+  "bytes": 111118,
+  "sha256": "a9534a996f4c7f6edf1af11d2a6c46e6599752f83a7cbee97124163bd1e547cb",
   "files": [
     {
+      "name": "konami-wai-wai-world-jp.jp.txt",
+      "bytes": 19472,
+      "sha256": "2c315192eca15081ea97e437f3d189cc79891c318cec12d97a686e2e501c0a3f"
+    },
+    {
       "name": "konami-wai-wai-world-jp.system.bcan",
-      "bytes": 724545,
-      "sha256": "15b8d0433f8518449afa9392dafea0b1264f38742d95b1e912c8504c2d25ada8"
+      "bytes": 900813,
+      "sha256": "c868d8488d21339045c47b003bbd74da36c819c803822d8b44e3485957d6fa11"
     },
     {
       "name": "konami-wai-wai-world-jp.tw.txt",
-      "bytes": 6988,
-      "sha256": "9c9abef38b7703a508496a0e2bb87cec36067e31f9fc866dd1cd4a51a9584e97"
+      "bytes": 7254,
+      "sha256": "ab76770e5fae337f13a212a01945af68cff1b56c0387b65dd7b46afc9f273674"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "245383464f16b0d674489863c77401b38b1a5a24bc0204c5cffd463d3d45760a",

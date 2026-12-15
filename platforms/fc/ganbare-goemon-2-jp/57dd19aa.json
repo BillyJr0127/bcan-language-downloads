@@ -3,34 +3,40 @@
   "platform": "fc",
   "title": "大盜五右衛門二代",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "57dd19aac878b61bfd995cb42c2084262de5b0da8f02b42362d153fa3118e5b2",
   "roms": [
     "57dd19aac878b61bfd995cb42c2084262de5b0da8f02b42362d153fa3118e5b2"
   ],
-  "version": "68f1ebb166d197b9",
-  "engine_revision": 130,
+  "version": "74a93fb3432b705a",
   "languages": [
+    "jp",
     "tw"
   ],
-  "records": 156,
-  "segments": 347,
-  "tag": "pack-ganbare-goemon-2-jp-57dd19aa-68f1ebb166d197b9",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-2-jp-57dd19aa-68f1ebb166d197b9/ganbare-goemon-2-jp-57dd19aa-68f1ebb166d197b9.zip",
-  "bytes": 50277,
-  "sha256": "e80508775acd864eaff76e48e92368e749bdc10750445863b0221b8d0c9f9902",
+  "records": 166,
+  "segments": 217,
+  "tag": "pack-ganbare-goemon-2-jp-57dd19aa-74a93fb3432b705a",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-2-jp-57dd19aa-74a93fb3432b705a/ganbare-goemon-2-jp-57dd19aa-74a93fb3432b705a.zip",
+  "bytes": 57017,
+  "sha256": "ae4558a856996e314d2904f8ac66cf3727f3b05ca23a9ad9864d023bf6f2c49d",
   "files": [
     {
+      "name": "ganbare-goemon-2-jp.jp.txt",
+      "bytes": 9007,
+      "sha256": "e8035ea1297ca0fb4afa3c7ed03497bf9a0585a6549aaf9afe2e01ae2630bade"
+    },
+    {
       "name": "ganbare-goemon-2-jp.system.bcan",
-      "bytes": 360138,
-      "sha256": "f376366d1a3ceaec28041bbdad2fbd7d6f4a989c3a19f6f25cede14c5fe77cb1"
+      "bytes": 380006,
+      "sha256": "efb9fd9149df9e1c6f53076f33ac2a40d78fbd82285771a8f9b86d5488bb2c25"
     },
     {
       "name": "ganbare-goemon-2-jp.tw.txt",
-      "bytes": 6516,
-      "sha256": "33e097b99976a2b78d225869b1dc8f5f77bfdae9f0a1ed08cc737935680d5b79"
+      "bytes": 6501,
+      "sha256": "546c17b22d70c55bde03cfc35c4a87955ba14e15b958ce02ae02599c91c855d1"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "57dd19aac878b61bfd995cb42c2084262de5b0da8f02b42362d153fa3118e5b2",

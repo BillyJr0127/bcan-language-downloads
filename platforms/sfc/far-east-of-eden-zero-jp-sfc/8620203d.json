@@ -1,0 +1,40 @@
+{
+  "game_id": "far-east-of-eden-zero-jp-sfc",
+  "platform": "sfc",
+  "title": "天外魔境 ZERO",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "8620203da71d32d017bb21f542864c1d90705b87eb67815d06b43f09120318aa",
+  "roms": [
+    "8620203da71d32d017bb21f542864c1d90705b87eb67815d06b43f09120318aa"
+  ],
+  "version": "fc94bc1a756e74b8",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 7780,
+  "segments": 12362,
+  "tag": "pack-far-east-of-eden-zero-jp-sfc-8620203d-fc94bc1a756e74b8",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-far-east-of-eden-zero-jp-sfc-8620203d-fc94bc1a756e74b8/far-east-of-eden-zero-jp-sfc-8620203d-fc94bc1a756e74b8.zip",
+  "bytes": 2581872,
+  "sha256": "062c4875951affb2c9bfebc3a3ca6add1e664e8db6bd32994f3de8f116bdbf5e",
+  "files": [
+    {
+      "name": "far-east-of-eden-zero-jp-sfc.jp.txt",
+      "bytes": 865490,
+      "sha256": "4ff20af5752359468df2c9f070802e1ee349c30e374ed9efa6ef4ae8568c2c56"
+    },
+    {
+      "name": "far-east-of-eden-zero-jp-sfc.system.bcan",
+      "bytes": 12607205,
+      "sha256": "1c4815a66e9ec587385975688249b7d71320597f291ed01236e228807c9ac3a6"
+    },
+    {
+      "name": "far-east-of-eden-zero-jp-sfc.tw.txt",
+      "bytes": 573116,
+      "sha256": "269884207c65606d177bc6b4f059ac2dc1eb6247ef1b03ef912685080de44c7d"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}

@@ -3,34 +3,40 @@
   "platform": "fc",
   "title": "數位惡魔物語 女神轉生",
   "status": "available-for-testing",
-  "engine_revision": 162,
+  "engine_revision": 237,
   "rom": "d4b66d1130f8f3a6eeb1e6a17854dc1e5975f6ce52a6e84adee6438b9d813e41",
   "roms": [
     "d4b66d1130f8f3a6eeb1e6a17854dc1e5975f6ce52a6e84adee6438b9d813e41"
   ],
-  "version": "63aaea39fcf6c3a7",
+  "version": "609093f028cc9bbf",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 775,
-  "segments": 2073,
-  "tag": "pack-megami-tensei-1-jp-d4b66d11-63aaea39fcf6c3a7",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-megami-tensei-1-jp-d4b66d11-63aaea39fcf6c3a7/megami-tensei-1-jp-d4b66d11-63aaea39fcf6c3a7.zip",
-  "bytes": 234330,
-  "sha256": "2b6d0ec0b9c160ebb991620046a57445195a71a5f5a0f6dc8a8900033842cc56",
+  "segments": 1042,
+  "tag": "pack-megami-tensei-1-jp-d4b66d11-609093f028cc9bbf",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-megami-tensei-1-jp-d4b66d11-609093f028cc9bbf/megami-tensei-1-jp-d4b66d11-609093f028cc9bbf.zip",
+  "bytes": 248412,
+  "sha256": "9176e609787f881bc0cf7900bd621e185fc4ead0db90548102274e95c26dfa29",
   "files": [
     {
+      "name": "megami-tensei-1-jp.jp.txt",
+      "bytes": 34474,
+      "sha256": "d4fb8de61e19dfb0cc69d575bcc4570020cc671fb0b285f80b858dd8eba33316"
+    },
+    {
       "name": "megami-tensei-1-jp.system.bcan",
-      "bytes": 1821875,
-      "sha256": "a6fa00873ee6271cd1b0050cbf7bb06d5d2f83a7e5fe22aedf1a33f42294a284"
+      "bytes": 1851256,
+      "sha256": "7b03bc64a1c6eecde0b390bda8a6a308b10c20f691d07bcb08e23f001ece658a"
     },
     {
       "name": "megami-tensei-1-jp.tw.txt",
-      "bytes": 20760,
-      "sha256": "b242b31443d259e025e9772f6ac48dd5219daced6cf3b9120626af9443b05313"
+      "bytes": 20599,
+      "sha256": "3d16243c69ab00142dbf6946a5d59c15a4cc191ad20d8da07244ee1f9cffcf23"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "d4b66d1130f8f3a6eeb1e6a17854dc1e5975f6ce52a6e84adee6438b9d813e41",

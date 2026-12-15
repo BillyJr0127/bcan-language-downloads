@@ -3,38 +3,44 @@
   "platform": "gg",
   "title": "GG 邪神的覺醒",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "24190e0f3e2b54dc1ee6f9d824a0c78d4234e71637170e92996c311deb38894d",
   "roms": [
     "24190e0f3e2b54dc1ee6f9d824a0c78d4234e71637170e92996c311deb38894d"
   ],
-  "version": "b46066f044f7420f",
-  "engine_revision": 130,
+  "version": "cf724c6442b16ede",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 1400,
-  "segments": 2673,
-  "tag": "pack-gg-jashin-no-kakusei-24190e0f-b46066f044f7420f",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gg-jashin-no-kakusei-24190e0f-b46066f044f7420f/gg-jashin-no-kakusei-24190e0f-b46066f044f7420f.zip",
-  "bytes": 382464,
-  "sha256": "aac595ae5222f055874f56268884c1032a24ed5f9007a3c4a140595745267cfb",
+  "segments": 1786,
+  "tag": "pack-gg-jashin-no-kakusei-24190e0f-cf724c6442b16ede",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gg-jashin-no-kakusei-24190e0f-cf724c6442b16ede/gg-jashin-no-kakusei-24190e0f-cf724c6442b16ede.zip",
+  "bytes": 465360,
+  "sha256": "a04747ed5c2b5a5f34e9ae57b86775837f6619dd852205fe5ef6baebe33b3b35",
   "files": [
     {
       "name": "gg-jashin-no-kakusei.hk.txt",
-      "bytes": 52789,
-      "sha256": "d3bdd7cda5175e5cd241378b1adc8c03516da30ae1abdf8fffbbc5c6b2e37b51"
+      "bytes": 53393,
+      "sha256": "387035b3e06595904f422be156ce3107318d82ff5698e79cc6d3a09d6d54c5de"
+    },
+    {
+      "name": "gg-jashin-no-kakusei.jp.txt",
+      "bytes": 79603,
+      "sha256": "d9d9e501718a09b22a5587885e926d93dbf6ed5a680d8f58199e34a1c550e471"
     },
     {
       "name": "gg-jashin-no-kakusei.system.bcan",
-      "bytes": 2853991,
-      "sha256": "3f18ec67ebc94e745250b2d849dfffe7a68c8ec70810031d8a6392bba8694339"
+      "bytes": 3098763,
+      "sha256": "75b21e7194da111d4d6e2c7135b378050ab6e835bee6c5e41e1c0394b0c559df"
     },
     {
       "name": "gg-jashin-no-kakusei.tw.txt",
-      "bytes": 51007,
-      "sha256": "cd494a275c8a7bb4a064d4e2b5d1d44821e4f15acd89722a964b7ddb075d62c6"
+      "bytes": 54269,
+      "sha256": "3b8befeada9b9905ad78129b5f0991f746eb4b3621c9e6f21e849b96612d70b7"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

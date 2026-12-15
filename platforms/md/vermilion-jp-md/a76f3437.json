@@ -3,32 +3,38 @@
   "platform": "md",
   "title": "石中劍（Vermilion）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "a76f3437700cff110bdd13c6a7d3192933ae8eea65488f71da9128c6917e1baf",
   "roms": [
     "a76f3437700cff110bdd13c6a7d3192933ae8eea65488f71da9128c6917e1baf"
   ],
-  "version": "b1c5a810e9b28950",
-  "engine_revision": 130,
+  "version": "8da384766cc9496e",
   "languages": [
+    "jp",
     "tw"
   ],
-  "records": 1341,
-  "segments": 2907,
-  "tag": "pack-vermilion-jp-md-a76f3437-b1c5a810e9b28950",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-vermilion-jp-md-a76f3437-b1c5a810e9b28950/vermilion-jp-md-a76f3437-b1c5a810e9b28950.zip",
-  "bytes": 581432,
-  "sha256": "2cde665694f944da617bbce778fff2412a31166d485e226d787ec056de82ba9d",
+  "records": 1369,
+  "segments": 1816,
+  "tag": "pack-vermilion-jp-md-a76f3437-8da384766cc9496e",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-vermilion-jp-md-a76f3437-8da384766cc9496e/vermilion-jp-md-a76f3437-8da384766cc9496e.zip",
+  "bytes": 649820,
+  "sha256": "bc853fb59572856e49fe01db51c6d39c3306ce06daca40362bd06c3c502ee1f9",
   "files": [
     {
+      "name": "vermilion-jp-md.jp.txt",
+      "bytes": 132480,
+      "sha256": "fcd109d0aafe621fdd394329550a44c1b169eafd909e94b4753c2769f14122f3"
+    },
+    {
       "name": "vermilion-jp-md.system.bcan",
-      "bytes": 3584252,
-      "sha256": "0c0cfb6aa6ed98a9aea3590b120710cebc1621e9096a4683ab2f3ed25a1308bc"
+      "bytes": 3809820,
+      "sha256": "b6b0a3763e51cd9f7c194a00a6103e8bd393fe7a06ba7f2dcedc5f6bc9830004"
     },
     {
       "name": "vermilion-jp-md.tw.txt",
-      "bytes": 77879,
-      "sha256": "c1e749adc69c3d389fb0e8abf5ce69a09f4c1f105a81b7c63484f355ad6fb431"
+      "bytes": 77973,
+      "sha256": "0127070188e9048309bc5ef6be66a479f55bb43ec815a306776de1aab652260b"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

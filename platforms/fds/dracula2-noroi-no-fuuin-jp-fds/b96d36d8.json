@@ -3,32 +3,38 @@
   "platform": "fds",
   "title": "惡魔城二代：詛咒的封印（FDS）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "b96d36d8c75fdbeae0dfe2da9037165314adc4f7aebca71df1a20ef476779773",
   "roms": [
     "b96d36d8c75fdbeae0dfe2da9037165314adc4f7aebca71df1a20ef476779773"
   ],
-  "version": "fc7530e90e26fb91",
-  "engine_revision": 130,
+  "version": "9cd4d26580041fb7",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 142,
-  "segments": 398,
-  "tag": "pack-dracula2-noroi-no-fuuin-jp-fds-b96d36d8-fc7530e90e26fb91",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dracula2-noroi-no-fuuin-jp-fds-b96d36d8-fc7530e90e26fb91/dracula2-noroi-no-fuuin-jp-fds-b96d36d8-fc7530e90e26fb91.zip",
-  "bytes": 64507,
-  "sha256": "236498edc13f3183392ee20835e98e403a8b5ae353c8d2d0e6ca42b59047353d",
+  "segments": 235,
+  "tag": "pack-dracula2-noroi-no-fuuin-jp-fds-b96d36d8-9cd4d26580041fb7",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dracula2-noroi-no-fuuin-jp-fds-b96d36d8-9cd4d26580041fb7/dracula2-noroi-no-fuuin-jp-fds-b96d36d8-9cd4d26580041fb7.zip",
+  "bytes": 71394,
+  "sha256": "73738a891c460628e0e29e44ce9d8c0b11e87c894b2ac6c2d7909fa0ea0eaf79",
   "files": [
     {
+      "name": "dracula2-noroi-no-fuuin-jp-fds.jp.txt",
+      "bytes": 8259,
+      "sha256": "eced67e1290f0bf16b18a7a00d1692237e702feb2170201da65364c1a32461f6"
+    },
+    {
       "name": "dracula2-noroi-no-fuuin-jp-fds.system.bcan",
-      "bytes": 552844,
-      "sha256": "b5cc910c211c8e0ae5de7c12d4f901408b51f9c831021ddf3050890c183c88ef"
+      "bytes": 563421,
+      "sha256": "4b3f29ba9922ad0ec37b443780654a90228c86a313af0208d656efc12216039e"
     },
     {
       "name": "dracula2-noroi-no-fuuin-jp-fds.tw.txt",
-      "bytes": 5653,
-      "sha256": "ee7ee707ce6834a47fbfba94bd8c3dcc3f8f516dcb7a45cb6b44a71d738ea567"
+      "bytes": 5626,
+      "sha256": "94dfbabff863182baf120ed7770b1d82f63552e5b3d1342c8d797863e2ced45e"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

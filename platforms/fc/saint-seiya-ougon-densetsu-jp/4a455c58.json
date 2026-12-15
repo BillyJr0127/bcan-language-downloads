@@ -3,34 +3,40 @@
   "platform": "fc",
   "title": "聖鬥士星矢：黃金傳說",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "4a455c581737c16335a8d83fc9fc623d9f6fe0933b887df1169655f307d66a3c",
   "roms": [
     "4a455c581737c16335a8d83fc9fc623d9f6fe0933b887df1169655f307d66a3c"
   ],
-  "version": "58f41706e538fa39",
-  "engine_revision": 130,
+  "version": "2859435579a932ad",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 455,
-  "segments": 1253,
-  "tag": "pack-saint-seiya-ougon-densetsu-jp-4a455c58-58f41706e538fa39",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-saint-seiya-ougon-densetsu-jp-4a455c58-58f41706e538fa39/saint-seiya-ougon-densetsu-jp-4a455c58-58f41706e538fa39.zip",
-  "bytes": 128305,
-  "sha256": "54b19d25245999e155b4a3913ecdd90167072aab35f13a216f4d08330574f5bf",
+  "segments": 1139,
+  "tag": "pack-saint-seiya-ougon-densetsu-jp-4a455c58-2859435579a932ad",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-saint-seiya-ougon-densetsu-jp-4a455c58-2859435579a932ad/saint-seiya-ougon-densetsu-jp-4a455c58-2859435579a932ad.zip",
+  "bytes": 137653,
+  "sha256": "e6c70ce6811f99fa22080ebd1941aee8355ccb7a6439195c268248871b4daf21",
   "files": [
     {
+      "name": "saint-seiya-ougon-densetsu-jp.jp.txt",
+      "bytes": 26414,
+      "sha256": "caa19a2a140c38f6652a19d06d608a068f066522f7bc932ac58d24f823b6e7bf"
+    },
+    {
       "name": "saint-seiya-ougon-densetsu-jp.system.bcan",
-      "bytes": 977548,
-      "sha256": "4b34d2835a03a8071f36ba5273bc38fca1f510860bde909bdf116accd32b2766"
+      "bytes": 981158,
+      "sha256": "7e62c864c51e9a23814ea11c03ffa8a5314b783a4a63aeb8513c1304065fb300"
     },
     {
       "name": "saint-seiya-ougon-densetsu-jp.tw.txt",
-      "bytes": 18668,
-      "sha256": "830dae1f833d40678ba230259eb8d0f3dfe8d67f49ef1095d5941ae176938579"
+      "bytes": 18722,
+      "sha256": "30ca8e7376c3cea035bcbae1eee1d202477b03bf4a703c7740340c0d837463db"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "4a455c581737c16335a8d83fc9fc623d9f6fe0933b887df1169655f307d66a3c",

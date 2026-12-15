@@ -3,22 +3,28 @@
   "platform": "sfc",
   "title": "神龍奇兵（Bahamut Lagoon）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "093ad75b0bf11223a69ddf35f0b442e1ca9d92f5c75acef94ab14cfed16d8673",
   "roms": [
     "093ad75b0bf11223a69ddf35f0b442e1ca9d92f5c75acef94ab14cfed16d8673"
   ],
-  "version": "efa371a801269368",
-  "engine_revision": 130,
+  "version": "3a7bf6de810ed18a",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 4553,
   "segments": 12705,
-  "tag": "pack-bahamut-lagoon-jp-sfc-093ad75b-efa371a801269368",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-efa371a801269368/bahamut-lagoon-jp-sfc-093ad75b-efa371a801269368.zip",
-  "bytes": 1364910,
-  "sha256": "18e3fcf4268c10e81dd7cd2cc0e860918f6b4ea5ed8ebe122d72a8a10b67674d",
+  "tag": "pack-bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a/bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a.zip",
+  "bytes": 1467733,
+  "sha256": "5ac2c3e2c9a719bf0782ad8af6bbe5b6ba621a6fe193ccdcc8581aaa6f745744",
   "files": [
+    {
+      "name": "bahamut-lagoon-jp-sfc.jp.txt",
+      "bytes": 397902,
+      "sha256": "c98b9016cc2cc7ef3df55cbbf2099dab98b33282e74bea871aff626bffb1da6b"
+    },
     {
       "name": "bahamut-lagoon-jp-sfc.system.bcan",
       "bytes": 9564724,
@@ -30,5 +36,5 @@
       "sha256": "056d63c618494cc219dbde1d5137ccf6fe0397a5acb1d04f7ed15ceb9bc702fb"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

@@ -3,32 +3,38 @@
   "platform": "sfc",
   "title": "大盜五右衛門四代（超任）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "6f0c79c2bf342f33ea265a7343e3f1c163b49c32f6e4a717bf5f3c6fcbf576de",
   "roms": [
     "6f0c79c2bf342f33ea265a7343e3f1c163b49c32f6e4a717bf5f3c6fcbf576de"
   ],
-  "version": "a0a953dcca508971",
-  "engine_revision": 130,
+  "version": "2bf2d50d21080315",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 539,
-  "segments": 2253,
-  "tag": "pack-ganbare-goemon-4-jp-sfc-6f0c79c2-a0a953dcca508971",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-4-jp-sfc-6f0c79c2-a0a953dcca508971/ganbare-goemon-4-jp-sfc-6f0c79c2-a0a953dcca508971.zip",
-  "bytes": 239786,
-  "sha256": "6f0de499f78482528e42ea3e0baf22026e84dabb29ac2e45cd4a0251533940b6",
+  "segments": 1879,
+  "tag": "pack-ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315/ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315.zip",
+  "bytes": 261130,
+  "sha256": "32c1e2f1717414ab097f5a1a7c51611d571b5802aff067c7be42c7581bf5dda0",
   "files": [
+    {
+      "name": "ganbare-goemon-4-jp-sfc.jp.txt",
+      "bytes": 101298,
+      "sha256": "a58427479000c0a3896ea365b8c388e0db9aceae48ad9d5ce1a254b0282a33a1"
+    },
     {
       "name": "ganbare-goemon-4-jp-sfc.system.bcan",
       "bytes": 1293734,
-      "sha256": "5a619770b95021502f19a6752b7b5571296b69af7304ae16513a8cd724d32a59"
+      "sha256": "3a6a8753617de794c6a1cb8dc1b56496e973cde9a43063d4a026d0ef6bed716a"
     },
     {
       "name": "ganbare-goemon-4-jp-sfc.tw.txt",
-      "bytes": 50131,
-      "sha256": "f5a0d007bdc8d874325a2277cae8c151f6af7d401b72e40f6bf9e2208cb10d53"
+      "bytes": 49757,
+      "sha256": "e9802d6dbc706dcdf5f435ae9620fb43e832b79cfc17c5a20e6b525741c0b20f"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

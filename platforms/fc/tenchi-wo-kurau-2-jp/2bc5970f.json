@@ -3,25 +3,25 @@
   "platform": "fc",
   "title": "吞食天地二：諸葛孔明傳",
   "status": "available-for-testing",
-  "engine_revision": 219,
+  "engine_revision": 237,
   "rom": "2bc5970f8e2b6ddd0172e900b78d5234ed1919954cf00434a86ca18166a6f4bf",
   "roms": [
     "2bc5970f8e2b6ddd0172e900b78d5234ed1919954cf00434a86ca18166a6f4bf",
     "595f80febfc53a7a3698b5f5a98f565d800fd7bb87fbb5e62cf5bc16c628f968",
     "cf698e3f62a9fae73defd900f7c84e8f983117f4c82461d54b5510357d74269a"
   ],
-  "version": "5c8d8d94a061c20a",
+  "version": "a1e0272d855cea40",
   "languages": [
     "jp",
     "th",
     "tw"
   ],
   "records": 2200,
-  "segments": 6473,
-  "tag": "pack-tenchi-wo-kurau-2-jp-2bc5970f-5c8d8d94a061c20a",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-2-jp-2bc5970f-5c8d8d94a061c20a/tenchi-wo-kurau-2-jp-2bc5970f-5c8d8d94a061c20a.zip",
-  "bytes": 2541532,
-  "sha256": "c6515d5e7e3e0c5b25d34c36fe4b6f10e549f3ec07c6518505a7e23622c893dc",
+  "segments": 3831,
+  "tag": "pack-tenchi-wo-kurau-2-jp-2bc5970f-a1e0272d855cea40",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-2-jp-2bc5970f-a1e0272d855cea40/tenchi-wo-kurau-2-jp-2bc5970f-a1e0272d855cea40.zip",
+  "bytes": 2542504,
+  "sha256": "83e8b85e4df2a3b8f5d37004c503e4724fa6681200f956f309d7630dcfd1a6c0",
   "files": [
     {
       "name": "tenchi-wo-kurau-2-jp.jp.txt",
@@ -30,8 +30,8 @@
     },
     {
       "name": "tenchi-wo-kurau-2-jp.system.bcan",
-      "bytes": 17177111,
-      "sha256": "2c779cc58940fcf21a8383c57ad0234cdeebc8eab732383a5574b5a63970aa18"
+      "bytes": 17190596,
+      "sha256": "b10d37604ee57b312cb1f9a2799a5a6ba2d5f6f309fb075447437b11c4648f16"
     },
     {
       "name": "tenchi-wo-kurau-2-jp.th.txt",
@@ -40,11 +40,11 @@
     },
     {
       "name": "tenchi-wo-kurau-2-jp.tw.txt",
-      "bytes": 119620,
-      "sha256": "7ea104197ae0867bc4c04f02f919a0d7cfb8c29cb537c51e83cd53cc719720d2"
+      "bytes": 116978,
+      "sha256": "89f78f54d9a5ea3085b28678a6e26c45da0a2996d1a615d9a2264c8127c6a856"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "2bc5970f8e2b6ddd0172e900b78d5234ed1919954cf00434a86ca18166a6f4bf",

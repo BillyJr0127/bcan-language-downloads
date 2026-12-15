@@ -3,32 +3,38 @@
   "platform": "gg",
   "title": "GG 魔導物語 A",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "6679b88d3db2ca62a78b1904cfe8364f7e6d5d74ffda27b7dbe49417ed2d02ec",
   "roms": [
     "6679b88d3db2ca62a78b1904cfe8364f7e6d5d74ffda27b7dbe49417ed2d02ec"
   ],
-  "version": "f19303664db0ce87",
-  "engine_revision": 130,
+  "version": "041db1bb111c57e4",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 996,
-  "segments": 2368,
-  "tag": "pack-gg-madou-monogatari-a-6679b88d-f19303664db0ce87",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gg-madou-monogatari-a-6679b88d-f19303664db0ce87/gg-madou-monogatari-a-6679b88d-f19303664db0ce87.zip",
-  "bytes": 282841,
-  "sha256": "ecd941df8b33af0cc456388c835ac7ba36419c5ad525a6a92c2d2cbffb68ae7e",
+  "segments": 1538,
+  "tag": "pack-gg-madou-monogatari-a-6679b88d-041db1bb111c57e4",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-gg-madou-monogatari-a-6679b88d-041db1bb111c57e4/gg-madou-monogatari-a-6679b88d-041db1bb111c57e4.zip",
+  "bytes": 321984,
+  "sha256": "d47798b47916570ac43548c1521ea2cf283f9de57f512d41bba52df44c8fa0a6",
   "files": [
     {
+      "name": "gg-madou-monogatari-a.jp.txt",
+      "bytes": 54268,
+      "sha256": "93b5611153a63d9f3d38fd80935ca0d12ca7a51d47ed60d0a32d1adeafbfbe80"
+    },
+    {
       "name": "gg-madou-monogatari-a.system.bcan",
-      "bytes": 2069926,
-      "sha256": "3d500b033de20d1c1941954c0615ced2d2663f89fcb5d61982b65f6ab8dfe896"
+      "bytes": 2206850,
+      "sha256": "cf3a4ea601f5be959cd57ac5ea82bd923c4af655f9b2fbdd1f392516bcf976d4"
     },
     {
       "name": "gg-madou-monogatari-a.tw.txt",
-      "bytes": 35030,
-      "sha256": "e6473e339d9f46375d481a4b75683ebeb1332d7407f2c848676a8a22a08b7c61"
+      "bytes": 34236,
+      "sha256": "df779de87fc1db9226baf932e77e78d9f09b95b54533186da3d93779cb0f5848"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

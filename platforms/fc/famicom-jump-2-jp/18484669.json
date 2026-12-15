@@ -3,34 +3,40 @@
   "platform": "fc",
   "title": "英雄列傳二代",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "184846698189cb935bbe2adab9a16864fca34245292475adc82913338c0d73a1",
   "roms": [
     "184846698189cb935bbe2adab9a16864fca34245292475adc82913338c0d73a1"
   ],
-  "version": "7cf2cecd562d1267",
-  "engine_revision": 130,
+  "version": "d0d57ad26836bcf6",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 2558,
-  "segments": 6826,
-  "tag": "pack-famicom-jump-2-jp-18484669-7cf2cecd562d1267",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-famicom-jump-2-jp-18484669-7cf2cecd562d1267/famicom-jump-2-jp-18484669-7cf2cecd562d1267.zip",
-  "bytes": 821004,
-  "sha256": "d5f0b719d479b2f495f9d848e61f0121d2051277c3ebf33f002dbc6f372c0637",
+  "segments": 3939,
+  "tag": "pack-famicom-jump-2-jp-18484669-d0d57ad26836bcf6",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-famicom-jump-2-jp-18484669-d0d57ad26836bcf6/famicom-jump-2-jp-18484669-d0d57ad26836bcf6.zip",
+  "bytes": 887080,
+  "sha256": "20c53805009b93aa506e81cae9fa492e9d8e073a4c511a39e38197db3c2861ce",
   "files": [
     {
+      "name": "famicom-jump-2-jp.jp.txt",
+      "bytes": 243814,
+      "sha256": "06088bbc3250cb50889321d0bb81a93ee108f6c6d32625b45824c3841f1258d1"
+    },
+    {
       "name": "famicom-jump-2-jp.system.bcan",
-      "bytes": 5186737,
-      "sha256": "8b99b75515dc34c46b1826089a2df400fbd6b9fc05795ef79e5d75e17e4e2b50"
+      "bytes": 5245012,
+      "sha256": "8a6c0f0bbcb23efeebc50c0e1fccd72e0c2745baaae99de273459aabbaec8774"
     },
     {
       "name": "famicom-jump-2-jp.tw.txt",
-      "bytes": 154115,
-      "sha256": "9af037d42e218ccf1f7e77edba3736043e423b699c7c5bba1984c0bfd049e666"
+      "bytes": 151177,
+      "sha256": "f4922c35cce53dd9847bc1f145f987a52ae71f61c41501c751b020d3aa7cb2cc"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "184846698189cb935bbe2adab9a16864fca34245292475adc82913338c0d73a1",

@@ -3,32 +3,38 @@
   "platform": "sfc",
   "title": "大盜五右衛門：雪姬救出繪卷（超任）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "704480af8159c700252c43ec9a2853dc4bea04cd1f5f193531f66165ce471d5d",
   "roms": [
     "704480af8159c700252c43ec9a2853dc4bea04cd1f5f193531f66165ce471d5d"
   ],
-  "version": "917d2190e0e7ea5a",
-  "engine_revision": 130,
+  "version": "9ff9937844bd22cc",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 490,
-  "segments": 1191,
-  "tag": "pack-ganbare-goemon-yuki-hime-jp-sfc-704480af-917d2190e0e7ea5a",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-yuki-hime-jp-sfc-704480af-917d2190e0e7ea5a/ganbare-goemon-yuki-hime-jp-sfc-704480af-917d2190e0e7ea5a.zip",
-  "bytes": 181766,
-  "sha256": "fe572e511979bfcd43274fd8b3135820c1ec8ba85b46725e32bc840d97c8d23c",
+  "segments": 804,
+  "tag": "pack-ganbare-goemon-yuki-hime-jp-sfc-704480af-9ff9937844bd22cc",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-yuki-hime-jp-sfc-704480af-9ff9937844bd22cc/ganbare-goemon-yuki-hime-jp-sfc-704480af-9ff9937844bd22cc.zip",
+  "bytes": 190186,
+  "sha256": "73da629827581b39500b627c421483c9b566c93547f44dece30eaa0ad83653c6",
   "files": [
     {
+      "name": "ganbare-goemon-yuki-hime-jp-sfc.jp.txt",
+      "bytes": 35024,
+      "sha256": "2923be2e3d1f1d42f5b3aa92e6e33cf12f91d8accc5dfc63a0b7c9481d5c9352"
+    },
+    {
       "name": "ganbare-goemon-yuki-hime-jp-sfc.system.bcan",
-      "bytes": 1312031,
-      "sha256": "a056488384462d0af3af56757b4ee370670cb95f46ae469aa2b8b06b0e54c641"
+      "bytes": 1298897,
+      "sha256": "bdf2314e1ec06d88cd1dfa67369ca6734fa2f62c9d7f6d4efd3afe0e67bd7f7a"
     },
     {
       "name": "ganbare-goemon-yuki-hime-jp-sfc.tw.txt",
-      "bytes": 31914,
-      "sha256": "2184f071e1c8be08919f19e958ffd7f90ca9459f2a495a661569977e2ab203fa"
+      "bytes": 24960,
+      "sha256": "a00d6b9555789afcb29e3f1dedaf27076c6b6a1b3ed6d189eb686d32221985fe"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

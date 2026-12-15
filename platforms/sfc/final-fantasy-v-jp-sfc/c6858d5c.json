@@ -1,0 +1,40 @@
+{
+  "game_id": "final-fantasy-v-jp-sfc",
+  "platform": "sfc",
+  "title": "太空戰士 V",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "c6858d5c02894a6cc71f4dd452c7f288b319d1952ca56fdb185b4bf5e26244a2",
+  "roms": [
+    "c6858d5c02894a6cc71f4dd452c7f288b319d1952ca56fdb185b4bf5e26244a2"
+  ],
+  "version": "d05fd3915407caf7",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 4181,
+  "segments": 5225,
+  "tag": "pack-final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7/final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7.zip",
+  "bytes": 1026875,
+  "sha256": "91b828ec6f33ada5719965dfd5dc427dd03fc18bbc1fabd2abcc1eb33dbdc3a4",
+  "files": [
+    {
+      "name": "final-fantasy-v-jp-sfc.jp.txt",
+      "bytes": 255945,
+      "sha256": "109e3c018d92ba2c8ffe7be0c00a7089b4f8da3b4ce1a91c463e15cab06c190b"
+    },
+    {
+      "name": "final-fantasy-v-jp-sfc.system.bcan",
+      "bytes": 6681828,
+      "sha256": "4c06b834d9d194f8e96cbed4b4c8eacc97ef4033edef130f01c07d0856172403"
+    },
+    {
+      "name": "final-fantasy-v-jp-sfc.tw.txt",
+      "bytes": 183986,
+      "sha256": "870254d45bbae8d3244f6f714a49d530ce393a69767e18acc579d049f05adf30"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}

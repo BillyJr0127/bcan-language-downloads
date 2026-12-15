@@ -3,40 +3,40 @@
   "platform": "fc",
   "title": "北斗之拳 III",
   "status": "available-for-testing",
-  "engine_revision": 205,
+  "engine_revision": 237,
   "rom": "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0",
   "roms": [
     "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0"
   ],
-  "version": "a026bc3a57691a55",
+  "version": "5e913ab672fbb1e8",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 2850,
-  "segments": 2850,
-  "tag": "pack-hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55/hokuto-no-ken-3-jp-10e77786-a026bc3a57691a55.zip",
-  "bytes": 487821,
-  "sha256": "5d44c26ec756725a71cdcd140d237449f384f3f42783a16d402fac4714833163",
+  "records": 3402,
+  "segments": 1896,
+  "tag": "pack-hokuto-no-ken-3-jp-10e77786-5e913ab672fbb1e8",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-hokuto-no-ken-3-jp-10e77786-5e913ab672fbb1e8/hokuto-no-ken-3-jp-10e77786-5e913ab672fbb1e8.zip",
+  "bytes": 671858,
+  "sha256": "f840995e4a848031f435ea2982bb1b6aea80e4785f3e4b89cdd518bae942c7f4",
   "files": [
     {
       "name": "hokuto-no-ken-3-jp.jp.txt",
-      "bytes": 89985,
-      "sha256": "810acfb7733a4e20f89744e26e8414f55f5d03d32029b8bd8d7f01260a39cbd8"
+      "bytes": 150453,
+      "sha256": "84ca42af6ec25729231d5895889c7a41630e24ef7522b5a2b793c6be5a52b8d7"
     },
     {
       "name": "hokuto-no-ken-3-jp.system.bcan",
-      "bytes": 4132805,
-      "sha256": "2e5178e11fa509471ba1dd5f56a268cffb0c5e651b5ed13af2e6185bced2bfc3"
+      "bytes": 5086901,
+      "sha256": "60ad31352f1492e7e5fe76578fac04828037888c66f35acde6e6a8baa80e7be6"
     },
     {
       "name": "hokuto-no-ken-3-jp.tw.txt",
-      "bytes": 57890,
-      "sha256": "e7998d566ff109807b70498521f3d747e53103e6cc746181dde1e25030922fa6"
+      "bytes": 57182,
+      "sha256": "dc46bb5ab1e5c36747cdf1b275d52d8f389fff98fa84de7dff428043af4aa14e"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "10e77786243fea6265988930b7ea3f75b8e0640b06ba0c837520555b2ca532a0",

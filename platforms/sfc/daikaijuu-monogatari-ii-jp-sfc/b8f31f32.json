@@ -1,0 +1,40 @@
+{
+  "game_id": "daikaijuu-monogatari-ii-jp-sfc",
+  "platform": "sfc",
+  "title": "大貝獸物語 2",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "b8f31f3292609890e6321e6d925d60266c93e91f1a0e5999f7473adc7bb265f3",
+  "roms": [
+    "b8f31f3292609890e6321e6d925d60266c93e91f1a0e5999f7473adc7bb265f3"
+  ],
+  "version": "935e2792285fc6e3",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 7912,
+  "segments": 9715,
+  "tag": "pack-daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3/daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3.zip",
+  "bytes": 2205313,
+  "sha256": "9ef0f88d65541c6faf8638f7d4fec9b77a542bb87082eb45c6363d9a6be916c7",
+  "files": [
+    {
+      "name": "daikaijuu-monogatari-ii-jp-sfc.jp.txt",
+      "bytes": 519316,
+      "sha256": "c3bb0edd0ef30af250136bf9e07fc6030802fc6dcfdfbe9180348d60b8d5cf35"
+    },
+    {
+      "name": "daikaijuu-monogatari-ii-jp-sfc.system.bcan",
+      "bytes": 13333756,
+      "sha256": "563ac412381d94489d33ade484e114226c13937e4313e3e26dcc605dd4c9df42"
+    },
+    {
+      "name": "daikaijuu-monogatari-ii-jp-sfc.tw.txt",
+      "bytes": 376978,
+      "sha256": "da8a1b24a016f5af8e5a19f765c445309a2c63f46cdd25b3c7da03ae8fef6d7c"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}

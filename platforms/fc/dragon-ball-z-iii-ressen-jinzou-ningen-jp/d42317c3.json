@@ -1,0 +1,46 @@
+{
+  "game_id": "dragon-ball-z-iii-ressen-jinzou-ningen-jp",
+  "platform": "fc",
+  "title": "七龍珠 Z III",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "d42317c3c10aa57128ecc64cbf3d7745be3daf80e2e3646799c808f015780c0d",
+  "roms": [
+    "d42317c3c10aa57128ecc64cbf3d7745be3daf80e2e3646799c808f015780c0d"
+  ],
+  "version": "5916765c2ab2312c",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 640,
+  "segments": 838,
+  "tag": "pack-dragon-ball-z-iii-ressen-jinzou-ningen-jp-d42317c3-5916765c2ab2312c",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-ball-z-iii-ressen-jinzou-ningen-jp-d42317c3-5916765c2ab2312c/dragon-ball-z-iii-ressen-jinzou-ningen-jp-d42317c3-5916765c2ab2312c.zip",
+  "bytes": 216500,
+  "sha256": "994dbb25311ee381a847e13a4a6f091af1a26b5f04ef368cf7620d86faebd78e",
+  "files": [
+    {
+      "name": "dragon-ball-z-iii-ressen-jinzou-ningen-jp.jp.txt",
+      "bytes": 63707,
+      "sha256": "82617da87e0e60bbb9eef1403a2275cc48d6e7375ccbaa6a33a3160d31db06de"
+    },
+    {
+      "name": "dragon-ball-z-iii-ressen-jinzou-ningen-jp.system.bcan",
+      "bytes": 1118765,
+      "sha256": "bbe9d7d329819a1ecb64568783ad32910b1c3f48d9275bb5b2e46e60bffc3f4b"
+    },
+    {
+      "name": "dragon-ball-z-iii-ressen-jinzou-ningen-jp.tw.txt",
+      "bytes": 36583,
+      "sha256": "57d7bec6b7c8a77d77d5d381441cef666af4cc39823f8fa673eae8992b84bba1"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
+  "famicom": [
+    {
+      "rom": "d42317c3c10aa57128ecc64cbf3d7745be3daf80e2e3646799c808f015780c0d",
+      "header": "4e45531a102002185000200000000001"
+    }
+  ]
+}

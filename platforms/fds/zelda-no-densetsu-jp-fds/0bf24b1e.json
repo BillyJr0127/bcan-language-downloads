@@ -3,32 +3,38 @@
   "platform": "fds",
   "title": "薩爾達傳說（FDS）",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "0bf24b1eed04173a6f4bb3dc6359e67efbc599d16cc1b0a00108dc4a6a19a2b4",
   "roms": [
     "0bf24b1eed04173a6f4bb3dc6359e67efbc599d16cc1b0a00108dc4a6a19a2b4"
   ],
-  "version": "20777e3c92e03c55",
-  "engine_revision": 130,
+  "version": "b015819295eb8242",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 125,
-  "segments": 154,
-  "tag": "pack-zelda-no-densetsu-jp-fds-0bf24b1e-20777e3c92e03c55",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-zelda-no-densetsu-jp-fds-0bf24b1e-20777e3c92e03c55/zelda-no-densetsu-jp-fds-0bf24b1e-20777e3c92e03c55.zip",
-  "bytes": 44907,
-  "sha256": "873cab97d14de65d48fa86a3ee3b426270fda9276ff6a905506a5ba4e73e4af8",
+  "segments": 135,
+  "tag": "pack-zelda-no-densetsu-jp-fds-0bf24b1e-b015819295eb8242",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-zelda-no-densetsu-jp-fds-0bf24b1e-b015819295eb8242/zelda-no-densetsu-jp-fds-0bf24b1e-b015819295eb8242.zip",
+  "bytes": 47816,
+  "sha256": "d529f95220cf0cfc501faaf29d7add98e32fd4932c56f6d6094815a6325a30e0",
   "files": [
     {
+      "name": "zelda-no-densetsu-jp-fds.jp.txt",
+      "bytes": 3710,
+      "sha256": "08c02bea36ae7c72c2001f2034346fffc4727d1c4056a29e89c2329bcbce2296"
+    },
+    {
       "name": "zelda-no-densetsu-jp-fds.system.bcan",
-      "bytes": 271702,
-      "sha256": "bf5d94057940f5acfc04ae0a780f6bbc616b04c0ef543195ddeee37fb8980d3a"
+      "bytes": 275920,
+      "sha256": "9a8e8e0cfb365e120bad3ef5642e96b6523c499716fab0f6ed5714bfe637556a"
     },
     {
       "name": "zelda-no-densetsu-jp-fds.tw.txt",
-      "bytes": 3136,
-      "sha256": "d24bf934bec553c411cadb50658c41c493da5265fcd4f8df759282533c2aa46a"
+      "bytes": 2992,
+      "sha256": "0b79362c57d8cbcc94036460b7e450966bc1bce8f5df20118b01e8e004e56c15"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

@@ -3,40 +3,40 @@
   "platform": "fc",
   "title": "Final Fantasy（太空戰士）",
   "status": "available-for-testing",
-  "engine_revision": 235,
+  "engine_revision": 237,
   "rom": "e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf",
   "roms": [
     "e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf"
   ],
-  "version": "4dff3dd2cce2fab7",
+  "version": "a9db780b08d2a679",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 1642,
-  "segments": 1609,
-  "tag": "pack-final-fantasy-jp-e65972d9-4dff3dd2cce2fab7",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-jp-e65972d9-4dff3dd2cce2fab7/final-fantasy-jp-e65972d9-4dff3dd2cce2fab7.zip",
-  "bytes": 354856,
-  "sha256": "e200b86845a7a5b54624786a53c0e4fb02047e8767989cb9bc22826c20f1f88f",
+  "records": 1665,
+  "segments": 1147,
+  "tag": "pack-final-fantasy-jp-e65972d9-a9db780b08d2a679",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-jp-e65972d9-a9db780b08d2a679/final-fantasy-jp-e65972d9-a9db780b08d2a679.zip",
+  "bytes": 364605,
+  "sha256": "05fe0c7f53ada59604b57db7caf8416c843897374ccc0454a759f4f50db0a77c",
   "files": [
     {
       "name": "final-fantasy-jp.jp.txt",
-      "bytes": 60660,
-      "sha256": "a555ee19758f61b0b467581bdd5b121eeb23cd791e1468939a77ed0d156d61da"
+      "bytes": 61130,
+      "sha256": "6dc8becf242e44cdbadd5b593ec3fde09d635ebe46d6e823a7b12eb6a20f1076"
     },
     {
       "name": "final-fantasy-jp.system.bcan",
-      "bytes": 2704855,
-      "sha256": "db45059dfeaa32978006908033a39c7538c2830d76c34ad62640783c3cd2a41a"
+      "bytes": 2766617,
+      "sha256": "f7d33f660f8a647fb0099dfdc0dcffad349c1f27cca387f159371b534bf3c102"
     },
     {
       "name": "final-fantasy-jp.tw.txt",
-      "bytes": 36073,
-      "sha256": "811d1c6d5b23f2c9e610cc95386a8512e1cc9721cc6a5580fcc52164ea75e023"
+      "bytes": 35764,
+      "sha256": "6ba6da3c8aaa55c7cfb86cd6ae35254dcbe38e9527eb5becc136d36b218934d8"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf",

@@ -3,40 +3,40 @@
   "platform": "fc",
   "title": "足球小將",
   "status": "available-for-testing",
-  "engine_revision": 221,
+  "engine_revision": 237,
   "rom": "36ad23826026b8f5fd21914b3dce8df5574a6c37b4f0bb74f1899af93b63d37b",
   "roms": [
     "36ad23826026b8f5fd21914b3dce8df5574a6c37b4f0bb74f1899af93b63d37b"
   ],
-  "version": "3fc135d1223df963",
+  "version": "faa4bf16b73c2edf",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 1367,
-  "segments": 1363,
-  "tag": "pack-captain-tsubasa-jp-36ad2382-3fc135d1223df963",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-captain-tsubasa-jp-36ad2382-3fc135d1223df963/captain-tsubasa-jp-36ad2382-3fc135d1223df963.zip",
-  "bytes": 264471,
-  "sha256": "54072fff724cc9dcf587711dde367428ef6ade865ee5d72a5e56cb08fec0a217",
+  "records": 1481,
+  "segments": 1137,
+  "tag": "pack-captain-tsubasa-jp-36ad2382-faa4bf16b73c2edf",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-captain-tsubasa-jp-36ad2382-faa4bf16b73c2edf/captain-tsubasa-jp-36ad2382-faa4bf16b73c2edf.zip",
+  "bytes": 298930,
+  "sha256": "d6c2ab7321254cee07656cb2e520826394fee75e5a6346e3f60dc4609507deb5",
   "files": [
     {
       "name": "captain-tsubasa-jp.jp.txt",
-      "bytes": 35815,
-      "sha256": "f2b66e93282c4edccb75fa8ec96bb2e76f37ba60902e6579d2af67c121956100"
+      "bytes": 46820,
+      "sha256": "6d8085afbacf3465d9a800f9a4f96a58a87e9fed18b23bd1c12e597087aa61e0"
     },
     {
       "name": "captain-tsubasa-jp.system.bcan",
-      "bytes": 2051369,
-      "sha256": "0d80046d03a16144d3957a85912593922b4b761d7ded02462c739f398031ee6a"
+      "bytes": 2224552,
+      "sha256": "2872544c199ecc17dc260f0e5da1e79fbced01fe5c7e9409c27b7676887a26ae"
     },
     {
       "name": "captain-tsubasa-jp.tw.txt",
-      "bytes": 23039,
-      "sha256": "ac916941071e9f9936bcfbcd63449653b5512031585da2e212663edf7005fafd"
+      "bytes": 23164,
+      "sha256": "fb2bdb58c671e273b8872bdc575e62368852d16a82de8947cce16444296113d2"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "36ad23826026b8f5fd21914b3dce8df5574a6c37b4f0bb74f1899af93b63d37b",

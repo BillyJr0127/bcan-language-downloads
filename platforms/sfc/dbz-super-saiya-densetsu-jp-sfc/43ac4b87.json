@@ -3,32 +3,38 @@
   "platform": "sfc",
   "title": "七龍珠 Z：超級賽亞人傳說",
   "status": "available-for-testing",
+  "engine_revision": 237,
   "rom": "43ac4b87365b1d34b62f7cd580068cbb15467186865cc92f140677cf18733c5e",
   "roms": [
     "43ac4b87365b1d34b62f7cd580068cbb15467186865cc92f140677cf18733c5e"
   ],
-  "version": "b520210ab7229d5f",
-  "engine_revision": 130,
+  "version": "2e995d0a71ded113",
   "languages": [
+    "jp",
     "tw"
   ],
   "records": 1076,
   "segments": 2462,
-  "tag": "pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-b520210ab7229d5f",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-b520210ab7229d5f/dbz-super-saiya-densetsu-jp-sfc-43ac4b87-b520210ab7229d5f.zip",
-  "bytes": 434804,
-  "sha256": "a3292fd962a7b5d6c90195ebbba65a84dbc590dda9881ef2f4a401228875bccf",
+  "tag": "pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113/dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113.zip",
+  "bytes": 460856,
+  "sha256": "7d93bbcb6f6d2667c8ea5af696a2552711d4d2f9284d99a2dc9a8d99a8313ccf",
   "files": [
     {
+      "name": "dbz-super-saiya-densetsu-jp-sfc.jp.txt",
+      "bytes": 95119,
+      "sha256": "dd35e6b9a309d48d9d6dc2f0ed5bee0891974539033e52943b78019d652324fc"
+    },
+    {
       "name": "dbz-super-saiya-densetsu-jp-sfc.system.bcan",
-      "bytes": 2858378,
-      "sha256": "40d5ba4aaa0e76a68a7dbe58f8931b45fb498ceba9dca43d5c232a2d36bce87d"
+      "bytes": 2858156,
+      "sha256": "54d988c797cf9d9f786f7d2fa6ddcaded66be6ee728427f35a254e34f225b4b2"
     },
     {
       "name": "dbz-super-saiya-densetsu-jp-sfc.tw.txt",
-      "bytes": 61865,
-      "sha256": "44d9f48b45c533f5864bbf5614879004543c62c2d20d0090b7d7953292949775"
+      "bytes": 61754,
+      "sha256": "87792b940dbdd7e602e8a91af51c309bb19a8c8a63ff8000858072619a425dce"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。"
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
 }

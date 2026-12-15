@@ -3,41 +3,47 @@
   "platform": "fc",
   "title": "英雄列傳",
   "status": "available-for-testing",
-  "engine_revision": 133,
+  "engine_revision": 237,
   "rom": "6810c271c824df3e181c8b97f75c83850a8a7ef0f00808b1abbbcc351f02d1c7",
   "roms": [
     "6810c271c824df3e181c8b97f75c83850a8a7ef0f00808b1abbbcc351f02d1c7",
     "976e9b665a274b05ad7fb3d179226ea9b8ab1f584a8f08c21ede1e716c617dc1"
   ],
-  "version": "5b49db94ee6f2f3a",
+  "version": "361f29157722cb11",
   "languages": [
     "hk",
+    "jp",
     "tw"
   ],
   "records": 1568,
-  "segments": 2317,
-  "tag": "pack-famicom-jump-eiyuu-retsuden-jp-6810c271-5b49db94ee6f2f3a",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-famicom-jump-eiyuu-retsuden-jp-6810c271-5b49db94ee6f2f3a/famicom-jump-eiyuu-retsuden-jp-6810c271-5b49db94ee6f2f3a.zip",
-  "bytes": 1063457,
-  "sha256": "4449921bf1468c4f0a16fd35a5ccb2b2beb9f1fba94892f765b0dc1f0ee9bf19",
+  "segments": 1628,
+  "tag": "pack-famicom-jump-eiyuu-retsuden-jp-6810c271-361f29157722cb11",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-famicom-jump-eiyuu-retsuden-jp-6810c271-361f29157722cb11/famicom-jump-eiyuu-retsuden-jp-6810c271-361f29157722cb11.zip",
+  "bytes": 1154364,
+  "sha256": "50bb8c53ecdec18881a25a5d09d199df816d915b3d1946e4b469be3fb5cd5444",
   "files": [
     {
       "name": "famicom-jump-eiyuu-retsuden-jp.hk.txt",
-      "bytes": 52271,
-      "sha256": "985f491443fc4b130865d21718ee461e8bbd3eea2c7fe5f625e399acfee5c0d3"
+      "bytes": 53095,
+      "sha256": "12a8a67e0181f7212b8caad4ebbaf88a02c367dac8305c1e318bd9bebb429e7b"
+    },
+    {
+      "name": "famicom-jump-eiyuu-retsuden-jp.jp.txt",
+      "bytes": 85828,
+      "sha256": "b942fa7bbd26848bb83d8584a20e50ada8c3faf50454152ebab4464121518cd1"
     },
     {
       "name": "famicom-jump-eiyuu-retsuden-jp.system.bcan",
-      "bytes": 23917585,
-      "sha256": "dce48b18b7a84d4c9ff5839f16fe9b8a9fe4bedb5c0139645a5f61869f88ca1f"
+      "bytes": 24493948,
+      "sha256": "1f623149bbf4ca98cec9d9a89b0d4c79ee2b358d02ca0c5b48ae50c60dc0eca3"
     },
     {
       "name": "famicom-jump-eiyuu-retsuden-jp.tw.txt",
-      "bytes": 53234,
-      "sha256": "7ff26b9b9262b16f0e15ac7ee58907d56034fcc02689c3d4d75eee5d8a221347"
+      "bytes": 54076,
+      "sha256": "72e80c027a86ea4eefea27aa7eaf6639649a79435748156d0f5d57c18439fae9"
     }
   ],
-  "notes": "統一平台分類與獨立下載；沿用目前已驗證的正式中文資料。",
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
   "famicom": [
     {
       "rom": "6810c271c824df3e181c8b97f75c83850a8a7ef0f00808b1abbbcc351f02d1c7",

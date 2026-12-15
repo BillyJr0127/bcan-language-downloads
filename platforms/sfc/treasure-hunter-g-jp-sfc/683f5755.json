@@ -1,0 +1,40 @@
+{
+  "game_id": "treasure-hunter-g-jp-sfc",
+  "platform": "sfc",
+  "title": "奪寶威龍",
+  "status": "available-for-testing",
+  "engine_revision": 237,
+  "rom": "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005",
+  "roms": [
+    "683f5755fdce9c073561d5907f9182884eb203d4e52f84488440dd8dd8223005"
+  ],
+  "version": "162737ae3bd8cab2",
+  "languages": [
+    "jp",
+    "tw"
+  ],
+  "records": 3883,
+  "segments": 4381,
+  "tag": "pack-treasure-hunter-g-jp-sfc-683f5755-162737ae3bd8cab2",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-treasure-hunter-g-jp-sfc-683f5755-162737ae3bd8cab2/treasure-hunter-g-jp-sfc-683f5755-162737ae3bd8cab2.zip",
+  "bytes": 1029869,
+  "sha256": "38c305e53d587856c4828ebe64be4d35ba3f479e144c5e773308c8e9f9c7366a",
+  "files": [
+    {
+      "name": "treasure-hunter-g-jp-sfc.jp.txt",
+      "bytes": 229130,
+      "sha256": "c2c2755cea0f96ce1263298ea937593956bd0d1a38f4f6d55c97f48f98f71ba7"
+    },
+    {
+      "name": "treasure-hunter-g-jp-sfc.system.bcan",
+      "bytes": 6537568,
+      "sha256": "c46c172cb45b588eefef1dac793432d10f5bda918ba2e3ee8f593fa40be72c1a"
+    },
+    {
+      "name": "treasure-hunter-g-jp-sfc.tw.txt",
+      "bytes": 159406,
+      "sha256": "c7d616d33579664a145492072ec3ea50f8bef6485746c3c0be4596c3992106b5"
+    }
+  ],
+  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+}
