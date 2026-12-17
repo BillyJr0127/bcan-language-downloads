@@ -2,6 +2,8 @@
 
 本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3a** 或更新版使用。
 
+標有「修訂 238」的語言包需要 **Bcan 0.1.3a 修訂 238** 或更新版。請在「關於」確認修訂號。仍使用先前 0.1.3a 的玩家可下載[上一版相容語言包](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
+
 開啟自己持有的遊戲，在「翻譯」選單選擇「下載／更新這款遊戲的中文包」，再啟用翻譯。已安裝的語言包可離線使用。
 
 使用舊版的玩家可查閱 [0.1.2h 主程式與相容語言包](https://github.com/BillyJr0127/bcan-language-downloads/tree/372ded79a09da9b60caf7552bfd62c8351e39256)。升級前請保留設定、自訂譯文與存檔。
@@ -113,7 +115,7 @@
 
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
-| 三隻眼（Seima Densetsu 3x3 Eyes） | jp, tw | [116f3c7d](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-5f34dbb4d01ae433/seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-5f34dbb4d01ae433.zip) | 3.89 MiB |
+| 三隻眼（Seima Densetsu 3x3 Eyes）（需修訂 238） | jp, tw | [116f3c7d](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-7b3c7c3956b0c2c3/seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-7b3c7c3956b0c2c3.zip) | 10.51 MiB |
 | 銀河之星二代（Lunar: Eternal Blue） | jp, tw | [5ff88152](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-lunar-eternal-blue-jp-mcd-5ff88152-c9129277b6cf3a64/lunar-eternal-blue-jp-mcd-5ff88152-c9129277b6cf3a64.zip) | 5.12 MiB |
 | 光明與黑暗 CD（Shining Force CD） | jp, tw | [7b7c86d5](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-shining-force-cd-jp-mcd-7b7c86d5-e5918b592abae96d/shining-force-cd-jp-mcd-7b7c86d5-e5918b592abae96d.zip) | 0.81 MiB |
 | 銀河之星（Lunar: The Silver Star） | jp, tw | [8158b40a](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-lunar-silver-star-jp-mcd-8158b40a-f477ff98f046c2df/lunar-silver-star-jp-mcd-8158b40a-f477ff98f046c2df.zip) | 2.53 MiB |

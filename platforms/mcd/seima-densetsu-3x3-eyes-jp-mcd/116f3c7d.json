@@ -3,38 +3,38 @@
   "platform": "mcd",
   "title": "三隻眼（Seima Densetsu 3x3 Eyes）",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 238,
   "rom": "116f3c7ded32a7b0838933e908f279ad0b398b19fcf7315bd9e1e2eed7bed6e6",
   "roms": [
     "116f3c7ded32a7b0838933e908f279ad0b398b19fcf7315bd9e1e2eed7bed6e6"
   ],
-  "version": "5f34dbb4d01ae433",
+  "version": "7b3c7c3956b0c2c3",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 20601,
-  "segments": 11932,
-  "tag": "pack-seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-5f34dbb4d01ae433",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-5f34dbb4d01ae433/seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-5f34dbb4d01ae433.zip",
-  "bytes": 4081455,
-  "sha256": "8b7bcf9597a1c1cc5a1cdb93d9eaf396050e7aa1d2919ebf3364d2a4b34d611a",
+  "records": 50519,
+  "segments": 27637,
+  "tag": "pack-seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-7b3c7c3956b0c2c3",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-7b3c7c3956b0c2c3/seima-densetsu-3x3-eyes-jp-mcd-116f3c7d-7b3c7c3956b0c2c3.zip",
+  "bytes": 11021876,
+  "sha256": "b2a4642ddee507dbcd316f847202e03341302f5f400d9076f888e3753ebfc00d",
   "files": [
     {
       "name": "116f3c7ded32a7b0838933e908f279ad0b398b19fcf7315bd9e1e2eed7bed6e6.jp.txt",
-      "bytes": 562455,
-      "sha256": "197875d292b726404f06bed17334d29e7bbfaa83b8e17dd759757e6b1f9b2cb8"
+      "bytes": 1589298,
+      "sha256": "f5cefe5b19b488ce854f64683559e9f29f5ac12437a473982b833e96eea92453"
     },
     {
       "name": "116f3c7ded32a7b0838933e908f279ad0b398b19fcf7315bd9e1e2eed7bed6e6.system.bcan",
-      "bytes": 39299447,
-      "sha256": "5f8edaede886f99663bd7dc2dc11b5be156c24422468b215b01f3cfd53831f6b"
+      "bytes": 84925516,
+      "sha256": "f9a1f4de2711ef941f8041378a097e502819067162f5a8cbb8334271137018a1"
     },
     {
       "name": "116f3c7ded32a7b0838933e908f279ad0b398b19fcf7315bd9e1e2eed7bed6e6.tw.txt",
-      "bytes": 431809,
-      "sha256": "f4512eed24d129e389ea1cb55701abc977f072a1cd37337364947a46c99c12dc"
+      "bytes": 1170599,
+      "sha256": "9c163e1ffbec3009bc3b7eae757b61d07d4b8c39a00ab1e57e0209983adeaa38"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+  "notes": "補齊劇情分支及重複場景的繁中翻譯，修正換頁與符號顯示。需使用 Bcan 0.1.3a 修訂 238 或更新版。"
 }
