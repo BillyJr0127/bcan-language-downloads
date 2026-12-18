@@ -152,22 +152,22 @@
       "platform": "sfc",
       "title": "神龍奇兵（Bahamut Lagoon）",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 240,
       "rom": "093ad75b0bf11223a69ddf35f0b442e1ca9d92f5c75acef94ab14cfed16d8673",
       "roms": [
         "093ad75b0bf11223a69ddf35f0b442e1ca9d92f5c75acef94ab14cfed16d8673"
       ],
-      "version": "3a7bf6de810ed18a",
+      "version": "0ad791efa9e520a6",
       "languages": [
         "jp",
         "tw"
       ],
       "records": 4553,
       "segments": 12705,
-      "tag": "pack-bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a/bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a.zip",
-      "bytes": 1467733,
-      "sha256": "5ac2c3e2c9a719bf0782ad8af6bbe5b6ba621a6fe193ccdcc8581aaa6f745744",
+      "tag": "pack-bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6/bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6.zip",
+      "bytes": 1467861,
+      "sha256": "9cfda16a2052ffdbab3040e85d53f8e943d231362f9ee0b6e2be8a8e04dc95da",
       "files": [
         {
           "name": "bahamut-lagoon-jp-sfc.jp.txt",
@@ -176,16 +176,16 @@
         },
         {
           "name": "bahamut-lagoon-jp-sfc.system.bcan",
-          "bytes": 9564724,
-          "sha256": "93c61c56d200429e7fd7ab60f7f92bfec8a7c4542bfd7267688c9b41e9aea076"
+          "bytes": 9563945,
+          "sha256": "550e7cef477d246a7eda5344eae28edbc23d6899c9106ca7b495159a5ee43630"
         },
         {
           "name": "bahamut-lagoon-jp-sfc.tw.txt",
-          "bytes": 297411,
-          "sha256": "056d63c618494cc219dbde1d5137ccf6fe0397a5acb1d04f7ed15ceb9bc702fb"
+          "bytes": 298527,
+          "sha256": "09a4f53c395b605a8a83c2f0ba673d9921d9369c166ad05d647dc192891158b9"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "更新預設姓名、字卡對齊、存檔與選關章名、戰場地形和戰鬥提示。需使用 Bcan 0.1.3a 修訂 240 或更新版。"
     },
     {
       "game_id": "zelda-no-densetsu-jp-fds",
@@ -1770,22 +1770,22 @@
       "platform": "sfc",
       "title": "神龍奇兵",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 240,
       "rom": "7c8da2f7c7a85de5c8c92797150264411f080ea56cf73b4b856f0449eb1c6141",
       "roms": [
         "7c8da2f7c7a85de5c8c92797150264411f080ea56cf73b4b856f0449eb1c6141"
       ],
-      "version": "1e70a2577893e229",
+      "version": "3afd190c15ff0299",
       "languages": [
         "jp",
         "tw"
       ],
       "records": 4553,
       "segments": 12705,
-      "tag": "pack-bahamut-lagoon-jp-sfc-7c8da2f7-1e70a2577893e229",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-7c8da2f7-1e70a2577893e229/bahamut-lagoon-jp-sfc-7c8da2f7-1e70a2577893e229.zip",
-      "bytes": 1467732,
-      "sha256": "d46ee058d2808f512913a22391fc56acce389d05e99bb38219befdabb07a4099",
+      "tag": "pack-bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299/bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299.zip",
+      "bytes": 1467854,
+      "sha256": "b68ec5313d13197a701e70faa97234e42b81d75a001de6cbdf2aee1b55c775ee",
       "files": [
         {
           "name": "bahamut-lagoon-jp-sfc.jp.txt",
@@ -1794,16 +1794,16 @@
         },
         {
           "name": "bahamut-lagoon-jp-sfc.system.bcan",
-          "bytes": 9564724,
-          "sha256": "c2f5e22b9cb3ad79e6a7e6e395e6360290537098851df0e8116327352835835d"
+          "bytes": 9563945,
+          "sha256": "a59c6ebab3355eaf4ef430390974b505a1b4984a4dcd15143898d7dd8429ce67"
         },
         {
           "name": "bahamut-lagoon-jp-sfc.tw.txt",
-          "bytes": 297411,
-          "sha256": "056d63c618494cc219dbde1d5137ccf6fe0397a5acb1d04f7ed15ceb9bc702fb"
+          "bytes": 298527,
+          "sha256": "09a4f53c395b605a8a83c2f0ba673d9921d9369c166ad05d647dc192891158b9"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "更新預設姓名、字卡對齊、存檔與選關章名、戰場地形和戰鬥提示。需使用 Bcan 0.1.3a 修訂 240 或更新版。"
     },
     {
       "game_id": "seiken-densetsu-2-jp-sfc",

@@ -2,9 +2,9 @@
 
 本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3a** 或更新版使用。
 
-請在「關於」確認修訂號。標有「需修訂 239」的語言包需要 **Bcan 0.1.3a 修訂 239** 或更新版。標有「需修訂 238」的語言包仍可使用 **Bcan 0.1.3a 修訂 238**。
+請在「關於」確認修訂號。表內標示各包需要的最低修訂號。兩個版本的《神龍奇兵》都需要 **Bcan 0.1.3a 修訂 240** 或更新版。
 
-舊版玩家可依修訂號下載相容的語言包：[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94)、[修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
+舊版玩家可依目前的修訂號下載相容語言包。選擇 [修訂 239](https://github.com/BillyJr0127/bcan-language-downloads/tree/4f70d393c218677c5d77e1ae1a8b52810f6bac0e)、[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94) 或 [修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
 
 開啟自己持有的遊戲，在「翻譯」選單選擇「下載／更新這款遊戲的中文包」，再啟用翻譯。已安裝的語言包可離線使用。
 
@@ -66,7 +66,7 @@
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
 | 超時空之鑰 | jp, tw | [0938ff33](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220/chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220.zip) | 1.61 MiB |
-| 神龍奇兵（Bahamut Lagoon） | jp, tw | [093ad75b](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a/bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a.zip) | 1.4 MiB |
+| 神龍奇兵（Bahamut Lagoon）（需修訂 240） | jp, tw | [093ad75b](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6/bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6.zip) | 1.4 MiB |
 | SD 鋼彈 GX | jp, tw | [0cfea1ce](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef/sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef.zip) | 0.21 MiB |
 | 勇者鬥惡龍 VI（需修訂 239） | jp, tw | [190293fe](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d/dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d.zip) | 3.35 MiB |
 | 七龍珠 Z：超級賽亞人傳說 | jp, tw | [43ac4b87](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113/dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113.zip) | 0.44 MiB |
@@ -76,7 +76,7 @@
 | Final Fantasy VI（太空戰士六代） | jp, tw | [71873335](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a/final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a.zip) | 1.56 MiB |
 | Final Fantasy IV（太空戰士四代） | jp, tw | [74aa3a26](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d/final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d.zip) | 0.96 MiB |
 | 時空幻境 | jp, tw | [77b2d545](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72/tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72.zip) | 2.03 MiB |
-| 神龍奇兵 | jp, tw | [7c8da2f7](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-7c8da2f7-1e70a2577893e229/bahamut-lagoon-jp-sfc-7c8da2f7-1e70a2577893e229.zip) | 1.4 MiB |
+| 神龍奇兵（需修訂 240） | jp, tw | [7c8da2f7](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299/bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299.zip) | 1.4 MiB |
 | 聖劍傳說二代 | jp, tw | [7fd1747e](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seiken-densetsu-2-jp-sfc-7fd1747e-141aa4d963a9eeb0/seiken-densetsu-2-jp-sfc-7fd1747e-141aa4d963a9eeb0.zip) | 0.53 MiB |
 | 星戰火狐 2 | jp, tw | [835b6a45](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-fox-2-jp-sfc-835b6a45-2e99c0562e8345ad/star-fox-2-jp-sfc-835b6a45-2e99c0562e8345ad.zip) | 0.3 MiB |
 | 劍勇傳說 YAIBA | jp, tw, us, vi | [8511950f](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-87943c16728620a3/kenyuu-densetsu-yaiba-jp-sfc-8511950f-87943c16728620a3.zip) | 0.36 MiB |
