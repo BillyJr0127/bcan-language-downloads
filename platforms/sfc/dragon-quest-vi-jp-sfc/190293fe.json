@@ -3,22 +3,22 @@
   "platform": "sfc",
   "title": "勇者鬥惡龍 VI",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 239,
   "rom": "190293fe85ad57a71e97f0de15e147609faa5c612449a3f4818a0cadd51ca67b",
   "roms": [
     "190293fe85ad57a71e97f0de15e147609faa5c612449a3f4818a0cadd51ca67b"
   ],
-  "version": "3575a16e30e8880b",
+  "version": "e3fd1bb052bfb61d",
   "languages": [
     "jp",
     "tw"
   ],
   "records": 10045,
-  "segments": 15755,
-  "tag": "pack-dragon-quest-vi-jp-sfc-190293fe-3575a16e30e8880b",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-3575a16e30e8880b/dragon-quest-vi-jp-sfc-190293fe-3575a16e30e8880b.zip",
-  "bytes": 3512599,
-  "sha256": "eef498d39287cbd245e9de676cec5a1111cf94b5b8e84f18bcbea5fb33603524",
+  "segments": 15758,
+  "tag": "pack-dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d/dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d.zip",
+  "bytes": 3512581,
+  "sha256": "628cb484c69a5b462aced19afb6684df92f63d51bde9128b122267904168f45a",
   "files": [
     {
       "name": "dragon-quest-vi-jp-sfc.jp.txt",
@@ -27,14 +27,14 @@
     },
     {
       "name": "dragon-quest-vi-jp-sfc.system.bcan",
-      "bytes": 17255845,
-      "sha256": "5771bdb96e9c52e16f8e604ab74c1cc1962645cab14d2d571e584c4a58afd59d"
+      "bytes": 17255743,
+      "sha256": "7a125788f8e570156bce7a6233e394b2a94b1f4b5dcace307a60a4ad2fb37687"
     },
     {
       "name": "dragon-quest-vi-jp-sfc.tw.txt",
-      "bytes": 632527,
-      "sha256": "c5b4b2f11d5232b08ace180e63ed88bcdb080a4ee9b6ca45b4707c111722576e"
+      "bytes": 632509,
+      "sha256": "e50c1d0c1215b61a3b010a56cbf28d1ae7effc836e4ba26f7587d11ced202046"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+  "notes": "補上回想、預設袋名與戰鬥說明，修正道具名稱及接句。需使用 Bcan 0.1.3a 修訂 239 或更新版。"
 }

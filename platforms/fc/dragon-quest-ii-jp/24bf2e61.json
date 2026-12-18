@@ -3,46 +3,46 @@
   "platform": "fc",
   "title": "勇者鬥惡龍 II",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 239,
   "rom": "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d",
   "roms": [
     "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d"
   ],
-  "version": "68a3591c52cd0c40",
+  "version": "303dbf301824bb62",
   "languages": [
     "hk",
     "jp",
     "tw"
   ],
-  "records": 784,
-  "segments": 1041,
-  "tag": "pack-dragon-quest-ii-jp-24bf2e61-68a3591c52cd0c40",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-ii-jp-24bf2e61-68a3591c52cd0c40/dragon-quest-ii-jp-24bf2e61-68a3591c52cd0c40.zip",
-  "bytes": 271210,
-  "sha256": "74bd7527b34c9214389b6cff9e250d96980d209ada66869626074d111e78cf69",
+  "records": 800,
+  "segments": 1057,
+  "tag": "pack-dragon-quest-ii-jp-24bf2e61-303dbf301824bb62",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-ii-jp-24bf2e61-303dbf301824bb62/dragon-quest-ii-jp-24bf2e61-303dbf301824bb62.zip",
+  "bytes": 275262,
+  "sha256": "7157d599c88a366439665de251d3a2679bed7d9e5c96216bfa105226810a30a4",
   "files": [
     {
       "name": "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d.hk.txt",
-      "bytes": 32783,
-      "sha256": "8e82d911fb2ec76126d529f8c6c3b16f26eba8cdd9791bf53c392c3c04a797ee"
+      "bytes": 32938,
+      "sha256": "dfa835f268f190bd2537a21837a74368cc16660640dc243398b8aa05a2c1774e"
     },
     {
       "name": "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d.jp.txt",
-      "bytes": 53093,
-      "sha256": "e10f0959a171cbbdf38778bc27c364a9247e730369ccb1d7c78a1416fb4fc794"
+      "bytes": 53397,
+      "sha256": "56f9a0782ad4f00153302485fbcc31f1ca330908de0cd957738af11441595a71"
     },
     {
       "name": "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d.system.bcan",
-      "bytes": 2058965,
-      "sha256": "7c1146d5945b83ca78581a9e84767f61290f82e447a2872967291900c25d50f1"
+      "bytes": 2082415,
+      "sha256": "4a2371e344bf85b0b88982baa803701e66ee4e3821ac62aea0b55c175ec68971"
     },
     {
       "name": "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d.tw.txt",
-      "bytes": 33191,
-      "sha256": "937ecb444eb657f13c30b8621aa6831b868dfa072fb6a93559e4ddde9acc14f1"
+      "bytes": 33307,
+      "sha256": "109a18a5c66bcbe89cd3148909e701f5fd4ab0e764f411f38338b7ea518eb85f"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。",
+  "notes": "補齊占卜方向、紋章與戰鬥敵名，整理對話斷句及留白。需使用 Bcan 0.1.3a 修訂 239 或更新版。",
   "famicom": [
     {
       "rom": "24bf2e619f9561ffbc608ddfd0896f8536000254d291aaf5a156fe5969abac6d",

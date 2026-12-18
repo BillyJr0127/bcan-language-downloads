@@ -3,44 +3,44 @@
   "platform": "sfc",
   "title": "勇者鬥惡龍 V",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 239,
   "rom": "9f9e7b578137a515589d832885dc7d8211feec6888e83550886ff09ada8f448b",
   "roms": [
     "9f9e7b578137a515589d832885dc7d8211feec6888e83550886ff09ada8f448b"
   ],
-  "version": "d692bc67646009c7",
+  "version": "4284132444a7f1f5",
   "languages": [
     "hk",
     "jp",
     "tw"
   ],
-  "records": 4651,
-  "segments": 8436,
-  "tag": "pack-dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7/dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7.zip",
-  "bytes": 2630101,
-  "sha256": "0b48ebe11de7830a7d83e763eac004b10bf8fd4d25eb5d2a649214fffed92338",
+  "records": 4664,
+  "segments": 8449,
+  "tag": "pack-dragon-quest-v-jp-sfc-9f9e7b57-4284132444a7f1f5",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-4284132444a7f1f5/dragon-quest-v-jp-sfc-9f9e7b57-4284132444a7f1f5.zip",
+  "bytes": 2634708,
+  "sha256": "8cc9141e8caf07468a5e55a9e46d462cc2dae3e214d2dda9d43a7913d5586caf",
   "files": [
     {
       "name": "dragon-quest-v-jp-sfc.hk.txt",
-      "bytes": 317570,
-      "sha256": "a4355950df6053f760cd89298f019fe80e557c284eedd5656fd09d65aa581718"
+      "bytes": 318795,
+      "sha256": "a7396d9d98a44c8258c1b01dc8ee2c4f890ed55aa7ecbd3d56d3b30b37eb388f"
     },
     {
       "name": "dragon-quest-v-jp-sfc.jp.txt",
-      "bytes": 468308,
-      "sha256": "a17220c4dc6c0fae95e8061db07ea4a9a89b7fa9ea5ebd3d8f6eee99c0846af9"
+      "bytes": 468579,
+      "sha256": "e6968ea2ce5dcef981ed96715e1a8aa61ce47e80f8a9affe62202b18e9d9e24e"
     },
     {
       "name": "dragon-quest-v-jp-sfc.system.bcan",
-      "bytes": 15929043,
-      "sha256": "288ec1bd9d3ca15832601927a35b1a2626c4f05cfd60639148dd595e12b23a87"
+      "bytes": 15970987,
+      "sha256": "d73b57a141d10888c853f92f2cc5e0035a84051900e60c67edc6434d963d2651"
     },
     {
       "name": "dragon-quest-v-jp-sfc.tw.txt",
-      "bytes": 324184,
-      "sha256": "671863e5b5478f4c111629ab1705938aa9f9a86e5970b1767d862b844b2d4adb"
+      "bytes": 325290,
+      "sha256": "68e7d01f09f8cbba7c6684b86df3c050fb364e1c078fbd9c0afe5b6f19c2107c"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+  "notes": "補上冒險之書、教堂及作戰選項，修正能力欄、商店和戰鬥文字。需使用 Bcan 0.1.3a 修訂 239 或更新版。"
 }

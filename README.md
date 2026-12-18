@@ -2,7 +2,9 @@
 
 本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3a** 或更新版使用。
 
-標有「修訂 238」的語言包需要 **Bcan 0.1.3a 修訂 238** 或更新版。請在「關於」確認修訂號。仍使用先前 0.1.3a 的玩家可下載[上一版相容語言包](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
+請在「關於」確認修訂號。標有「需修訂 239」的語言包需要 **Bcan 0.1.3a 修訂 239** 或更新版。標有「需修訂 238」的語言包仍可使用 **Bcan 0.1.3a 修訂 238**。
+
+舊版玩家可依修訂號下載相容的語言包：[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94)、[修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
 
 開啟自己持有的遊戲，在「翻譯」選單選擇「下載／更新這款遊戲的中文包」，再啟用翻譯。已安裝的語言包可離線使用。
 
@@ -21,7 +23,7 @@
 | 北斗之拳 III | jp, tw | [10e77786](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-hokuto-no-ken-3-jp-10e77786-5e913ab672fbb1e8/hokuto-no-ken-3-jp-10e77786-5e913ab672fbb1e8.zip) | 0.64 MiB |
 | 英雄列傳二代 | jp, tw | [18484669](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-famicom-jump-2-jp-18484669-d0d57ad26836bcf6/famicom-jump-2-jp-18484669-d0d57ad26836bcf6.zip) | 0.85 MiB |
 | 科拿米世界（Konami Wai Wai World） | jp, tw | [24538346](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-konami-wai-wai-world-jp-24538346-80a081817a34f717/konami-wai-wai-world-jp-24538346-80a081817a34f717.zip) | 0.11 MiB |
-| 勇者鬥惡龍 II | hk, jp, tw | [24bf2e61](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-ii-jp-24bf2e61-68a3591c52cd0c40/dragon-quest-ii-jp-24bf2e61-68a3591c52cd0c40.zip) | 0.26 MiB |
+| 勇者鬥惡龍 II（需修訂 239） | hk, jp, tw | [24bf2e61](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-ii-jp-24bf2e61-303dbf301824bb62/dragon-quest-ii-jp-24bf2e61-303dbf301824bb62.zip) | 0.26 MiB |
 | Final Fantasy III（太空戰士三代） | jp, tw | [262a9873](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iii-jp-262a9873-269d15cfb05554bd/final-fantasy-iii-jp-262a9873-269d15cfb05554bd.zip) | 1.02 MiB |
 | 吞食天地二：諸葛孔明傳 | jp, th, tw | [2bc5970f](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tenchi-wo-kurau-2-jp-2bc5970f-a1e0272d855cea40/tenchi-wo-kurau-2-jp-2bc5970f-a1e0272d855cea40.zip) | 2.42 MiB |
 | 大盜五右衛門外傳二代 | jp, tw | [332811fb](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-gaiden-2-jp-332811fb-5bb01fe5dfc332f8/ganbare-goemon-gaiden-2-jp-332811fb-5bb01fe5dfc332f8.zip) | 0.53 MiB |
@@ -66,7 +68,7 @@
 | 超時空之鑰 | jp, tw | [0938ff33](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220/chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220.zip) | 1.61 MiB |
 | 神龍奇兵（Bahamut Lagoon） | jp, tw | [093ad75b](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a/bahamut-lagoon-jp-sfc-093ad75b-3a7bf6de810ed18a.zip) | 1.4 MiB |
 | SD 鋼彈 GX | jp, tw | [0cfea1ce](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef/sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef.zip) | 0.21 MiB |
-| 勇者鬥惡龍 VI | jp, tw | [190293fe](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-3575a16e30e8880b/dragon-quest-vi-jp-sfc-190293fe-3575a16e30e8880b.zip) | 3.35 MiB |
+| 勇者鬥惡龍 VI（需修訂 239） | jp, tw | [190293fe](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d/dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d.zip) | 3.35 MiB |
 | 七龍珠 Z：超級賽亞人傳說 | jp, tw | [43ac4b87](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113/dbz-super-saiya-densetsu-jp-sfc-43ac4b87-2e995d0a71ded113.zip) | 0.44 MiB |
 | 奪寶威龍 | jp, tw | [683f5755](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-treasure-hunter-g-jp-sfc-683f5755-162737ae3bd8cab2/treasure-hunter-g-jp-sfc-683f5755-162737ae3bd8cab2.zip) | 0.98 MiB |
 | 大盜五右衛門四代（超任） | jp, tw | [6f0c79c2](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315/ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315.zip) | 0.25 MiB |
@@ -80,7 +82,7 @@
 | 劍勇傳說 YAIBA | jp, tw, us, vi | [8511950f](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-kenyuu-densetsu-yaiba-jp-sfc-8511950f-87943c16728620a3/kenyuu-densetsu-yaiba-jp-sfc-8511950f-87943c16728620a3.zip) | 0.36 MiB |
 | 天外魔境 ZERO | jp, tw | [8620203d](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-far-east-of-eden-zero-jp-sfc-8620203d-fc94bc1a756e74b8/far-east-of-eden-zero-jp-sfc-8620203d-fc94bc1a756e74b8.zip) | 2.46 MiB |
 | 七龍珠 Z：超級賽亞人傳說 | jp, tw | [962aa7a0](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dbz-super-saiya-densetsu-jp-sfc-962aa7a0-45d5b26492230179/dbz-super-saiya-densetsu-jp-sfc-962aa7a0-45d5b26492230179.zip) | 0.43 MiB |
-| 勇者鬥惡龍 V | hk, jp, tw | [9f9e7b57](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7/dragon-quest-v-jp-sfc-9f9e7b57-d692bc67646009c7.zip) | 2.51 MiB |
+| 勇者鬥惡龍 V（需修訂 239） | hk, jp, tw | [9f9e7b57](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-v-jp-sfc-9f9e7b57-4284132444a7f1f5/dragon-quest-v-jp-sfc-9f9e7b57-4284132444a7f1f5.zip) | 2.51 MiB |
 | 聖劍傳說 3 | jp, tw | [ae5055bb](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce/seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce.zip) | 1.98 MiB |
 | 大貝獸物語 2 | jp, tw | [b8f31f32](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3/daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3.zip) | 2.1 MiB |
 | 大盜五右衛門三代（超任） | jp, tw | [beb7ee59](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-3-jp-sfc-beb7ee59-168736659dc1616c/ganbare-goemon-3-jp-sfc-beb7ee59-168736659dc1616c.zip) | 0.45 MiB |
