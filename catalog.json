@@ -2718,40 +2718,40 @@
       "platform": "sfc",
       "title": "太空戰士 V",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 242,
       "rom": "c6858d5c02894a6cc71f4dd452c7f288b319d1952ca56fdb185b4bf5e26244a2",
       "roms": [
         "c6858d5c02894a6cc71f4dd452c7f288b319d1952ca56fdb185b4bf5e26244a2"
       ],
-      "version": "d05fd3915407caf7",
+      "version": "0cee8d1711a4b901",
       "languages": [
         "jp",
         "tw"
       ],
-      "records": 4181,
-      "segments": 5225,
-      "tag": "pack-final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7/final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7.zip",
-      "bytes": 1026875,
-      "sha256": "91b828ec6f33ada5719965dfd5dc427dd03fc18bbc1fabd2abcc1eb33dbdc3a4",
+      "records": 4193,
+      "segments": 5237,
+      "tag": "pack-final-fantasy-v-jp-sfc-c6858d5c-0cee8d1711a4b901",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-v-jp-sfc-c6858d5c-0cee8d1711a4b901/final-fantasy-v-jp-sfc-c6858d5c-0cee8d1711a4b901.zip",
+      "bytes": 1028851,
+      "sha256": "21acd579f1794faf6ead3c9006fc3ccfb3c9f8904072c5f8f81f9e85d97f3bc1",
       "files": [
         {
           "name": "final-fantasy-v-jp-sfc.jp.txt",
-          "bytes": 255945,
-          "sha256": "109e3c018d92ba2c8ffe7be0c00a7089b4f8da3b4ce1a91c463e15cab06c190b"
+          "bytes": 256149,
+          "sha256": "efac49b1cfa69213e30cf1c6e2229302cbae8dffb6bd5b3dc08c0c3b1ed0f845"
         },
         {
           "name": "final-fantasy-v-jp-sfc.system.bcan",
-          "bytes": 6681828,
-          "sha256": "4c06b834d9d194f8e96cbed4b4c8eacc97ef4033edef130f01c07d0856172403"
+          "bytes": 6699298,
+          "sha256": "56dd518c9b719774b14ed5358c001e881bfca9d8f359d906ec0eadf531236526"
         },
         {
           "name": "final-fantasy-v-jp-sfc.tw.txt",
-          "bytes": 183986,
-          "sha256": "870254d45bbae8d3244f6f714a49d530ce393a69767e18acc579d049f05adf30"
+          "bytes": 184256,
+          "sha256": "41f6e5a573323c4639da8df002fa5d466225ab26fb313c70d180c98749796ede"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "修正道具捲動、角色姓名、商店與旅館選單、劇情選項、戰鬥提示及片尾角色卡。需使用 Bcan 0.1.3a 修訂 242 或更新版。"
     },
     {
       "game_id": "dragon-ball-z-iii-ressen-jinzou-ningen-jp",

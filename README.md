@@ -2,9 +2,9 @@
 
 本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3a** 或更新版使用。
 
-《Final Fantasy IV》新版語言包需要 **Bcan 0.1.3a 修訂 241** 或更新版。兩個版本的《神龍奇兵》都需要 **Bcan 0.1.3a 修訂 240** 或更新版。請在「關於」確認修訂號。
+《太空戰士 V》新版語言包需要 **Bcan 0.1.3a 修訂 242** 或更新版。《Final Fantasy IV》需要修訂 241，兩個版本的《神龍奇兵》需要修訂 240。請在「關於」確認修訂號。
 
-舊版玩家可按修訂號取得相容語言包。請選擇 [修訂 240](https://github.com/BillyJr0127/bcan-language-downloads/tree/55978f6b7c1519bf042e1365286e36a7a101036e)、[修訂 239](https://github.com/BillyJr0127/bcan-language-downloads/tree/4f70d393c218677c5d77e1ae1a8b52810f6bac0e)、[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94) 或 [修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
+舊版玩家可按修訂號取得相容語言包。請選擇 [修訂 241](https://github.com/BillyJr0127/bcan-language-downloads/tree/53f88c7fafa04dd4f64c28c33d2ce6464ddb5d5d)、[修訂 240](https://github.com/BillyJr0127/bcan-language-downloads/tree/55978f6b7c1519bf042e1365286e36a7a101036e)、[修訂 239](https://github.com/BillyJr0127/bcan-language-downloads/tree/4f70d393c218677c5d77e1ae1a8b52810f6bac0e)、[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94) 或 [修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
 
 開啟自己持有的遊戲，在「翻譯」選單選擇「下載／更新這款遊戲的中文包」，再啟用翻譯。已安裝的語言包可離線使用。
 
@@ -86,7 +86,7 @@
 | 聖劍傳說 3 | jp, tw | [ae5055bb](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce/seiken-densetsu-3-jp-sfc-ae5055bb-8faef151b2dd3cce.zip) | 1.98 MiB |
 | 大貝獸物語 2 | jp, tw | [b8f31f32](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3/daikaijuu-monogatari-ii-jp-sfc-b8f31f32-935e2792285fc6e3.zip) | 2.1 MiB |
 | 大盜五右衛門三代（超任） | jp, tw | [beb7ee59](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-3-jp-sfc-beb7ee59-168736659dc1616c/ganbare-goemon-3-jp-sfc-beb7ee59-168736659dc1616c.zip) | 0.45 MiB |
-| 太空戰士 V | jp, tw | [c6858d5c](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7/final-fantasy-v-jp-sfc-c6858d5c-d05fd3915407caf7.zip) | 0.98 MiB |
+| 太空戰士 V（需修訂 242） | jp, tw | [c6858d5c](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-v-jp-sfc-c6858d5c-0cee8d1711a4b901/final-fantasy-v-jp-sfc-c6858d5c-0cee8d1711a4b901.zip) | 0.98 MiB |
 | 勇者鬥惡龍 III | jp, tw | [dcf8fde5](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-iii-jp-sfc-dcf8fde5-5ac6c1671e98fff2/dragon-quest-iii-jp-sfc-dcf8fde5-5ac6c1671e98fff2.zip) | 1.76 MiB |
 | 大盜五右衛門二代（超任） | jp, tw | [e4bd9812](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-2-jp-sfc-e4bd9812-f500e52b437f4726/ganbare-goemon-2-jp-sfc-e4bd9812-f500e52b437f4726.zip) | 0.3 MiB |
 | 星海遊俠 | jp, tw | [efae37be](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-star-ocean-jp-sfc-efae37be-31d641db071c5006/star-ocean-jp-sfc-efae37be-31d641db071c5006.zip) | 1.76 MiB |
