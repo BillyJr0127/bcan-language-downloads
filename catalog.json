@@ -1558,40 +1558,40 @@
       "platform": "sfc",
       "title": "Final Fantasy IV（太空戰士四代）",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 241,
       "rom": "74aa3a26b66f34819fbbdcdb2475cf9161cc2590fb1ec89fb24940ef10e44332",
       "roms": [
         "74aa3a26b66f34819fbbdcdb2475cf9161cc2590fb1ec89fb24940ef10e44332"
       ],
-      "version": "ff89509f96d49e7d",
+      "version": "abcf97617e2c9aef",
       "languages": [
         "jp",
         "tw"
       ],
-      "records": 3614,
-      "segments": 7342,
-      "tag": "pack-final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d/final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d.zip",
-      "bytes": 1003282,
-      "sha256": "4f16a689988dcbf310cb687d7eafab71a2d24ac60773e50931b6377058e55686",
+      "records": 3618,
+      "segments": 7346,
+      "tag": "pack-final-fantasy-iv-jp-sfc-74aa3a26-abcf97617e2c9aef",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-abcf97617e2c9aef/final-fantasy-iv-jp-sfc-74aa3a26-abcf97617e2c9aef.zip",
+      "bytes": 1005464,
+      "sha256": "54f5e560c13c0f5ed64e8bc22abf1857ae4c6d8b3ca940f212a0a116ded9f346",
       "files": [
         {
           "name": "final-fantasy-iv-jp-sfc.jp.txt",
-          "bytes": 246669,
-          "sha256": "e2497af1e70d11e7b431249d05ae6deff3638969a9d61a7bdee7d7fb1322752c"
+          "bytes": 246737,
+          "sha256": "122f865cd80917eea0547ae92d70ed02e7b2682878afad85696156a1a46797e2"
         },
         {
           "name": "final-fantasy-iv-jp-sfc.system.bcan",
-          "bytes": 6876403,
-          "sha256": "fbae8d2fe21ad77e1137039d1c9effc7dd3b2261cfa18c7930469fdb8101f2c3"
+          "bytes": 6885715,
+          "sha256": "4c6e611422cd48cf48235ac9a4cb8c99da84f941b608949d4c91084b069a126e"
         },
         {
           "name": "final-fantasy-iv-jp-sfc.tw.txt",
-          "bytes": 174767,
-          "sha256": "a71da04a1aecdc64d4d1ce8b9610271633f0cc192bfdb59d0eadcb62521284b2"
+          "bytes": 174772,
+          "sha256": "03a8c619fb5fa44c98851a16409897f41278f6d5897e346b7e755391cdfc2d4e"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "修正預設姓名、選單字面、對話分頁、劇情交付清單、戰鬥指令與片尾字卡。需使用 Bcan 0.1.3a 修訂 241 或更新版。"
     },
     {
       "game_id": "tales-of-phantasia-jp-sfc",

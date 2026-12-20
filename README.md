@@ -2,9 +2,9 @@
 
 本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3a** 或更新版使用。
 
-請在「關於」確認修訂號。表內標示各包需要的最低修訂號。兩個版本的《神龍奇兵》都需要 **Bcan 0.1.3a 修訂 240** 或更新版。
+《Final Fantasy IV》新版語言包需要 **Bcan 0.1.3a 修訂 241** 或更新版。兩個版本的《神龍奇兵》都需要 **Bcan 0.1.3a 修訂 240** 或更新版。請在「關於」確認修訂號。
 
-舊版玩家可依目前的修訂號下載相容語言包。選擇 [修訂 239](https://github.com/BillyJr0127/bcan-language-downloads/tree/4f70d393c218677c5d77e1ae1a8b52810f6bac0e)、[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94) 或 [修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
+舊版玩家可按修訂號取得相容語言包。請選擇 [修訂 240](https://github.com/BillyJr0127/bcan-language-downloads/tree/55978f6b7c1519bf042e1365286e36a7a101036e)、[修訂 239](https://github.com/BillyJr0127/bcan-language-downloads/tree/4f70d393c218677c5d77e1ae1a8b52810f6bac0e)、[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94) 或 [修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
 
 開啟自己持有的遊戲，在「翻譯」選單選擇「下載／更新這款遊戲的中文包」，再啟用翻譯。已安裝的語言包可離線使用。
 
@@ -74,7 +74,7 @@
 | 大盜五右衛門四代（超任） | jp, tw | [6f0c79c2](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315/ganbare-goemon-4-jp-sfc-6f0c79c2-2bf2d50d21080315.zip) | 0.25 MiB |
 | 大盜五右衛門：雪姬救出繪卷（超任） | jp, tw | [704480af](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-ganbare-goemon-yuki-hime-jp-sfc-704480af-9ff9937844bd22cc/ganbare-goemon-yuki-hime-jp-sfc-704480af-9ff9937844bd22cc.zip) | 0.18 MiB |
 | Final Fantasy VI（太空戰士六代） | jp, tw | [71873335](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a/final-fantasy-vi-jp-sfc-71873335-3dab6f49c999c90a.zip) | 1.56 MiB |
-| Final Fantasy IV（太空戰士四代） | jp, tw | [74aa3a26](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d/final-fantasy-iv-jp-sfc-74aa3a26-ff89509f96d49e7d.zip) | 0.96 MiB |
+| Final Fantasy IV（太空戰士四代）（需修訂 241） | jp, tw | [74aa3a26](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-final-fantasy-iv-jp-sfc-74aa3a26-abcf97617e2c9aef/final-fantasy-iv-jp-sfc-74aa3a26-abcf97617e2c9aef.zip) | 0.96 MiB |
 | 時空幻境 | jp, tw | [77b2d545](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72/tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72.zip) | 2.03 MiB |
 | 神龍奇兵（需修訂 240） | jp, tw | [7c8da2f7](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299/bahamut-lagoon-jp-sfc-7c8da2f7-3afd190c15ff0299.zip) | 1.4 MiB |
 | 聖劍傳說二代 | jp, tw | [7fd1747e](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-seiken-densetsu-2-jp-sfc-7fd1747e-141aa4d963a9eeb0/seiken-densetsu-2-jp-sfc-7fd1747e-141aa4d963a9eeb0.zip) | 0.53 MiB |
