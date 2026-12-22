@@ -3,22 +3,22 @@
   "platform": "sfc",
   "title": "時空幻境",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 243,
   "rom": "77b2d5450ce3c87185f913c2584673530c13dfbe8cc433b1e9fe5e9a653bf7d5",
   "roms": [
     "77b2d5450ce3c87185f913c2584673530c13dfbe8cc433b1e9fe5e9a653bf7d5"
   ],
-  "version": "28239fd242790d72",
+  "version": "f4945eb3d371f427",
   "languages": [
     "jp",
     "tw"
   ],
   "records": 4818,
   "segments": 9198,
-  "tag": "pack-tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72/tales-of-phantasia-jp-sfc-77b2d545-28239fd242790d72.zip",
-  "bytes": 2132450,
-  "sha256": "93072f3083a5af20817185796adfbe52580bbbce8dc979714fceb120e82c4178",
+  "tag": "pack-tales-of-phantasia-jp-sfc-77b2d545-f4945eb3d371f427",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tales-of-phantasia-jp-sfc-77b2d545-f4945eb3d371f427/tales-of-phantasia-jp-sfc-77b2d545-f4945eb3d371f427.zip",
+  "bytes": 2132454,
+  "sha256": "929ec0de902dcdde846455cbbe84985dd539c103b6fda3a3209d1585710c0474",
   "files": [
     {
       "name": "tales-of-phantasia-jp-sfc.jp.txt",
@@ -28,13 +28,13 @@
     {
       "name": "tales-of-phantasia-jp-sfc.system.bcan",
       "bytes": 10945639,
-      "sha256": "500ce3a60b9e3bbd02f06c8c5f2b2545d6c91fa05dc18d3935c97a43da2c8d64"
+      "sha256": "8696f33e30060d1abdff14638a11cc538e4f59a875ad1ce64c24378fe84227bc"
     },
     {
       "name": "tales-of-phantasia-jp-sfc.tw.txt",
       "bytes": 306163,
-      "sha256": "38e796cbf60028431a2967d7dcc1f8ba9898652931c55629aa3f42176832d4a5"
+      "sha256": "8ad28d954cb4a81f3965173974909da22cefaf724ea6a9a4c45a227ea1a0ef44"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+  "notes": "修正乘船報價與銅藏的譯名，改善道具、戰鬥和部分劇情的文字顯示。請搭配 Bcan 0.1.3b 修訂 243 或更新版。"
 }
