@@ -1,8 +1,10 @@
 # Bcan 語言包下載
 
-本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3a** 或更新版使用。
+本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3b** 或更新版使用。
 
-《太空戰士 V》新版語言包需要 **Bcan 0.1.3a 修訂 242** 或更新版。《Final Fantasy IV》需要修訂 241，兩個版本的《神龍奇兵》需要修訂 240。請在「關於」確認修訂號。
+表內標示各包需要的最低修訂號。標示「需修訂 243」的語言包請搭配 **Bcan 0.1.3b 修訂 243** 或更新版。在「關於」可以查看版本及修訂號。
+
+使用 Bcan 0.1.3a 修訂 242 的玩家可從[修訂 242 清單](https://github.com/BillyJr0127/bcan-language-downloads/tree/3cae88c1dd60d3013359a23cf8ff18bfd6e0b4ab)下載相容語言包。
 
 舊版玩家可按修訂號取得相容語言包。請選擇 [修訂 241](https://github.com/BillyJr0127/bcan-language-downloads/tree/53f88c7fafa04dd4f64c28c33d2ce6464ddb5d5d)、[修訂 240](https://github.com/BillyJr0127/bcan-language-downloads/tree/55978f6b7c1519bf042e1365286e36a7a101036e)、[修訂 239](https://github.com/BillyJr0127/bcan-language-downloads/tree/4f70d393c218677c5d77e1ae1a8b52810f6bac0e)、[修訂 238](https://github.com/BillyJr0127/bcan-language-downloads/tree/30832788ceeab7b7db2cc2ef81bcc403cb7bff94) 或 [修訂 237](https://github.com/BillyJr0127/bcan-language-downloads/tree/87236ddef9e1d2ffd39e254d409643dfa007327c)。
 
@@ -127,5 +129,5 @@
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
 | 天外魔境 ZIRIA（一代） | jp, tw | [b8720d0e](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877/tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877.zip) | 1.54 MiB |
-| 天外魔境 II：卍丸 | jp, tw | [e5fbb337](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ii-manji-maru-jp-pcecd-e5fbb337-2d38efc9ff6076d5/tengai-makyou-ii-manji-maru-jp-pcecd-e5fbb337-2d38efc9ff6076d5.zip) | 5.7 MiB |
+| 天外魔境 II：卍丸（需修訂 243） | jp, tw | [e5fbb337](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ii-manji-maru-jp-pcecd-e5fbb337-85c40b9a54506e5a/tengai-makyou-ii-manji-maru-jp-pcecd-e5fbb337-85c40b9a54506e5a.zip) | 6.69 MiB |
 
