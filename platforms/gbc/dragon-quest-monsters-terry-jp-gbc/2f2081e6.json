@@ -8,33 +8,33 @@
   "roms": [
     "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b"
   ],
-  "version": "03035ffd6a98ded5",
+  "version": "63645090252d39ad",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 9576,
-  "segments": 4116,
-  "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5/dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5.zip",
-  "bytes": 2083743,
-  "sha256": "7aa15220964df380760074e4719d1e58b8c0a4728cb6ea80c1448de294379900",
+  "records": 18309,
+  "segments": 7928,
+  "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-63645090252d39ad",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-63645090252d39ad/dragon-quest-monsters-terry-jp-gbc-2f2081e6-63645090252d39ad.zip",
+  "bytes": 3556225,
+  "sha256": "ff81f14d282e9eb47f9c734aa4b68873d707fb7c7492686eb6468f3b5c3f062f",
   "files": [
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.jp.txt",
-      "bytes": 479213,
-      "sha256": "6951d941262df718510b6f1b8eaa1d7f95296a844de85a89e2f791969ca5d875"
+      "bytes": 876901,
+      "sha256": "afa6643273cfd39a3db02cf386aa6f666761d0e28d3c027ff6a5e4ddc3391caa"
     },
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.system.bcan",
-      "bytes": 16227623,
-      "sha256": "1f8697d5037655d1d20911eeee71c69cfdc73bcaf27c92c6b3edf44acd74894b"
+      "bytes": 28601541,
+      "sha256": "040000bcb6eaab0cad326ecb4447ab6ba07d526e5b8b7db86267e90d5e334d83"
     },
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.tw.txt",
-      "bytes": 154220,
-      "sha256": "62d82b2e6e989ae94262201dd6d5460b569abd452276f920958ed5fe254c7be7"
+      "bytes": 278411,
+      "sha256": "ea68bc2f97605842aee54e99b810d123b2298386fd3f3654e999a1f330c67d51"
     }
   ],
-  "notes": "改善預設姓名、怪物資料與對話斷句。請搭配 Bcan 0.1.3c 修訂 244 或更新版。"
+  "notes": "請使用支援鍵盤方向鍵加 B、A 輸入萬用密碼的最新版 Bcan 0.1.3c 或更新版。早期 0.1.3c 同為修訂 244，請先更新主程式。這次補齊對話、圖鑑與戰鬥文字，改善戰鬥選單和斷句。"
 }
