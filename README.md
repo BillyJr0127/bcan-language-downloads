@@ -97,9 +97,25 @@
 
 ## Game Boy Color
 
+**《勇者鬥惡龍怪獸仙境》日版**　[新版中文包與更新說明](https://github.com/BillyJr0127/bcan-language-downloads/releases/tag/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-63645090252d39ad)
+
+新版補上 2,118 筆文字，包含怪獸圖鑑、對話和戰鬥訊息。請使用支援新版戰鬥選單的 Bcan 0.1.3c 或更新版。兩版都顯示修訂 244，更新後的標準版 `Bcan.exe` 的 SHA-256 開頭為 `12f19091`。早期 0.1.3c 請使用下表的相容包。為保留早版相容性，模擬器內的下載功能目前提供早期相容包。
+
+<details>
+<summary>新版中文包安裝步驟</summary>
+
+1. 關閉 Bcan。在 `Bcan.exe` 旁找到或建立 `localization-projects`，本作的資料夾名稱如下。
+
+   `2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b`
+2. 若已有同名資料夾，先將它整個移到 `localization-projects` 外備份，再於原位置建立同名資料夾。保留 `save` 和設定。
+3. 將新版 ZIP 內的 `.system.bcan`、`.tw.txt`、`.jp.txt` 三個檔案直接解壓到本作資料夾，請勿多套一層。
+4. 開啟日版遊戲，從「翻譯」啟動翻譯並選用「台灣繁體中文」。已手動安裝新版的玩家，請先略過本作的舊包下載提示。
+
+</details>
+
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
-| 勇者鬥惡龍怪獸仙境：泰瑞仙境（需修訂 244） | jp, tw | [2f2081e6](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5/dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5.zip) | 1.99 MiB |
+| 勇者鬥惡龍怪獸仙境：泰瑞仙境（日版） | jp, tw | [新版手動下載](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-63645090252d39ad/dragon-quest-monsters-terry-jp-gbc-2f2081e6-63645090252d39ad.zip) · [早期相容包](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5/dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5.zip) | 3.39 MiB · 1.99 MiB |
 
 ## SEGA Game Gear
 
