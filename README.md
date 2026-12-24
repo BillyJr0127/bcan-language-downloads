@@ -1,8 +1,10 @@
 # Bcan 語言包下載
 
-本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3b** 或更新版使用。
+本頁收錄 73 款遊戲、75 個版本包。新版語言包請搭配 **Bcan 0.1.3c** 或更新版使用。
 
-表內標示各包需要的最低修訂號。標示「需修訂 243」的語言包請搭配 **Bcan 0.1.3b 修訂 243** 或更新版。在「關於」可以查看版本及修訂號。
+標示「需修訂 244」的語言包請搭配 **Bcan 0.1.3c 修訂 244** 或更新版。在「關於」可查看修訂號。
+
+使用 Bcan 0.1.3b 修訂 243 的玩家可從[修訂 243 清單](https://github.com/BillyJr0127/bcan-language-downloads/tree/6723d64a91c3285cc08d2b255554358e419ec336)取得相容的語言包。
 
 使用 Bcan 0.1.3a 修訂 242 的玩家可從[修訂 242 清單](https://github.com/BillyJr0127/bcan-language-downloads/tree/3cae88c1dd60d3013359a23cf8ff18bfd6e0b4ab)下載相容語言包。
 
@@ -67,7 +69,7 @@
 
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
-| 超時空之鑰 | jp, tw | [0938ff33](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220/chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220.zip) | 1.61 MiB |
+| 超時空之鑰（需修訂 244） | jp, tw | [0938ff33](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-4451115424a71144/chrono-trigger-jp-sfc-0938ff33-4451115424a71144.zip) | 1.61 MiB |
 | 神龍奇兵（Bahamut Lagoon）（需修訂 240） | jp, tw | [093ad75b](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6/bahamut-lagoon-jp-sfc-093ad75b-0ad791efa9e520a6.zip) | 1.4 MiB |
 | SD 鋼彈 GX | jp, tw | [0cfea1ce](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef/sd-gundam-gx-jp-sfc-0cfea1ce-96d7fb313f1d79ef.zip) | 0.21 MiB |
 | 勇者鬥惡龍 VI（需修訂 239） | jp, tw | [190293fe](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d/dragon-quest-vi-jp-sfc-190293fe-e3fd1bb052bfb61d.zip) | 3.35 MiB |
@@ -97,7 +99,7 @@
 
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
-| 勇者鬥惡龍怪獸仙境：泰瑞仙境 | jp, tw | [2f2081e6](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224/dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224.zip) | 1.97 MiB |
+| 勇者鬥惡龍怪獸仙境：泰瑞仙境（需修訂 244） | jp, tw | [2f2081e6](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5/dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5.zip) | 1.99 MiB |
 
 ## SEGA Game Gear
 
@@ -128,6 +130,6 @@
 
 | 遊戲 | 語言 | 版本包 | 下載大小 |
 | --- | --- | --- | --- |
-| 天外魔境 ZIRIA（一代） | jp, tw | [b8720d0e](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877/tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877.zip) | 1.54 MiB |
+| 天外魔境 ZIRIA（一代）（需修訂 244） | jp, tw | [b8720d0e](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a/tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a.zip) | 1.93 MiB |
 | 天外魔境 II：卍丸（需修訂 243） | jp, tw | [e5fbb337](https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ii-manji-maru-jp-pcecd-e5fbb337-85c40b9a54506e5a/tengai-makyou-ii-manji-maru-jp-pcecd-e5fbb337-85c40b9a54506e5a.zip) | 6.69 MiB |
 

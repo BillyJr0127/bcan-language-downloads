@@ -3,38 +3,38 @@
   "platform": "gbc",
   "title": "勇者鬥惡龍怪獸仙境：泰瑞仙境",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 244,
   "rom": "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b",
   "roms": [
     "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b"
   ],
-  "version": "cb20b2892955b224",
+  "version": "03035ffd6a98ded5",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 9463,
-  "segments": 4003,
-  "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224/dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224.zip",
-  "bytes": 2070299,
-  "sha256": "1dcde4eaeddea5a3a089b408c26939b15c5dcc048034b309723bd82a60eb7dc6",
+  "records": 9576,
+  "segments": 4116,
+  "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5/dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5.zip",
+  "bytes": 2083743,
+  "sha256": "7aa15220964df380760074e4719d1e58b8c0a4728cb6ea80c1448de294379900",
   "files": [
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.jp.txt",
-      "bytes": 478005,
-      "sha256": "45a0658b04d1f6a60a59851721011ab63db55f0da610eb1c585e832291b7d64a"
+      "bytes": 479213,
+      "sha256": "6951d941262df718510b6f1b8eaa1d7f95296a844de85a89e2f791969ca5d875"
     },
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.system.bcan",
-      "bytes": 16052242,
-      "sha256": "083454dcc1e80a594473bea4efacf438d0be4402f2a1a2cda624de3c51fe37b8"
+      "bytes": 16227623,
+      "sha256": "1f8697d5037655d1d20911eeee71c69cfdc73bcaf27c92c6b3edf44acd74894b"
     },
     {
       "name": "dragon-quest-monsters-terry-jp-gbc.tw.txt",
-      "bytes": 153492,
-      "sha256": "c1ca21361efa8532daf3ea23cde76bdd9878d1547b28d153d66b82e6c1715bc0"
+      "bytes": 154220,
+      "sha256": "62d82b2e6e989ae94262201dd6d5460b569abd452276f920958ed5fe254c7be7"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+  "notes": "改善預設姓名、怪物資料與對話斷句。請搭配 Bcan 0.1.3c 修訂 244 或更新版。"
 }

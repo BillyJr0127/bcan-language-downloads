@@ -112,22 +112,22 @@
       "platform": "sfc",
       "title": "超時空之鑰",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 244,
       "rom": "0938ff33f5bab359e383bb5499f4fcc2a488fe49747026db355c2d3d5c7c2fdb",
       "roms": [
         "0938ff33f5bab359e383bb5499f4fcc2a488fe49747026db355c2d3d5c7c2fdb"
       ],
-      "version": "6612a7c025a82220",
+      "version": "4451115424a71144",
       "languages": [
         "jp",
         "tw"
       ],
       "records": 5909,
       "segments": 8120,
-      "tag": "pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220/chrono-trigger-jp-sfc-0938ff33-6612a7c025a82220.zip",
-      "bytes": 1691211,
-      "sha256": "c2db84290fe0e2daadf15ac74feececde2ca1f61cd6bfd41ea09308cd0412bc2",
+      "tag": "pack-chrono-trigger-jp-sfc-0938ff33-4451115424a71144",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-chrono-trigger-jp-sfc-0938ff33-4451115424a71144/chrono-trigger-jp-sfc-0938ff33-4451115424a71144.zip",
+      "bytes": 1691578,
+      "sha256": "1a1aaac5f10516ea00c2c40d935e28ea0e30dffa07b02ca8edd86b2700f39a8f",
       "files": [
         {
           "name": "chrono-trigger-jp-sfc.jp.txt",
@@ -136,16 +136,16 @@
         },
         {
           "name": "chrono-trigger-jp-sfc.system.bcan",
-          "bytes": 10140691,
-          "sha256": "c845d6d7e787cea091d333f7fcd1bffe0b165f9ef8955e6c41aa7b21e4493509"
+          "bytes": 10140827,
+          "sha256": "1327c75bd59b6c91ee3a48bcb0ed94e6d777e29f35cb15f33a88283afee6e736"
         },
         {
           "name": "chrono-trigger-jp-sfc.tw.txt",
-          "bytes": 285461,
-          "sha256": "b1abe5f821a15cfd8409f2d201ffacc73dbf93fc2cdbc9e71d47337936d34219"
+          "bytes": 285529,
+          "sha256": "2fc3d235f763ecb965799809f568f0618814a8855497dc64ba5fdb51d88f37dc"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "調整戰鬥指令、道具說明、取名與存檔選單的文字，保留玩家自訂名。請搭配 Bcan 0.1.3c 修訂 244 或更新版。"
     },
     {
       "game_id": "bahamut-lagoon-jp-sfc",
@@ -696,40 +696,40 @@
       "platform": "gbc",
       "title": "勇者鬥惡龍怪獸仙境：泰瑞仙境",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 244,
       "rom": "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b",
       "roms": [
         "2f2081e6907ae0ac5d171ceb977b5367fc6c5842b0eb73528733a7fa1e42d55b"
       ],
-      "version": "cb20b2892955b224",
+      "version": "03035ffd6a98ded5",
       "languages": [
         "jp",
         "tw"
       ],
-      "records": 9463,
-      "segments": 4003,
-      "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224/dragon-quest-monsters-terry-jp-gbc-2f2081e6-cb20b2892955b224.zip",
-      "bytes": 2070299,
-      "sha256": "1dcde4eaeddea5a3a089b408c26939b15c5dcc048034b309723bd82a60eb7dc6",
+      "records": 9576,
+      "segments": 4116,
+      "tag": "pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5/dragon-quest-monsters-terry-jp-gbc-2f2081e6-03035ffd6a98ded5.zip",
+      "bytes": 2083743,
+      "sha256": "7aa15220964df380760074e4719d1e58b8c0a4728cb6ea80c1448de294379900",
       "files": [
         {
           "name": "dragon-quest-monsters-terry-jp-gbc.jp.txt",
-          "bytes": 478005,
-          "sha256": "45a0658b04d1f6a60a59851721011ab63db55f0da610eb1c585e832291b7d64a"
+          "bytes": 479213,
+          "sha256": "6951d941262df718510b6f1b8eaa1d7f95296a844de85a89e2f791969ca5d875"
         },
         {
           "name": "dragon-quest-monsters-terry-jp-gbc.system.bcan",
-          "bytes": 16052242,
-          "sha256": "083454dcc1e80a594473bea4efacf438d0be4402f2a1a2cda624de3c51fe37b8"
+          "bytes": 16227623,
+          "sha256": "1f8697d5037655d1d20911eeee71c69cfdc73bcaf27c92c6b3edf44acd74894b"
         },
         {
           "name": "dragon-quest-monsters-terry-jp-gbc.tw.txt",
-          "bytes": 153492,
-          "sha256": "c1ca21361efa8532daf3ea23cde76bdd9878d1547b28d153d66b82e6c1715bc0"
+          "bytes": 154220,
+          "sha256": "62d82b2e6e989ae94262201dd6d5460b569abd452276f920958ed5fe254c7be7"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "改善預設姓名、怪物資料與對話斷句。請搭配 Bcan 0.1.3c 修訂 244 或更新版。"
     },
     {
       "game_id": "ganbare-goemon-gaiden-2-jp",
@@ -2410,40 +2410,40 @@
       "platform": "pcecd",
       "title": "天外魔境 ZIRIA（一代）",
       "status": "available-for-testing",
-      "engine_revision": 237,
+      "engine_revision": 244,
       "rom": "b8720d0e063be2e00390e104207512e6377f9495dc38afa9b53bffcab9c9ade2",
       "roms": [
         "b8720d0e063be2e00390e104207512e6377f9495dc38afa9b53bffcab9c9ade2"
       ],
-      "version": "ff5ac07e2f799877",
+      "version": "ecb2b22893e0b77a",
       "languages": [
         "jp",
         "tw"
       ],
-      "records": 5361,
-      "segments": 6804,
-      "tag": "pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877",
-      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877/tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877.zip",
-      "bytes": 1613186,
-      "sha256": "498eea5b4b2bbb369efc272c85d47aee05a9672eb5f69fb1afdce3c6952b75e5",
+      "records": 5839,
+      "segments": 9341,
+      "tag": "pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a",
+      "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a/tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a.zip",
+      "bytes": 2022742,
+      "sha256": "9ab45114abfd83a69e61f2a49c8bb8b600c18e91349f9324ce8b31c3908d8232",
       "files": [
         {
           "name": "tengai-makyou-ziria-jp-pcecd.jp.txt",
-          "bytes": 452866,
-          "sha256": "44befad4abc0f92458551a51ab899ad3f64241f504118c32321acb61599c778f"
+          "bytes": 546530,
+          "sha256": "2e14d48216fbe732a78cff67c65780b6f22bac3693128c0b04a808bd016c1fee"
         },
         {
           "name": "tengai-makyou-ziria-jp-pcecd.system.bcan",
-          "bytes": 10586408,
-          "sha256": "53d7f6dbdda03b4c7ef8b5443333c111502d48bae6072c9f217da64b98caada0"
+          "bytes": 12464074,
+          "sha256": "aa90d4da19bbf1e882e10581b9747a5abed508b3593ad76d1f3f5c513464e50b"
         },
         {
           "name": "tengai-makyou-ziria-jp-pcecd.tw.txt",
-          "bytes": 293512,
-          "sha256": "416a0d2947f235181d2d6106b39aba6dba0e040726009e8e565062a83778e789"
+          "bytes": 361018,
+          "sha256": "0a9aebaa7376cfd98697fd7384823983692b7c58484023c8edcbdb259352a030"
         }
       ],
-      "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+      "notes": "改善開場字卡的置中與斷句，補齊姓名、選單、戰鬥及對話的文字顯示。請搭配 Bcan 0.1.3c 修訂 244 或更新版。"
     },
     {
       "game_id": "daikaijuu-monogatari-ii-jp-sfc",

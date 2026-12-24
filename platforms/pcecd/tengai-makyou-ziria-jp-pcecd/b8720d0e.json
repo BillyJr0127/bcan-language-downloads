@@ -3,38 +3,38 @@
   "platform": "pcecd",
   "title": "天外魔境 ZIRIA（一代）",
   "status": "available-for-testing",
-  "engine_revision": 237,
+  "engine_revision": 244,
   "rom": "b8720d0e063be2e00390e104207512e6377f9495dc38afa9b53bffcab9c9ade2",
   "roms": [
     "b8720d0e063be2e00390e104207512e6377f9495dc38afa9b53bffcab9c9ade2"
   ],
-  "version": "ff5ac07e2f799877",
+  "version": "ecb2b22893e0b77a",
   "languages": [
     "jp",
     "tw"
   ],
-  "records": 5361,
-  "segments": 6804,
-  "tag": "pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877",
-  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877/tengai-makyou-ziria-jp-pcecd-b8720d0e-ff5ac07e2f799877.zip",
-  "bytes": 1613186,
-  "sha256": "498eea5b4b2bbb369efc272c85d47aee05a9672eb5f69fb1afdce3c6952b75e5",
+  "records": 5839,
+  "segments": 9341,
+  "tag": "pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a",
+  "url": "https://github.com/BillyJr0127/bcan-language-downloads/releases/download/pack-tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a/tengai-makyou-ziria-jp-pcecd-b8720d0e-ecb2b22893e0b77a.zip",
+  "bytes": 2022742,
+  "sha256": "9ab45114abfd83a69e61f2a49c8bb8b600c18e91349f9324ce8b31c3908d8232",
   "files": [
     {
       "name": "tengai-makyou-ziria-jp-pcecd.jp.txt",
-      "bytes": 452866,
-      "sha256": "44befad4abc0f92458551a51ab899ad3f64241f504118c32321acb61599c778f"
+      "bytes": 546530,
+      "sha256": "2e14d48216fbe732a78cff67c65780b6f22bac3693128c0b04a808bd016c1fee"
     },
     {
       "name": "tengai-makyou-ziria-jp-pcecd.system.bcan",
-      "bytes": 10586408,
-      "sha256": "53d7f6dbdda03b4c7ef8b5443333c111502d48bae6072c9f217da64b98caada0"
+      "bytes": 12464074,
+      "sha256": "aa90d4da19bbf1e882e10581b9747a5abed508b3593ad76d1f3f5c513464e50b"
     },
     {
       "name": "tengai-makyou-ziria-jp-pcecd.tw.txt",
-      "bytes": 293512,
-      "sha256": "416a0d2947f235181d2d6106b39aba6dba0e040726009e8e565062a83778e789"
+      "bytes": 361018,
+      "sha256": "0a9aebaa7376cfd98697fd7384823983692b7c58484023c8edcbdb259352a030"
     }
   ],
-  "notes": "支援整段排版、中文即時存讀及日文 TXT 回匯。請搭配 Bcan 0.1.3a 或更新版。"
+  "notes": "改善開場字卡的置中與斷句，補齊姓名、選單、戰鬥及對話的文字顯示。請搭配 Bcan 0.1.3c 修訂 244 或更新版。"
 }
